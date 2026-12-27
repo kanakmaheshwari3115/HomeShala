@@ -3,7 +3,7 @@
 **The chapter in your language, from anywhere, with no internet.**
 
 HomeShala is an offline study app for students who read in Hindi but study from an
-English textbook. It takes one chapter of an NCERT book and turns it into a small
+English textbook. It takes a chapter of an NCERT book and turns it into a small
 pack a phone can keep: the chapter explained in simple Hindi at two reading levels,
 read aloud, with a glossary, doubts answered from the book, practice questions and a
 short test before and after reading.
@@ -193,9 +193,10 @@ shared phone apart from each other.
 
 **Contributors:** Kanak Maheshwari & Hardik Garg (Delhi Technological University, B.Tech. CSE - 4th year)
 
-- Chapter text: NCERT Class IX Science, Chapter 1, "Matter in Our Surroundings". The
-  text remains the copyright of NCERT and is included for non-commercial educational
-  use. Figures, activity boxes and footnotes are left out.
+- Chapter text: NCERT Class IX Science, Chapter 1, "Matter in Our Surroundings", and
+  Chapter 2, "Is Matter Around Us Pure?". Both texts remain the copyright of NCERT
+  and are included for non-commercial educational use. Figures, activity boxes and
+  footnotes are left out.
 - Typefaces: Baloo 2 and Noto Sans Devanagari, both under the SIL Open Font License
   1.1, bundled with the app so it works offline.
 - The guide character, the particle lab and every other drawing are inline SVG
