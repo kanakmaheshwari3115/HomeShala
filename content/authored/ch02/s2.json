@@ -1,0 +1,201 @@
+{
+ "section": "s2",
+ "level_a": "विलयन (solution) दो या दो से ज्यादा पदार्थों का समांगी मिश्रण है। नींबू पानी और सोडा वाटर विलयन हैं। विलयन में दो घटक होते हैं। जो दूसरे पदार्थ को घोलता है, उसे विलायक (solvent) कहते हैं। जो घुल जाता है, उसे विलेय (solute) कहते हैं। चीनी के पानी में चीनी विलेय है और पानी विलायक। विलयन के कण बहुत छोटे होते हैं, 1 nm से भी छोटे। इसलिए वे आँखों से नहीं दिखते और रोशनी को नहीं फैलाते। वे नीचे नहीं बैठते और छानकर अलग नहीं होते। जिस मिश्रण में ठोस कण घुलते नहीं और नीचे बैठ जाते हैं, वह निलंबन (suspension) है। जो मिश्रण रोशनी को फैला दे, वह कोलॉइड (colloid) है।",
+ "level_b": "विलयन दो या दो से ज्यादा पदार्थों का समांगी मिश्रण है, जिसमें कण के स्तर तक बनावट एक जैसी रहती है। नींबू पानी, सोडा वाटर और मीठा पानी सब विलयन हैं। विलयन में दो घटक होते हैं। जो घोलता है वह विलायक है और जो घुल जाता है वह विलेय। ज्यादा मात्रा में मौजूद घटक आमतौर पर विलायक होता है। विलयन के कण 1 nm से छोटे होते हैं, इसलिए आँखों से नहीं दिखते, रोशनी नहीं फैलाते और छानकर अलग नहीं होते। वे नीचे भी नहीं बैठते, यानी विलयन स्थिर होता है। किसी ताप पर विलेय की जितनी मात्रा घुल सकती है, उतनी घुल जाने पर विलयन संतृप्त कहलाता है। उससे कम मात्रा वाला विलयन असंतृप्त होता है। विलयन में विलेय की मात्रा को सांद्रता कहते हैं। जिस मिश्रण में ठोस कण घुलते नहीं, बल्कि पूरे माध्यम में लटके रहते हैं, वह निलंबन है। निलंबन के कण दिखते हैं, रोशनी फैलाते हैं और छोड़ देने पर नीचे बैठ जाते हैं। कोलॉइड के कण बहुत छोटे होते हैं, दिखते नहीं, पर रोशनी की किरण का रास्ता दिखा देते हैं। इसे टिंडल प्रभाव कहते हैं।",
+ "glossary": [
+  {
+   "id": "g-solution",
+   "term_hi": "विलयन",
+   "term_roman": "vilayan",
+   "term_en": "solution",
+   "definition_hi": "दो या दो से ज्यादा पदार्थों का समांगी मिश्रण।",
+   "source_quote": "A solution is a homogeneous mixture of two or more substances."
+  },
+  {
+   "id": "g-solute",
+   "term_hi": "विलेय",
+   "term_roman": "vileya",
+   "term_en": "solute",
+   "definition_hi": "विलयन का वह घटक जो विलायक में घुल जाता है, आमतौर पर कम मात्रा में।",
+   "source_quote": "The component of the solution that is dissolved in the solvent (usually present in lesser quantity) is called the solute."
+  },
+  {
+   "id": "g-solvent",
+   "term_hi": "विलायक",
+   "term_roman": "vilayak",
+   "term_en": "solvent",
+   "definition_hi": "विलयन का वह घटक जो दूसरे घटक को घोलता है, आमतौर पर ज्यादा मात्रा में।",
+   "source_quote": "The component of the solution that dissolves the other component in it (usually the component present in larger amount) is called the solvent."
+  },
+  {
+   "id": "g-saturated",
+   "term_hi": "संतृप्त विलयन",
+   "term_roman": "santript vilayan",
+   "term_en": "saturated solution",
+   "definition_hi": "वह विलयन जिसमें उस ताप पर उतना विलेय घुल चुका है जितना घुल सकता है।",
+   "source_quote": "At any particular temperature, a solution that has dissolved as much solute as it is capable of dissolving, is said to be a saturated solution."
+  },
+  {
+   "id": "g-concentration",
+   "term_hi": "सांद्रता",
+   "term_roman": "saandrata",
+   "term_en": "concentration",
+   "definition_hi": "विलयन की दी हुई मात्रा में मौजूद विलेय की मात्रा।",
+   "source_quote": "The concentration of a solution is the amount (mass or volume) of solute present in a given amount (mass or volume) of solution."
+  },
+  {
+   "id": "g-suspension",
+   "term_hi": "निलंबन",
+   "term_roman": "nilamban",
+   "term_en": "suspension",
+   "definition_hi": "वह विषमांगी मिश्रण जिसमें विलेय के कण घुलते नहीं, बल्कि पूरे माध्यम में लटके रहते हैं।",
+   "source_quote": "A suspension is a heterogeneous mixture in which the solute particles do not dissolve but remain suspended throughout the bulk of the medium."
+  },
+  {
+   "id": "g-colloid",
+   "term_hi": "कोलॉइड",
+   "term_roman": "colloid",
+   "term_en": "colloid",
+   "definition_hi": "वह मिश्रण जिसके कण बहुत छोटे हों, दिखें नहीं, पर रोशनी की किरण को फैला दें।",
+   "source_quote": "The mixture obtained by group D in activity 2.2 is called a colloid or a colloidal solution."
+  },
+  {
+   "id": "g-tyndall",
+   "term_hi": "टिंडल प्रभाव",
+   "term_roman": "tyndall prabhav",
+   "term_en": "Tyndall effect",
+   "definition_hi": "कोलॉइड या निलंबन के कणों द्वारा रोशनी की किरण का फैल जाना, जिससे किरण का रास्ता दिखने लगता है।",
+   "source_quote": "This scattering of a beam of light is called the Tyndall effect after the name of the scientist who discovered this effect."
+  }
+ ],
+ "qa": [
+  {
+   "id": "q-s2-1",
+   "q_hi": "विलयन में विलेय और विलायक कौन है?",
+   "q_roman": "vilayan mein vileya aur vilayak kaun hai?",
+   "q_en": "Which component is the solute and which is the solvent?",
+   "a_hi": "जो घटक दूसरे को घोलता है वह विलायक है, और जो घुल जाता है वह विलेय। आमतौर पर ज्यादा मात्रा वाला घटक विलायक होता है। चीनी के पानी में चीनी विलेय है और पानी विलायक।",
+   "source_quote": "The component of the solution that dissolves the other component in it (usually the component present in larger amount) is called the solvent.",
+   "source_section": "s2"
+  },
+  {
+   "id": "q-s2-2",
+   "q_hi": "विलयन के कण आँखों से क्यों नहीं दिखते?",
+   "q_roman": "vilayan ke kan aankhon se kyon nahi dikhte?",
+   "q_en": "Why are the particles of a solution not visible to the naked eye?",
+   "a_hi": "विलयन के कणों का व्यास 1 nm से भी कम होता है। इतने छोटे कण आँखों से नहीं दिखते और रोशनी की किरण को भी नहीं फैलाते। इसलिए विलयन में रोशनी का रास्ता दिखता नहीं।",
+   "source_quote": "The particles of a solution are smaller than 1 nm (10-9 metre) in diameter.",
+   "source_section": "s2"
+  },
+  {
+   "id": "q-s2-3",
+   "q_hi": "संतृप्त विलयन किसे कहते हैं?",
+   "q_roman": "santript vilayan kise kehte hain?",
+   "q_en": "What is a saturated solution?",
+   "a_hi": "किसी ताप पर जिस विलयन में उतना विलेय घुल चुका हो जितना वह घोल सकता है, उसे संतृप्त विलयन कहते हैं। उस ताप पर उसमें और विलेय नहीं घुलता।",
+   "source_quote": "At any particular temperature, a solution that has dissolved as much solute as it is capable of dissolving, is said to be a saturated solution.",
+   "source_section": "s2"
+  },
+  {
+   "id": "q-s2-4",
+   "q_hi": "निलंबन और विलयन में क्या फर्क है?",
+   "q_roman": "nilamban aur vilayan mein kya fark hai?",
+   "q_en": "What is the difference between a suspension and a solution?",
+   "a_hi": "निलंबन के कण दिखते हैं और छोड़ देने पर नीचे बैठ जाते हैं, इसलिए निलंबन अस्थिर है। विलयन के कण छोटे होते हैं, दिखते नहीं और नीचे नहीं बैठते, इसलिए विलयन स्थिर है।",
+   "source_quote": "The solute particles settle down when a suspension is left undisturbed, that is, a suspension is unstable.",
+   "source_section": "s2"
+  },
+  {
+   "id": "q-s2-5",
+   "q_hi": "जंगल में सूरज की किरणें रोशनी का रास्ता क्यों दिखाती हैं?",
+   "q_roman": "jangal mein sooraj ki kiranen roshni ka raasta kyon dikhati hain?",
+   "q_en": "Why do sunbeams show a visible path of light in a forest?",
+   "a_hi": "जंगल में कोहरे की छोटी पानी की बूँदें हवा में फैले कोलॉइड के कणों की तरह काम करती हैं। ये कण सूरज की रोशनी को फैला देते हैं, इसलिए किरण का रास्ता दिखने लगता है। यह टिंडल प्रभाव है।",
+   "source_quote": "Tyndall effect can be observed when sunlight passes through the canopy of a dense forest.",
+   "source_section": "s2"
+  }
+ ],
+ "practice": [
+  {
+   "id": "p-s2-1",
+   "q_hi": "40 g नमक 320 g पानी में घोला गया। विलयन में नमक का द्रव्यमान प्रतिशत क्या है?",
+   "q_en": "40 g of salt is dissolved in 320 g of water. What is the mass by mass percentage of salt?",
+   "options": [
+    {
+     "hi": "11.1 प्रतिशत",
+     "en": "11.1 per cent"
+    },
+    {
+     "hi": "12.5 प्रतिशत",
+     "en": "12.5 per cent"
+    },
+    {
+     "hi": "8.9 प्रतिशत",
+     "en": "8.9 per cent"
+    },
+    {
+     "hi": "40 प्रतिशत",
+     "en": "40 per cent"
+    }
+   ],
+   "correct_index": 0,
+   "worked_hi": "विलयन का द्रव्यमान विलेय और विलायक के द्रव्यमान का जोड़ है, यानी 40 g + 320 g = 360 g। द्रव्यमान प्रतिशत का सूत्र है विलेय का द्रव्यमान बटा विलयन का द्रव्यमान गुणा सौ। इसलिए 40 बटा 360 गुणा सौ, यानी 11.1 प्रतिशत। 40 प्रतिशत तब आता अगर विलयन का द्रव्यमान 100 g होता।",
+   "source_quote": "Example 2.1 A solution contains 40 g of common salt in 320 g of water.",
+   "source_section": "s2"
+  },
+  {
+   "id": "p-s2-2",
+   "q_hi": "किस विलयन में उस ताप पर और विलेय नहीं घुल सकता?",
+   "q_en": "In which solution can no more solute dissolve at that temperature?",
+   "options": [
+    {
+     "hi": "तनु विलयन",
+     "en": "Dilute solution"
+    },
+    {
+     "hi": "सांद्र विलयन",
+     "en": "Concentrated solution"
+    },
+    {
+     "hi": "संतृप्त विलयन",
+     "en": "Saturated solution"
+    },
+    {
+     "hi": "असंतृप्त विलयन",
+     "en": "Unsaturated solution"
+    }
+   ],
+   "correct_index": 2,
+   "worked_hi": "जिस विलयन में किसी ताप पर उतना विलेय घुल चुका है जितना घुल सकता है, उसे संतृप्त विलयन कहते हैं। उसमें उस ताप पर और विलेय नहीं घुलता। तनु और सांद्र तुलनात्मक शब्द हैं, और असंतृप्त विलयन में सांद्रता के स्तर से कम विलेय होता है।",
+   "source_quote": "when no more solute can be dissolved in a solution at a given temperature, it is called a saturated solution.",
+   "source_section": "s2"
+  },
+  {
+   "id": "p-s2-3",
+   "q_hi": "निलंबन के कणों को मिश्रण से किस प्रक्रिया से अलग किया जा सकता है?",
+   "q_en": "By which process can the particles of a suspension be separated from the mixture?",
+   "options": [
+    {
+     "hi": "निस्पंदन",
+     "en": "Filtration"
+    },
+    {
+     "hi": "रोशनी फैलाकर",
+     "en": "By scattering light"
+    },
+    {
+     "hi": "केवल ठंडा करके",
+     "en": "Only by cooling"
+    },
+    {
+     "hi": "अलग नहीं किए जा सकते",
+     "en": "They cannot be separated"
+    }
+   ],
+   "correct_index": 0,
+   "worked_hi": "निलंबन के कण नीचे बैठ जाते हैं और उन्हें मिश्रण से निस्पंदन की प्रक्रिया से अलग किया जा सकता है। विलयन और कोलॉइड के कण निस्पंदन से नहीं हटते, इसलिए बाकी विकल्प गलत हैं।",
+   "source_quote": "They can be separated from the mixture by the process of filtration.",
+   "source_section": "s2"
+  }
+ ]
+}

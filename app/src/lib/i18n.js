@@ -96,6 +96,8 @@ export const STRINGS = {
     backHome: 'वापस होम',
     resultLine: 'यह तुम्हारा नतीजा है।',
     gateLine: 'कौन पढ़ रहा है? पहले अपना नाम चुनो।',
+    chaptersList: 'अध्याय चुनो',
+    chapterOf: 'अध्याय',
     installTitle: 'HomeShala इंस्टॉल करो',
     installWhy: 'फ़ोन या लैपटॉप पर एक टैप में खुलेगा, बिना ब्राउज़र बार के।',
     language: 'English',
@@ -202,6 +204,8 @@ export const STRINGS = {
     backHome: 'Back home',
     resultLine: 'Here is how you did.',
     gateLine: 'Who is reading? Pick your name first.',
+    chaptersList: 'Choose a chapter',
+    chapterOf: 'Chapter',
     installTitle: 'Install HomeShala',
     installWhy: 'Opens in one tap, without the browser bar.',
     language: 'हिंदी',
@@ -225,7 +229,17 @@ export const CONCEPTS = {
   'compressibility': { hi: 'संपीड्यता', en: 'Compressibility' },
   'latent-heat': { hi: 'गुप्त ऊष्मा', en: 'Latent heat' },
   'kelvin': { hi: 'केल्विन ताप', en: 'Kelvin scale' },
-  'evaporation': { hi: 'वाष्पीकरण', en: 'Evaporation' }
+  'evaporation': { hi: 'वाष्पीकरण', en: 'Evaporation' },
+  'pure-vs-mixture': { hi: 'शुद्ध या मिश्रण', en: 'Pure substance or mixture' },
+  'homogeneous-heterogeneous': { hi: 'समांगी और विषमांगी', en: 'Homogeneous and heterogeneous' },
+  'solute-solvent': { hi: 'विलेय और विलायक', en: 'Solute and solvent' },
+  'saturated-solution': { hi: 'संतृप्त विलयन', en: 'Saturated solution' },
+  'suspension': { hi: 'निलंबन', en: 'Suspension' },
+  'tyndall-colloid': { hi: 'टिंडल प्रभाव और कोलॉइड', en: 'Tyndall effect and colloids' },
+  'physical-change': { hi: 'भौतिक परिवर्तन', en: 'Physical change' },
+  'chemical-change': { hi: 'रासायनिक परिवर्तन', en: 'Chemical change' },
+  'element-definition': { hi: 'तत्व क्या है', en: 'What an element is' },
+  'compound-vs-mixture': { hi: 'यौगिक और मिश्रण', en: 'Compound and mixture' }
 }
 
 export const conceptLabel = (lang, key) => (CONCEPTS[key] ? CONCEPTS[key][lang] : key)

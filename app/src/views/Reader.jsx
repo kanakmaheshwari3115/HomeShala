@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import Tappable from '../components/Tappable.jsx'
 import ParticleLab from '../components/ParticleLab.jsx'
 import Mascot from '../components/Mascot.jsx'
+import { packBase } from '../lib/pack.js'
 
 const RATES = [0.8, 1, 1.25]
 
@@ -25,9 +26,9 @@ function toParagraphs(text) {
   return out.filter((p) => p.trim())
 }
 
-export default function Reader({ pack, section, t, level, setLevel, onHeard, onBack, onNext }) {
+export default function Reader({ pack, section, chapterId, t, level, setLevel, onHeard, onBack, onNext }) {
   const body = section.levels[level]
-  const audioSrc = body.audio ? `./packs/ch01/${body.audio}` : null
+  const audioSrc = body.audio ? `${packBase(chapterId)}/${body.audio}` : null
   const glossary = pack.glossary.filter((g) => section.glossary.includes(g.id))
   const paragraphs = toParagraphs(body.text)
   const audioRef = useRef(null)
@@ -125,7 +126,7 @@ export default function Reader({ pack, section, t, level, setLevel, onHeard, onB
         <div className="prose" lang="hi">
           {paragraphs.map((p, i) => (
             <p key={i} className={i === 0 ? 'lead' : ''}>
-              <Tappable text={p} terms={pack.glossary} t={t} />
+              <Tappable text={p} terms={pack.glossary} chapterId={chapterId} t={t} />
             </p>
           ))}
         </div>

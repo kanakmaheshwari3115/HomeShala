@@ -3,13 +3,16 @@ import { all } from '../lib/db.js'
 import { IconDownload } from '../components/Icons.jsx'
 import { conceptLabel } from '../lib/i18n.js'
 
-export default function Teacher({ pack, t, lang }) {
+export default function Teacher({ pack, chapterId, chapterMeta, t, lang }) {
   const [logs, setLogs] = useState([])
   const [profiles, setProfiles] = useState([])
 
   useEffect(() => {
-    Promise.all([all('quizlogs'), all('profiles')]).then(([l, p]) => { setLogs(l); setProfiles(p) })
-  }, [])
+    Promise.all([all('quizlogs'), all('profiles')]).then(([l, p]) => {
+      setLogs(l.filter((row) => (row.chapterId || 'ch01') === chapterId))
+      setProfiles(p)
+    })
+  }, [chapterId])
 
   const byProfile = new Map()
   for (const log of logs) {
@@ -56,6 +59,7 @@ export default function Teacher({ pack, t, lang }) {
   function download() {
     const payload = {
       exportedAt: new Date().toISOString(),
+      chapterId,
       chapter: pack.chapter,
       profiles: profiles.map((p) => ({ id: p.id, name: p.name })),
       logs
@@ -72,6 +76,10 @@ export default function Teacher({ pack, t, lang }) {
   return (
     <main>
       <h1>{t('teacherTitle')}</h1>
+      <p className="chapterline">
+        <b>{chapterMeta ? chapterMeta.title_hi : pack.chapter.title_hi}</b>
+        <span> · {chapterId} · Class {pack.chapter.class} {pack.chapter.subject}</span>
+      </p>
       <p className="muted">{t('teacherHint')}</p>
 
       <div className="stats">

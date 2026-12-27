@@ -1,13 +1,26 @@
-// Loading the installed chapter pack and turning it into a search index.
+// Loading the installed chapter packs and turning one into a search index.
 import { buildIndex } from './bm25.js'
 
-const PACK_URL = './packs/ch01/pack.json'
+const PACKS_BASE = './packs'
 
-export async function loadPack() {
-  const res = await fetch(PACK_URL, { cache: 'force-cache' })
+// The manifest is the list of chapters this build has installed. Adding a
+// chapter means adding its pack folder and one entry here.
+export async function loadManifest() {
+  const res = await fetch(`${PACKS_BASE}/manifest.json`, { cache: 'force-cache' })
+  if (!res.ok) throw new Error(`chapter list not found (${res.status})`)
+  const data = await res.json()
+  const list = Array.isArray(data.chapters) ? data.chapters : []
+  return list.filter((c) => c && c.id)
+}
+
+export async function loadPack(chapterId) {
+  const res = await fetch(`${PACKS_BASE}/${chapterId}/pack.json`, { cache: 'force-cache' })
   if (!res.ok) throw new Error(`pack not found (${res.status})`)
   return res.json()
 }
+
+// Where this chapter's audio lives, so no component hardcodes a chapter.
+export const packBase = (chapterId) => `${PACKS_BASE}/${chapterId}`
 
 export function indexPack(pack) {
   const docs = []

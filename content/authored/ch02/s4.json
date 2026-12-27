@@ -1,0 +1,193 @@
+{
+ "section": "s4",
+ "level_a": "रासायनिक बनावट के आधार पर शुद्ध पदार्थ दो तरह के होते हैं: तत्व (element) और यौगिक (compound)। तत्व पदार्थ का मूल रूप है। उसे रासायनिक अभिक्रिया से और सरल पदार्थों में नहीं तोड़ा जा सकता। लवाज़िए ने तत्व की यह परिभाषा दी थी। तत्व धातु (metal), अधातु (non-metal) और उपधातु (metalloid) होते हैं। धातुओं में चमक होती है, वे ऊष्मा और बिजली बहाती हैं, तार और पत्तर बन सकती हैं, और बजाने पर आवाज़ करती हैं। सोना, चाँदी, तांबा और लोहा धातु हैं। पारा ऐसी अकेली धातु है जो कमरे के ताप पर द्रव है। अधातु ऊष्मा और बिजली के कुचालक हैं, जैसे हाइड्रोजन, ऑक्सीजन और आयोडीन। बोरॉन और सिलिकॉन उपधातु हैं। यौगिक दो या ज्यादा तत्वों से बनता है, जो तय अनुपात में रासायनिक रूप से जुड़े होते हैं।",
+ "level_b": "रासायनिक बनावट के आधार पर पदार्थ तत्व या यौगिक हो सकते हैं। लवाज़िए ने तत्व की ऐसी परिभाषा दी जो प्रयोग में काम आती है: तत्व पदार्थ का मूल रूप है, जिसे रासायनिक अभिक्रिया से और सरल पदार्थों में नहीं तोड़ा जा सकता। तत्व धातु, अधातु और उपधातु में बँटे हैं। धातुओं में चमक होती है, उनका रंग चाँदी जैसा या सुनहरा होता है, वे ऊष्मा और बिजली बहाती हैं, तार बन सकती हैं, पत्तर बन सकती हैं और बजाने पर आवाज़ करती हैं। सोना, तांबा और लोहा धातु हैं, और पारा कमरे के ताप पर द्रव धातु है। अधातु रंग-बिरंगे होते हैं, ऊष्मा और बिजली के कुचालक हैं और उनमें चमक नहीं होती। हाइड्रोजन, ऑक्सीजन, आयोडीन और कार्बन अधातु हैं। जिन तत्वों में धातु और अधातु के बीच के गुण होते हैं, उन्हें उपधातु कहते हैं, जैसे बोरॉन और सिलिकॉन। यौगिक दो या ज्यादा तत्वों से बनता है, जो तय अनुपात में रासायनिक रूप से जुड़े होते हैं। लोहे और गंधक को तेज़ गरम करने पर बना पदार्थ यौगिक है, और उसके गुण मिलाने वाले तत्वों से अलग होते हैं। यौगिक की बनावट हर जगह एक जैसी रहती है।",
+ "glossary": [
+  {
+   "id": "g-element",
+   "term_hi": "तत्व",
+   "term_roman": "tatva",
+   "term_en": "element",
+   "definition_hi": "पदार्थ का मूल रूप, जिसे रासायनिक अभिक्रिया से और सरल पदार्थों में नहीं तोड़ा जा सकता।",
+   "source_quote": "He defined an element as a basic form of matter that cannot be broken down into simpler substances by chemical reactions."
+  },
+  {
+   "id": "g-compound",
+   "term_hi": "यौगिक",
+   "term_roman": "yaugik",
+   "term_en": "compound",
+   "definition_hi": "दो या ज्यादा तत्वों से बना पदार्थ, जो तय अनुपात में रासायनिक रूप से जुड़े होते हैं।",
+   "source_quote": "A compound is a substance composed of two or more elements, chemically combined with one another in a fixed proportion."
+  },
+  {
+   "id": "g-metal",
+   "term_hi": "धातु",
+   "term_roman": "dhatu",
+   "term_en": "metal",
+   "definition_hi": "ऐसे तत्व जिनमें चमक होती है, जो ऊष्मा और बिजली बहाते हैं और जिनके तार व पत्तर बनते हैं।",
+   "source_quote": "Examples of metals are gold, silver, copper, iron, sodium, potassium etc."
+  },
+  {
+   "id": "g-non-metal",
+   "term_hi": "अधातु",
+   "term_roman": "adhatu",
+   "term_en": "non-metal",
+   "definition_hi": "ऐसे तत्व जो ऊष्मा और बिजली के कुचालक हैं और जिनमें चमक नहीं होती।",
+   "source_quote": "They are poor conductors of heat and electricity."
+  },
+  {
+   "id": "g-metalloid",
+   "term_hi": "उपधातु",
+   "term_roman": "updhatu",
+   "term_en": "metalloid",
+   "definition_hi": "वे तत्व जिनमें धातु और अधातु के बीच के गुण होते हैं, जैसे बोरॉन और सिलिकॉन।",
+   "source_quote": "Some elements have intermediate properties between those of metals and non-metals, they are called metalloids; examples are boron, silicon, germanium, etc."
+  },
+  {
+   "id": "g-ductile",
+   "term_hi": "तन्य",
+   "term_roman": "tanya",
+   "term_en": "ductile",
+   "definition_hi": "जिसे खींचकर तार बनाया जा सके। यह धातुओं का गुण है।",
+   "source_quote": "They are ductile (can be drawn into wires)."
+  },
+  {
+   "id": "g-malleable",
+   "term_hi": "आघातवर्ध्य",
+   "term_roman": "aaghatvardhya",
+   "term_en": "malleable",
+   "definition_hi": "जिसे पीटकर पतली चादर या पत्तर बनाया जा सके।",
+   "source_quote": "They are malleable (can be hammered into thin sheets)."
+  }
+ ],
+ "qa": [
+  {
+   "id": "q-s4-1",
+   "q_hi": "तत्व किसे कहते हैं?",
+   "q_roman": "tatva kise kehte hain?",
+   "q_en": "What is an element?",
+   "a_hi": "तत्व पदार्थ का मूल रूप है। उसे रासायनिक अभिक्रिया से और सरल पदार्थों में नहीं तोड़ा जा सकता। तत्व शब्द पहले रॉबर्ट बॉयल ने 1661 में इस्तेमाल किया था।",
+   "source_quote": "He defined an element as a basic form of matter that cannot be broken down into simpler substances by chemical reactions.",
+   "source_section": "s4"
+  },
+  {
+   "id": "q-s4-2",
+   "q_hi": "तत्व कितने प्रकार के होते हैं?",
+   "q_roman": "tatva kitne prakar ke hote hain?",
+   "q_en": "What kinds of elements are there?",
+   "a_hi": "तत्व आमतौर पर धातु, अधातु और उपधातु में बाँटे जाते हैं। सोना और तांबा धातु हैं, ऑक्सीजन अधातु है और सिलिकॉन उपधातु है।",
+   "source_quote": "Elements can be normally divided into metals, non-metals and metalloids.",
+   "source_section": "s4"
+  },
+  {
+   "id": "q-s4-3",
+   "q_hi": "यौगिक क्या है?",
+   "q_roman": "yaugik kya hai?",
+   "q_en": "What is a compound?",
+   "a_hi": "यौगिक दो या ज्यादा तत्वों से बना पदार्थ है, जो तय अनुपात में रासायनिक रूप से जुड़े होते हैं। यौगिक की बनावट हर जगह एक जैसी रहती है और उसके गुण मिलाने वाले तत्वों से अलग होते हैं।",
+   "source_quote": "A compound is a substance composed of two or more elements, chemically combined with one another in a fixed proportion.",
+   "source_section": "s4"
+  },
+  {
+   "id": "q-s4-4",
+   "q_hi": "मिश्रण और यौगिक में क्या फर्क है?",
+   "q_roman": "mishran aur yaugik mein kya fark hai?",
+   "q_en": "What is the difference between a mixture and a compound?",
+   "a_hi": "मिश्रण के गुण उसके बनाने वाले पदार्थों जैसे ही रहते हैं, जबकि यौगिक के गुण मिलाने वाले तत्वों से बिल्कुल अलग होते हैं। मिश्रण की बनावट तय नहीं होती, यौगिक की बनावट हर जगह एक जैसी रहती है।",
+   "source_quote": "The properties of the mixture are the same as that of its constituents.",
+   "source_section": "s4"
+  },
+  {
+   "id": "q-s4-5",
+   "q_hi": "कौन सी धातु कमरे के ताप पर द्रव होती है?",
+   "q_roman": "kaun si dhatu kamre ke taap par drav hoti hai?",
+   "q_en": "Which metal is liquid at room temperature?",
+   "a_hi": "पारा अकेली ऐसी धातु है जो कमरे के ताप पर द्रव रहती है। बाकी धातुएँ, जैसे सोना, तांबा और लोहा, ठोस होती हैं।",
+   "source_quote": "Mercury is the only metal that is liquid at room temperature.",
+   "source_section": "s4"
+  }
+ ],
+ "practice": [
+  {
+   "id": "p-s4-1",
+   "q_hi": "लोहे और गंधक को हल्का गरम करने पर जो पदार्थ मिला, वह क्या है?",
+   "q_en": "The material obtained by gently heating iron and sulphur is what?",
+   "options": [
+    {
+     "hi": "मिश्रण",
+     "en": "A mixture"
+    },
+    {
+     "hi": "यौगिक",
+     "en": "A compound"
+    },
+    {
+     "hi": "तत्व",
+     "en": "An element"
+    },
+    {
+     "hi": "उपधातु",
+     "en": "A metalloid"
+    }
+   ],
+   "correct_index": 0,
+   "worked_hi": "हल्का गरम करने पर मिला पदार्थ मिश्रण है, क्योंकि उसके गुण उसके बनाने वाले पदार्थों जैसे ही रहते हैं। उसमें दोनों तत्व अलग-अलग रहते हैं। तेज़ गरम करने पर यौगिक बनता है, जिसके गुण बिल्कुल अलग होते हैं।",
+   "source_quote": "The material obtained by group I is a mixture of the two substances.",
+   "source_section": "s4"
+  },
+  {
+   "id": "p-s4-2",
+   "q_hi": "किस तत्व में धातु और अधातु के बीच के गुण होते हैं?",
+   "q_en": "Which element has properties between those of metals and non-metals?",
+   "options": [
+    {
+     "hi": "बोरॉन",
+     "en": "Boron"
+    },
+    {
+     "hi": "लोहा",
+     "en": "Iron"
+    },
+    {
+     "hi": "ऑक्सीजन",
+     "en": "Oxygen"
+    },
+    {
+     "hi": "पारा",
+     "en": "Mercury"
+    }
+   ],
+   "correct_index": 0,
+   "worked_hi": "जिन तत्वों में धातु और अधातु के बीच के गुण होते हैं, उन्हें उपधातु कहते हैं। बोरॉन, सिलिकॉन और जर्मेनियम उपधातु हैं। लोहा और पारा धातु हैं और ऑक्सीजन अधातु है।",
+   "source_quote": "Some elements have intermediate properties between those of metals and non-metals, they are called metalloids; examples are boron, silicon, germanium, etc.",
+   "source_section": "s4"
+  },
+  {
+   "id": "p-s4-3",
+   "q_hi": "यौगिक के बारे में कौन सी बात सही है?",
+   "q_en": "Which statement about a compound is correct?",
+   "options": [
+    {
+     "hi": "उसकी बनावट हर जगह एक जैसी होती है",
+     "en": "Its composition is the same throughout"
+    },
+    {
+     "hi": "उसकी बनावट बदलती रहती है",
+     "en": "Its composition keeps changing"
+    },
+    {
+     "hi": "उसके गुण अपने तत्वों जैसे ही होते हैं",
+     "en": "Its properties are the same as its elements"
+    },
+    {
+     "hi": "उसे किसी भी तरीके से नहीं तोड़ा जा सकता",
+     "en": "It can never be broken down"
+    }
+   ],
+   "correct_index": 0,
+   "worked_hi": "यौगिक की बनावट हर जगह एक जैसी रहती है, उसका रंग और बनावट भी एक जैसे होते हैं। उसके गुण मिलाने वाले तत्वों से बिल्कुल अलग होते हैं। यौगिक को रासायनिक या विद्युत रासायनिक अभिक्रिया से तत्वों में तोड़ा जा सकता है, इसलिए आखिरी विकल्प गलत है।",
+   "source_quote": "The composition of a compound is the same throughout.",
+   "source_section": "s4"
+  }
+ ]
+}

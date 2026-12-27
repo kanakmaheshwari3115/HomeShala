@@ -3,7 +3,7 @@ import { passageFor } from '../lib/pack.js'
 import { put } from '../lib/db.js'
 import { ping } from '../lib/stats.js'
 
-export default function Practice({ pack, profile, t }) {
+export default function Practice({ pack, profile, chapterId, t }) {
   const [sectionId, setSectionId] = useState(pack.sections[0].id)
   const [chosen, setChosen] = useState({})
 
@@ -50,8 +50,9 @@ export default function Practice({ pack, profile, t }) {
                       setChosen({ ...chosen, [p.id]: idx })
                       if (profile) {
                         put('practice', {
-                          id: `${profile.id}:${p.id}`,
+                          id: `${profile.id}:${chapterId}:${p.id}`,
                           profileId: profile.id,
+                          chapterId,
                           qid: p.id,
                           correct: idx === p.correct_index,
                           at: new Date().toISOString()

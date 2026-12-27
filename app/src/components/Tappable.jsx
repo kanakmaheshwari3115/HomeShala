@@ -6,7 +6,7 @@ import { splitByTerms } from '../lib/terms.js'
 // text instead of floating away from it.
 const WIDTH = 250
 
-export default function Tappable({ text, terms, t }) {
+export default function Tappable({ text, terms, chapterId = 'ch01', t }) {
   const wrap = useRef(null)
   const lastTerm = useRef(null)
   const [open, setOpen] = useState(null)
@@ -93,7 +93,7 @@ export default function Tappable({ text, terms, t }) {
           <span className="termpop-def" lang="hi">{open.term.definition_hi}</span>
           {open.term.audio && (
             <span className="termpop-play">
-              <audio id="term-audio" src={`./packs/ch01/${open.term.audio}`} preload="none" />
+              <audio id="term-audio" src={`./packs/${chapterId}/${open.term.audio}`} preload="none" />
               <button
                 type="button"
                 className="btn ghost"

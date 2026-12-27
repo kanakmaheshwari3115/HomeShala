@@ -1,0 +1,388 @@
+{
+ "note_hi": "दोनों सेट एक ही दस विचारों पर बने हैं और कठिनाई मिलती-जुलती रखी गई है। शिक्षक दोनों सेट देखकर पुष्टि कर सकते हैं।",
+ "note_en": "Both sets cover the same ten ideas at matched difficulty. The teacher can compare the two sets and confirm.",
+ "pre": [
+  {
+   "id": "pre-1",
+   "concept": "pure-vs-mixture",
+   "q_hi": "वैज्ञानिक के लिए शुद्ध पदार्थ क्या है?",
+   "options_hi": [
+    "जिसमें कोई मिलावट न हो",
+    "जिसके सारे कण रासायनिक रूप से एक जैसे हों",
+    "जिसका रंग साफ हो",
+    "जो बंद पैकेट में आता हो"
+   ],
+   "options_en": [
+    "That it has no adulteration",
+    "That all its particles are the same in chemical nature",
+    "That its colour is clear",
+    "That it comes in a sealed pack"
+   ],
+   "correct": 1,
+   "section": "s1"
+  },
+  {
+   "id": "pre-2",
+   "concept": "homogeneous-heterogeneous",
+   "q_hi": "जिस मिश्रण की बनावट हर जगह एक जैसी हो, उसे क्या कहते हैं?",
+   "options_hi": [
+    "समांगी मिश्रण",
+    "विषमांगी मिश्रण",
+    "तत्व",
+    "यौगिक"
+   ],
+   "options_en": [
+    "Homogeneous mixture",
+    "Heterogeneous mixture",
+    "Element",
+    "Compound"
+   ],
+   "correct": 0,
+   "section": "s1"
+  },
+  {
+   "id": "pre-3",
+   "concept": "solute-solvent",
+   "q_hi": "चीनी के पानी में विलायक कौन है?",
+   "options_hi": [
+    "चीनी",
+    "पानी",
+    "दोनों",
+    "कोई नहीं"
+   ],
+   "options_en": [
+    "Sugar",
+    "Water",
+    "Both",
+    "Neither"
+   ],
+   "correct": 1,
+   "section": "s2"
+  },
+  {
+   "id": "pre-4",
+   "concept": "saturated-solution",
+   "q_hi": "जिस विलयन में उस ताप पर और विलेय न घुल सके, उसे क्या कहते हैं?",
+   "options_hi": [
+    "तनु विलयन",
+    "सांद्र विलयन",
+    "संतृप्त विलयन",
+    "असंतृप्त विलयन"
+   ],
+   "options_en": [
+    "Dilute solution",
+    "Concentrated solution",
+    "Saturated solution",
+    "Unsaturated solution"
+   ],
+   "correct": 2,
+   "section": "s2"
+  },
+  {
+   "id": "pre-5",
+   "concept": "suspension",
+   "q_hi": "निलंबन के कण छोड़ देने पर क्या करते हैं?",
+   "options_hi": [
+    "नीचे बैठ जाते हैं",
+    "घुल जाते हैं",
+    "आँखों से गायब हो जाते हैं",
+    "रोशनी नहीं फैलाते"
+   ],
+   "options_en": [
+    "Settle down",
+    "Dissolve",
+    "Disappear from sight",
+    "Do not scatter light"
+   ],
+   "correct": 0,
+   "section": "s2"
+  },
+  {
+   "id": "pre-6",
+   "concept": "tyndall-colloid",
+   "q_hi": "कोलॉइड के कणों द्वारा रोशनी की किरण का रास्ता दिखने लगना क्या कहलाता है?",
+   "options_hi": [
+    "विसरण",
+    "टिंडल प्रभाव",
+    "वाष्पीकरण",
+    "निस्पंदन"
+   ],
+   "options_en": [
+    "Diffusion",
+    "Tyndall effect",
+    "Evaporation",
+    "Filtration"
+   ],
+   "correct": 1,
+   "section": "s2"
+  },
+  {
+   "id": "pre-7",
+   "concept": "physical-change",
+   "q_hi": "बर्फ का पिघलकर पानी बनना कैसा परिवर्तन है?",
+   "options_hi": [
+    "भौतिक परिवर्तन",
+    "रासायनिक परिवर्तन",
+    "दोनों",
+    "कोई परिवर्तन नहीं"
+   ],
+   "options_en": [
+    "Physical change",
+    "Chemical change",
+    "Both",
+    "No change"
+   ],
+   "correct": 0,
+   "section": "s3"
+  },
+  {
+   "id": "pre-8",
+   "concept": "chemical-change",
+   "q_hi": "तेल का हवा में जलना कैसा परिवर्तन है?",
+   "options_hi": [
+    "भौतिक परिवर्तन",
+    "रासायनिक परिवर्तन",
+    "कोई परिवर्तन नहीं",
+    "सिर्फ अवस्था परिवर्तन"
+   ],
+   "options_en": [
+    "Physical change",
+    "Chemical change",
+    "No change",
+    "Only a change of state"
+   ],
+   "correct": 1,
+   "section": "s3"
+  },
+  {
+   "id": "pre-9",
+   "concept": "element-definition",
+   "q_hi": "तत्व शब्द का सबसे पहले इस्तेमाल किसने किया?",
+   "options_hi": [
+    "रॉबर्ट बॉयल ने",
+    "लवाज़िए ने",
+    "दोनों ने एक साथ",
+    "किसी ने नहीं"
+   ],
+   "options_en": [
+    "Robert Boyle",
+    "Lavoisier",
+    "Both together",
+    "Neither"
+   ],
+   "correct": 0,
+   "section": "s4"
+  },
+  {
+   "id": "pre-10",
+   "concept": "compound-vs-mixture",
+   "q_hi": "यौगिक में तत्व किस अनुपात में जुड़े होते हैं?",
+   "options_hi": [
+    "किसी भी अनुपात में",
+    "तय अनुपात में",
+    "बराबर अनुपात में",
+    "अनुपात का कोई नियम नहीं"
+   ],
+   "options_en": [
+    "In any proportion",
+    "In a fixed proportion",
+    "In equal proportion",
+    "No rule of proportion"
+   ],
+   "correct": 1,
+   "section": "s4"
+  }
+ ],
+ "post": [
+  {
+   "id": "post-1",
+   "concept": "pure-vs-mixture",
+   "q_hi": "इनमें से कौन शुद्ध पदार्थ है?",
+   "options_hi": [
+    "समुद्र का पानी",
+    "मिट्टी",
+    "सोडियम क्लोराइड",
+    "खनिज"
+   ],
+   "options_en": [
+    "Sea water",
+    "Soil",
+    "Sodium chloride",
+    "Minerals"
+   ],
+   "correct": 2,
+   "section": "s1"
+  },
+  {
+   "id": "post-2",
+   "concept": "homogeneous-heterogeneous",
+   "q_hi": "नमक और लोहे के बुरादे का मिश्रण कैसा मिश्रण है?",
+   "options_hi": [
+    "समांगी",
+    "विषमांगी",
+    "विलयन",
+    "यौगिक"
+   ],
+   "options_en": [
+    "Homogeneous",
+    "Heterogeneous",
+    "Solution",
+    "Compound"
+   ],
+   "correct": 1,
+   "section": "s1"
+  },
+  {
+   "id": "post-3",
+   "concept": "solute-solvent",
+   "q_hi": "नमक के पानी में विलेय कौन है?",
+   "options_hi": [
+    "पानी",
+    "नमक",
+    "हवा",
+    "दोनों"
+   ],
+   "options_en": [
+    "Water",
+    "Salt",
+    "Air",
+    "Both"
+   ],
+   "correct": 1,
+   "section": "s2"
+  },
+  {
+   "id": "post-4",
+   "concept": "saturated-solution",
+   "q_hi": "किसी ताप पर संतृप्त विलयन में घुले विलेय की मात्रा को क्या कहते हैं?",
+   "options_hi": [
+    "सांद्रता",
+    "विलेयता",
+    "घनत्व",
+    "विलायक"
+   ],
+   "options_en": [
+    "Concentration",
+    "Solubility",
+    "Density",
+    "Solvent"
+   ],
+   "correct": 1,
+   "section": "s2"
+  },
+  {
+   "id": "post-5",
+   "concept": "suspension",
+   "q_hi": "निलंबन कैसा मिश्रण है?",
+   "options_hi": [
+    "समांगी",
+    "विषमांगी",
+    "शुद्ध पदार्थ",
+    "यौगिक"
+   ],
+   "options_en": [
+    "Homogeneous",
+    "Heterogeneous",
+    "Pure substance",
+    "Compound"
+   ],
+   "correct": 1,
+   "section": "s2"
+  },
+  {
+   "id": "post-6",
+   "concept": "tyndall-colloid",
+   "q_hi": "जंगल में पेड़ों के बीच से आती सूरज की किरणें क्यों दिखती हैं?",
+   "options_hi": [
+    "कोहरे की बूँदें रोशनी फैला देती हैं",
+    "सूरज ज्यादा तेज़ चमकता है",
+    "पत्ते रोशनी लौटाते हैं",
+    "हवा में रोशनी रुक जाती है"
+   ],
+   "options_en": [
+    "Mist droplets scatter the light",
+    "The sun shines brighter",
+    "Leaves reflect the light",
+    "Air stops the light"
+   ],
+   "correct": 0,
+   "section": "s2"
+  },
+  {
+   "id": "post-7",
+   "concept": "physical-change",
+   "q_hi": "अवस्था बदलने पर पदार्थ की रासायनिक प्रकृति का क्या होता है?",
+   "options_hi": [
+    "वह बदल जाती है",
+    "वह नहीं बदलती",
+    "नया पदार्थ बन जाता है",
+    "उसके गुण बढ़ जाते हैं"
+   ],
+   "options_en": [
+    "It changes",
+    "It does not change",
+    "A new substance forms",
+    "Its properties increase"
+   ],
+   "correct": 1,
+   "section": "s3"
+  },
+  {
+   "id": "post-8",
+   "concept": "chemical-change",
+   "q_hi": "रासायनिक परिवर्तन में क्या मिलता है?",
+   "options_hi": [
+    "वही पदार्थ",
+    "नया पदार्थ",
+    "सिर्फ रंग बदला हुआ पदार्थ",
+    "कुछ भी नहीं"
+   ],
+   "options_en": [
+    "The same substance",
+    "A new substance",
+    "Only a differently coloured substance",
+    "Nothing at all"
+   ],
+   "correct": 1,
+   "section": "s3"
+  },
+  {
+   "id": "post-9",
+   "concept": "element-definition",
+   "q_hi": "तत्व की प्रयोग में काम आने वाली परिभाषा किसने दी?",
+   "options_hi": [
+    "रॉबर्ट बॉयल ने",
+    "लवाज़िए ने",
+    "दोनों ने एक साथ",
+    "किसी ने नहीं"
+   ],
+   "options_en": [
+    "Robert Boyle",
+    "Lavoisier",
+    "Both together",
+    "Neither"
+   ],
+   "correct": 1,
+   "section": "s4"
+  },
+  {
+   "id": "post-10",
+   "concept": "compound-vs-mixture",
+   "q_hi": "लोहे और गंधक को तेज़ गरम करने पर जो पदार्थ बना, वह क्या है?",
+   "options_hi": [
+    "मिश्रण",
+    "यौगिक",
+    "तत्व",
+    "कोलॉइड"
+   ],
+   "options_en": [
+    "A mixture",
+    "A compound",
+    "An element",
+    "A colloid"
+   ],
+   "correct": 1,
+   "section": "s4"
+  }
+ ]
+}

@@ -547,8 +547,23 @@ def generate_chapter(data, sections, order, args):
     for i, sid in enumerate(order, 1):
         log("generate", f"section {i} of {len(order)}: {sid}")
         authored[sid] = generate_section(sid, sections[sid], args, taken_ids, drops)
+
+    # Save the section content before the test runs, so a model that cannot
+    # produce a usable test does not throw away twenty minutes of work.
+    if args.save_authored:
+        out_dir = AUTHORED_ROOT / args.chapter
+        write_authored(out_dir, order, authored, None)
+        log("generate", f"saved the section content to {rel(out_dir)}")
+
     log("generate", "the before/after test")
-    quiz = generate_test(sections, order, args, drops)
+    for attempt in (1, 2):
+        try:
+            quiz = generate_test(sections, order, args, drops)
+            break
+        except SystemExit:
+            if attempt == 2:
+                raise
+            log("generate", "the test came back unusable, asking the model once more")
 
     report = [f"chapter {data.get('id', '?')}: {data.get('title_en', '')}",
               f"model: {args.model} at {args.host}",

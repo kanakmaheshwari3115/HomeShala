@@ -9,7 +9,7 @@ import Teacher from './views/Teacher.jsx'
 import Celebrate from './components/Celebrate.jsx'
 import { loadStats } from './lib/stats.js'
 import { earnedBadges } from './lib/badges.js'
-import { loadPack, indexPack } from './lib/pack.js'
+import { loadManifest, loadPack, indexPack } from './lib/pack.js'
 import { all, get, put } from './lib/db.js'
 import { t as tr } from './lib/i18n.js'
 import { IconBook, IconChat, IconPencil, IconCheck, IconUsers } from './components/Icons.jsx'
@@ -17,6 +17,8 @@ import { IconBook, IconChat, IconPencil, IconCheck, IconUsers } from './componen
 const SCALES = [1, 1.15, 1.3]
 
 export default function App() {
+  const [chapters, setChapters] = useState([])
+  const [chapterId, setChapterId] = useState(() => localStorage.getItem('hs-chapter') || null)
   const [pack, setPack] = useState(null)
   const [error, setError] = useState('')
   const [profile, setProfile] = useState(null)
@@ -48,14 +50,34 @@ export default function App() {
   useEffect(() => { localStorage.setItem('hs-lang', lang); document.documentElement.lang = lang }, [lang])
   useEffect(() => { localStorage.setItem('hs-level', level) }, [level])
 
-  // ---- load the chapter pack once
+  // ---- the installed chapters, then the pack for the one that is open
   useEffect(() => {
     let alive = true
-    loadPack()
-      .then((p) => { if (alive) setPack(p) })
+    loadManifest()
+      .then((list) => {
+        if (!alive) return
+        if (!list.length) throw new Error('no chapters installed')
+        setChapters([...list].sort((x, y) => (x.number || 0) - (y.number || 0)))
+        const saved = localStorage.getItem('hs-chapter')
+        const pick = list.some((c) => c.id === saved) ? saved : list[0].id
+        setChapterId(pick)
+      })
       .catch((e) => { if (alive) setError(e.message) })
     return () => { alive = false }
   }, [])
+
+  useEffect(() => {
+    if (!chapterId) return
+    let alive = true
+    loadPack(chapterId)
+      .then((p) => { if (alive) setPack(p) })
+      .catch((e) => { if (alive) setError(e.message) })
+    return () => { alive = false }
+  }, [chapterId])
+
+  useEffect(() => {
+    if (chapterId) localStorage.setItem('hs-chapter', chapterId)
+  }, [chapterId])
 
   const index = useMemo(() => (pack ? indexPack(pack) : null), [pack])
 
@@ -70,22 +92,51 @@ export default function App() {
     if (!profile) return
     all('progress').then((rows) => {
       const map = {}
-      for (const r of rows) if (r.profileId === profile.id) map[r.sectionId] = r
+      for (const r of rows) {
+        if (r.profileId !== profile.id) continue
+        // rows written before chapters existed belong to ch01
+        map[`${r.chapterId || 'ch01'}:${r.sectionId}`] = r
+      }
       setProgress(map)
     })
-  }, [profile, view])
+  }, [profile, view, chapterId])
+
+  // how far the student is in every installed chapter, so Home can show each
+  const chapterProgressCounts = useMemo(() => {
+    const out = {}
+    for (const c of chapters) {
+      const total = c.sections || 0
+      let read = 0
+      for (const [key, row] of Object.entries(progress)) {
+        const [cid, sid] = key.split(':')
+        if (cid === c.id && (row.readA || row.readB)) read += 1
+      }
+      out[c.id] = { read, total, pct: total ? Math.round((read / total) * 100) : 0 }
+    }
+    return out
+  }, [chapters, progress])
+
+  // the section progress of the chapter that is open, keyed by section id
+  const chapterProgress = useMemo(() => {
+    const out = {}
+    for (const [key, row] of Object.entries(progress)) {
+      const [cid, sid] = key.split(':')
+      if (cid === chapterId) out[sid] = row
+    }
+    return out
+  }, [progress, chapterId])
 
   useEffect(() => {
     if (!profile || !pack) return
     let alive = true
-    const load = () => loadStats(pack, profile.id).then((s) => { if (alive) setStats(s) }).catch(() => {})
+    const load = () => loadStats(pack, profile.id, chapterId).then((s) => { if (alive) setStats(s) }).catch(() => {})
     load()
     const onPing = () => load()
     window.addEventListener('hs-stats', onPing)
     return () => { alive = false; window.removeEventListener('hs-stats', onPing) }
-  }, [profile, pack, view])
+  }, [profile, pack, view, chapterId])
 
-  const sectionsRead = Object.values(progress).filter((r) => r.readA || r.readB).length
+  const sectionsRead = Object.values(chapterProgress).filter((r) => r.readA || r.readB).length
   const badgesEarned = earnedBadges({ ...stats, sectionsRead })
 
   // ---- service worker + install prompt
@@ -99,20 +150,33 @@ export default function App() {
   }, [])
 
   const markRead = useCallback(async (sid, lvl, heard) => {
-    if (!profile) return
-    const id = `${profile.id}:${sid}`
-    const row = (await get('progress', id)) || { id, profileId: profile.id, sectionId: sid }
+    if (!profile || !chapterId) return
+    const id = `${profile.id}:${chapterId}:${sid}`
+    const row = (await get('progress', id)) ||
+      { id, profileId: profile.id, chapterId, sectionId: sid }
     if (heard) row[`heard${lvl.toUpperCase()}`] = true
     else row[`read${lvl.toUpperCase()}`] = true
     row.updatedAt = new Date().toISOString()
     await put('progress', row)
-    setProgress((p) => ({ ...p, [sid]: row }))
-  }, [profile])
+    setProgress((p) => ({ ...p, [`${chapterId}:${sid}`]: row }))
+  }, [profile, chapterId])
 
   function go(v) {
     setView(v)
     window.scrollTo({ top: 0 })
   }
+
+  function openChapter(id) {
+    if (id === chapterId) { go('home'); return }
+    setCelebrate(null)
+    setSectionId(null)
+    setPack(null)
+    setChapterId(id)
+    setView('home')
+    window.scrollTo({ top: 0 })
+  }
+
+  const chapterMeta = chapters.find((c) => c.id === chapterId) || null
 
   function openSection(sid) {
     setSectionId(sid)
@@ -171,18 +235,20 @@ export default function App() {
 
       <div id="main">
         {view === 'home' && (
-          <Home pack={pack} profile={profile} progress={progress} t={t}
+          <Home pack={pack} profile={profile} progress={chapterProgress} t={t}
+            chapters={chapters} chapterId={chapterId} onPickChapter={openChapter}
+            chapterCounts={chapterProgressCounts}
             badgeCount={badgesEarned.length} onOpen={openSection} onNav={go} />
         )}
 
         {view === 'reader' && section && (
           <Reader
-            pack={pack} section={section} t={t} level={level} setLevel={setLevel}
+            pack={pack} section={section} chapterId={chapterId} t={t} level={level} setLevel={setLevel}
             onHeard={(lvl) => markRead(section.id, lvl, true)}
             onBack={() => go('home')}
-            onNext={() => {
-              const wasDone = !!(progress[section.id] && (progress[section.id].readA || progress[section.id].readB))
-              markRead(section.id, level, false)
+            onNext={async () => {
+              const wasDone = !!(chapterProgress[section.id] && (chapterProgress[section.id].readA || chapterProgress[section.id].readB))
+              await markRead(section.id, level, false)
               const next = pack.sections[sectionIdx + 1]
               const goNext = () => (next ? openSection(next.id) : go('home'))
               if (!wasDone) {
@@ -202,10 +268,10 @@ export default function App() {
           />
         )}
 
-        {view === 'ask' && <Ask pack={pack} index={index} profile={profile} t={t} onNav={go} />}
-        {view === 'practice' && <Practice pack={pack} profile={profile} t={t} />}
-        {view === 'quiz' && <Quiz pack={pack} profile={profile} t={t} lang={lang} />}
-        {view === 'teacher' && <Teacher pack={pack} t={t} lang={lang} />}
+        {view === 'ask' && <Ask pack={pack} index={index} profile={profile} chapterId={chapterId} t={t} onNav={go} />}
+        {view === 'practice' && <Practice pack={pack} profile={profile} chapterId={chapterId} t={t} />}
+        {view === 'quiz' && <Quiz pack={pack} profile={profile} chapterId={chapterId} t={t} lang={lang} />}
+        {view === 'teacher' && <Teacher pack={pack} chapterId={chapterId} chapterMeta={chapterMeta} t={t} lang={lang} />}
       </div>
 
       {celebrate && (

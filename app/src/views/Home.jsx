@@ -86,7 +86,7 @@ function Star() {
   )
 }
 
-export default function Home({ pack, profile, progress, badgeCount = 0, t, onOpen, onNav }) {
+export default function Home({ pack, profile, progress, badgeCount = 0, chapters = [], chapterId, chapterCounts = {}, onPickChapter, t, onOpen, onNav }) {
   const [streak, setStreak] = useState(0)
   useEffect(() => { touchDay(); setStreak(streakDays()) }, [])
 
@@ -96,6 +96,37 @@ export default function Home({ pack, profile, progress, badgeCount = 0, t, onOpe
 
   return (
     <main>
+      {chapters.length > 1 && (
+        <section className="chapterpick">
+          <h2 className="rise">{t('chaptersList')}</h2>
+          <ul className="chapterlist">
+            {chapters.map((c, i) => {
+              const count = chapterCounts[c.id] || { read: 0, total: c.sections || 0, pct: 0 }
+              const open = c.id === chapterId
+              return (
+                <li key={c.id} className={`rise ${TONES[(i + 2) % TONES.length]}`} style={{ animationDelay: `${0.04 * i}s` }}>
+                  <button
+                    className="chaptercard" aria-current={open ? 'true' : undefined}
+                    onClick={() => onPickChapter(c.id)}
+                  >
+                    <span className="chapternum" aria-hidden="true">{c.number || i + 1}</span>
+                    <span className="txt">
+                      <b>{c.title_hi}</b>
+                      <em lang="en">{c.title_en}</em>
+                      <span className="chapterbar">
+                        <i style={{ width: `${count.pct}%` }} />
+                        <small>{count.read} / {count.total} · {count.pct}%</small>
+                      </span>
+                    </span>
+                    <span className={open ? 'chev done' : 'chev'} aria-hidden="true">{open ? '✓' : '›'}</span>
+                  </button>
+                </li>
+              )
+            })}
+          </ul>
+        </section>
+      )}
+
       <section className="heroblock rise">
         <div className="hero-top">
           <div className="hero-copy">

@@ -1,0 +1,185 @@
+{
+ "section": "s1",
+ "level_a": "दुकान पर पैकेट पर शुद्ध लिखा होता है। आम आदमी के लिए शुद्ध का मतलब है जिसमें कोई मिलावट न हो। वैज्ञानिक के लिए ये सब मिश्रण हैं। जैसे दूध में पानी, वसा और प्रोटीन मिले होते हैं। वैज्ञानिक के लिए शुद्ध पदार्थ (pure substance) वह है जिसके सारे कण रासायनिक रूप से एक जैसे हों। शुद्ध पदार्थ में एक ही तरह का कण होता है। हमारे आस-पास ज्यादातर चीज़ें मिश्रण हैं, जैसे समुद्र का पानी, खनिज और मिट्टी। मिश्रण में एक से ज्यादा शुद्ध पदार्थ होते हैं। जिस मिश्रण की बनावट हर जगह एक जैसी हो, उसे समांगी मिश्रण (homogeneous mixture) या विलयन कहते हैं। जिस मिश्रण के हिस्से अलग-अलग दिखें और बनावट एक जैसी न हो, उसे विषमांगी मिश्रण (heterogeneous mixture) कहते हैं।",
+ "level_b": "हर पैकेट पर शुद्ध लिखा रहता है, पर वैज्ञानिक की नज़र में ये चीज़ें शुद्ध नहीं हैं। दूध पानी, वसा और प्रोटीन का मिश्रण है। वैज्ञानिक के लिए शुद्ध का मतलब है कि पदार्थ के सारे कण रासायनिक रूप से एक जैसे हों। शुद्ध पदार्थ में एक ही तरह का कण होता है, यानी वह पदार्थ का एक ही शुद्ध रूप है। हमारे आस-पास की ज्यादातर चीज़ें दो या ज्यादा शुद्ध पदार्थों के मिश्रण हैं, जैसे समुद्र का पानी, खनिज और मिट्टी। घुले हुए नमक को पानी से वाष्पीकरण से अलग किया जा सकता है, पर नमक खुद शुद्ध पदार्थ है और भौतिक प्रक्रिया से अपने रासायनिक हिस्सों में नहीं टूटता। शुद्ध पदार्थ चाहे कहीं से भी आए, उसके गुण वही रहते हैं। जिस मिश्रण की बनावट हर जगह एक जैसी हो, वह समांगी मिश्रण या विलयन है, जैसे पानी में घुला नमक। पर ऐसे मिश्रण की बनावट भी बदल सकती है, इसलिए दो समूहों के कॉपर सल्फेट विलयन का रंग अलग गहराई का था। जिस मिश्रण के अलग-अलग हिस्से दिखें, वह विषमांगी मिश्रण है, जैसे नमक और लोहे का बुरादा या तेल और पानी।",
+ "glossary": [
+  {
+   "id": "g-mixture",
+   "term_hi": "मिश्रण",
+   "term_roman": "mishran",
+   "term_en": "mixture",
+   "definition_hi": "वह पदार्थ जिसमें एक से ज्यादा शुद्ध पदार्थ मिले होते हैं।",
+   "source_quote": "Therefore, we can say that a mixture contains more than one pure substance."
+  },
+  {
+   "id": "g-pure-substance",
+   "term_hi": "शुद्ध पदार्थ",
+   "term_roman": "shuddh padarth",
+   "term_en": "pure substance",
+   "definition_hi": "वह पदार्थ जिसके सारे कण रासायनिक रूप से एक जैसे हों और जिसमें एक ही तरह का कण हो।",
+   "source_quote": "A pure substance consists of a single type of particle."
+  },
+  {
+   "id": "g-homogeneous",
+   "term_hi": "समांगी मिश्रण",
+   "term_roman": "samaangi mishran",
+   "term_en": "homogeneous mixture",
+   "definition_hi": "जिस मिश्रण की बनावट हर जगह एक जैसी हो। इसे विलयन भी कहते हैं।",
+   "source_quote": "Groups A and B have obtained a mixture which has a uniform composition throughout."
+  },
+  {
+   "id": "g-heterogeneous",
+   "term_hi": "विषमांगी मिश्रण",
+   "term_roman": "vishamaangi mishran",
+   "term_en": "heterogeneous mixture",
+   "definition_hi": "जिस मिश्रण के अलग-अलग हिस्से दिखें और बनावट हर जगह एक जैसी न हो।",
+   "source_quote": "Groups C and D have obtained mixtures, which contain physically distinct parts and have non-uniform compositions."
+  },
+  {
+   "id": "g-solution",
+   "term_hi": "विलयन",
+   "term_roman": "vilayan",
+   "term_en": "solution",
+   "definition_hi": "वह समांगी मिश्रण जिसकी बनावट पूरे में एक जैसी हो।",
+   "source_quote": "Such mixtures are called homogeneous mixtures or solutions."
+  },
+  {
+   "id": "g-component",
+   "term_hi": "घटक",
+   "term_roman": "ghatak",
+   "term_en": "component",
+   "definition_hi": "मिश्रण बनाने वाले शुद्ध पदार्थों में से एक।",
+   "source_quote": "Mixtures are constituted by more than one kind of pure form of matter."
+  }
+ ],
+ "qa": [
+  {
+   "id": "q-s1-1",
+   "q_hi": "शुद्ध पदार्थ किसे कहते हैं?",
+   "q_roman": "shuddh padarth kise kehte hain?",
+   "q_en": "What is a pure substance?",
+   "a_hi": "जिस पदार्थ के सारे कण रासायनिक रूप से एक जैसे हों, उसे शुद्ध पदार्थ कहते हैं। शुद्ध पदार्थ में एक ही तरह का कण होता है, यानी वह पदार्थ का एक ही शुद्ध रूप है।",
+   "source_quote": "When a scientist says that something is pure, it means that all the constituent particles of that substance are the same in their chemical nature.",
+   "source_section": "s1"
+  },
+  {
+   "id": "q-s1-2",
+   "q_hi": "दूध शुद्ध है या मिश्रण?",
+   "q_roman": "doodh shuddh hai ya mishran?",
+   "q_en": "Is milk pure or a mixture?",
+   "a_hi": "दूध मिश्रण है। उसमें पानी, वसा और प्रोटीन जैसे कई पदार्थ मिले होते हैं। इसलिए वैज्ञानिक के लिए दूध शुद्ध नहीं है।",
+   "source_quote": "For example, milk is actually a mixture of water, fat, proteins, etc.",
+   "source_section": "s1"
+  },
+  {
+   "id": "q-s1-3",
+   "q_hi": "समांगी और विषमांगी मिश्रण में क्या फर्क है?",
+   "q_roman": "samaangi aur vishamaangi mishran mein kya fark hai?",
+   "q_en": "What is the difference between a homogeneous and a heterogeneous mixture?",
+   "a_hi": "समांगी मिश्रण की बनावट हर जगह एक जैसी होती है, जैसे पानी में घुला नमक। विषमांगी मिश्रण में अलग-अलग हिस्से दिखते हैं और बनावट एक जैसी नहीं होती, जैसे नमक और लोहे का बुरादा।",
+   "source_quote": "Groups C and D have obtained mixtures, which contain physically distinct parts and have non-uniform compositions.",
+   "source_section": "s1"
+  },
+  {
+   "id": "q-s1-4",
+   "q_hi": "पानी में घुला नमक अलग किया जा सकता है, तो क्या नमक भी मिश्रण है?",
+   "q_roman": "paani mein ghula namak alag kiya ja sakta hai, to kya namak bhi mishran hai?",
+   "q_en": "Dissolved salt can be separated from water, so is salt itself a mixture?",
+   "a_hi": "नहीं। घुले हुए नमक को पानी से वाष्पीकरण जैसी भौतिक प्रक्रिया से अलग किया जा सकता है, पर सोडियम क्लोराइड खुद शुद्ध पदार्थ है। उसे भौतिक प्रक्रिया से उसके रासायनिक हिस्सों में नहीं तोड़ा जा सकता।",
+   "source_quote": "However, sodium chloride is itself a pure substance and cannot be separated by physical process into its chemical constituents.",
+   "source_section": "s1"
+  },
+  {
+   "id": "q-s1-5",
+   "q_hi": "एक ही तरह के समांगी मिश्रण की बनावट बदल सकती है?",
+   "q_roman": "ek hi tarah ke samaangi mishran ki banaavat badal sakti hai?",
+   "q_en": "Can the composition of a homogeneous mixture vary?",
+   "a_hi": "हाँ। दो समूहों ने कॉपर सल्फेट का विलयन बनाया, पर दोनों का रंग अलग गहराई का था। इससे पता चलता है कि समांगी मिश्रण की बनावट बदल सकती है।",
+   "source_quote": "This shows that a homogeneous mixture can have a variable composition.",
+   "source_section": "s1"
+  }
+ ],
+ "practice": [
+  {
+   "id": "p-s1-1",
+   "q_hi": "वैज्ञानिक के लिए शुद्ध का क्या मतलब है?",
+   "q_en": "What does pure mean to a scientist?",
+   "options": [
+    {
+     "hi": "जिसमें कोई मिलावट न हो",
+     "en": "That it has no adulteration"
+    },
+    {
+     "hi": "जिसके सारे कण रासायनिक रूप से एक जैसे हों",
+     "en": "That all its particles are the same in chemical nature"
+    },
+    {
+     "hi": "जिसका रंग साफ हो",
+     "en": "That its colour is clear"
+    },
+    {
+     "hi": "जो बंद पैकेट में आता हो",
+     "en": "That it comes in a sealed pack"
+    }
+   ],
+   "correct_index": 1,
+   "worked_hi": "आम आदमी के लिए शुद्ध का मतलब मिलावट न होना है। वैज्ञानिक के लिए शुद्ध का मतलब है कि पदार्थ के सारे कण रासायनिक रूप से एक जैसे हों। रंग या पैकेट से यह तय नहीं होता, इसलिए बाकी तीनों विकल्प गलत हैं।",
+   "source_quote": "When a scientist says that something is pure, it means that all the constituent particles of that substance are the same in their chemical nature.",
+   "source_section": "s1"
+  },
+  {
+   "id": "p-s1-2",
+   "q_hi": "दो समूहों ने कॉपर सल्फेट का विलयन बनाया, पर रंग की गहराई अलग थी। इससे क्या पता चलता है?",
+   "q_en": "Two groups made copper sulphate solution but the colour intensity differed. What does this show?",
+   "options": [
+    {
+     "hi": "समांगी मिश्रण की बनावट बदल सकती है",
+     "en": "A homogeneous mixture can have a variable composition"
+    },
+    {
+     "hi": "विलयन विषमांगी मिश्रण होता है",
+     "en": "A solution is a heterogeneous mixture"
+    },
+    {
+     "hi": "रंग से मिश्रण का प्रकार तय होता है",
+     "en": "Colour decides the type of mixture"
+    },
+    {
+     "hi": "कॉपर सल्फेट शुद्ध पदार्थ नहीं है",
+     "en": "Copper sulphate is not a pure substance"
+    }
+   ],
+   "correct_index": 0,
+   "worked_hi": "दोनों समूहों का विलयन समांगी था, यानी बनावट हर जगह एक जैसी थी। फिर भी रंग की गहराई अलग थी, क्योंकि दोनों ने अलग मात्रा में कॉपर सल्फेट घोला। इसलिए समांगी मिश्रण की बनावट बदल सकती है। विलयन समांगी होता है, विषमांगी नहीं।",
+   "source_quote": "This shows that a homogeneous mixture can have a variable composition.",
+   "source_section": "s1"
+  },
+  {
+   "id": "p-s1-3",
+   "q_hi": "पानी में घुला हुआ नमक किस भौतिक प्रक्रिया से अलग किया जा सकता है?",
+   "q_en": "By which physical process can dissolved salt be separated from water?",
+   "options": [
+    {
+     "hi": "वाष्पीकरण",
+     "en": "Evaporation"
+    },
+    {
+     "hi": "निस्पंदन",
+     "en": "Filtration"
+    },
+    {
+     "hi": "अपने आप नीचे बैठ जाने से",
+     "en": "By settling down on its own"
+    },
+    {
+     "hi": "रोशनी फैलाने से",
+     "en": "By scattering light"
+    }
+   ],
+   "correct_index": 0,
+   "worked_hi": "पाठ में लिखा है कि घुले हुए सोडियम क्लोराइड को पानी से वाष्पीकरण की भौतिक प्रक्रिया से अलग किया जा सकता है। इसलिए सही उत्तर वाष्पीकरण है। बाकी तीनों विकल्पों का इस काम के लिए पाठ में जिक्र नहीं है।",
+   "source_quote": "We know that dissolved sodium chloride can be separated from water by the physical process of evaporation.",
+   "source_section": "s1"
+  }
+ ]
+}

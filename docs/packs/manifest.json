@@ -1,0 +1,22 @@
+{
+  "chapters": [
+    {
+      "id": "ch01",
+      "class": 9,
+      "subject": "Science",
+      "title_hi": "हमारे आस-पास के पदार्थ",
+      "title_en": "Matter in Our Surroundings",
+      "sections": 5,
+      "number": 1
+    },
+    {
+      "id": "ch02",
+      "class": 9,
+      "subject": "Science",
+      "title_hi": "क्या हमारे आस-पास के पदार्थ शुद्ध हैं",
+      "title_en": "Is Matter Around Us Pure?",
+      "sections": 4,
+      "number": 2
+    }
+  ]
+}

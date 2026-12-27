@@ -4,7 +4,7 @@ import { passageFor } from '../lib/pack.js'
 import { put } from '../lib/db.js'
 import { ping } from '../lib/stats.js'
 
-export default function Ask({ pack, index, profile, t, onNav }) {
+export default function Ask({ pack, index, profile, chapterId, t, onNav }) {
   const [q, setQ] = useState('')
   const [result, setResult] = useState(null)
 
@@ -44,7 +44,7 @@ export default function Ask({ pack, index, profile, t, onNav }) {
     setResult({ query, ...answer })
     put('asklogs', {
       id: `ask-${Date.now()}-${Math.floor(Math.random() * 1e6)}`,
-      profileId: profile.id, query, matched: answer.kind, at: new Date().toISOString()
+      profileId: profile.id, chapterId, query, matched: answer.kind, at: new Date().toISOString()
     }).then(ping).catch(() => {})
   }
 

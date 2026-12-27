@@ -1,7 +1,7 @@
 [
  "./.nojekyll",
- "./assets/index-1xBqKajN.js",
- "./assets/index-CluT1dwd.css",
+ "./assets/index-CrIwx19h.js",
+ "./assets/index-CxO8Zck3.css",
  "./fonts/Baloo2-600.ttf",
  "./fonts/Baloo2-700.ttf",
  "./icon-192.png",
@@ -18,5 +18,15 @@
  "./packs/ch01/audio/s4-b.mp3",
  "./packs/ch01/audio/s5-a.mp3",
  "./packs/ch01/audio/s5-b.mp3",
- "./packs/ch01/pack.json"
+ "./packs/ch01/pack.json",
+ "./packs/ch02/audio/s1-a.mp3",
+ "./packs/ch02/audio/s1-b.mp3",
+ "./packs/ch02/audio/s2-a.mp3",
+ "./packs/ch02/audio/s2-b.mp3",
+ "./packs/ch02/audio/s3-a.mp3",
+ "./packs/ch02/audio/s3-b.mp3",
+ "./packs/ch02/audio/s4-a.mp3",
+ "./packs/ch02/audio/s4-b.mp3",
+ "./packs/ch02/pack.json",
+ "./packs/manifest.json"
 ]

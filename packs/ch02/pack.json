@@ -1,0 +1,1629 @@
+{
+ "chapter": {
+  "id": "ch02",
+  "class": 9,
+  "subject": "Science",
+  "board": "NCERT",
+  "chapter_number": 2,
+  "title_en": "Is Matter Around Us Pure?",
+  "title_hi": "क्या हमारे आस-पास के पदार्थ शुद्ध हैं",
+  "source_note": "Body text of NCERT Class IX Science, Chapter 2. Figures, activity boxes, 'More to know' boxes, Table 2.2, in-text questions, exercises and footnotes are left out, with three exceptions: the two bullets of Activity 2.1 that name homogeneous and heterogeneous mixtures are included, because the chapter's own question asks for the difference between them; the worked Example 2.1 is included, with its working written on one line; and Table 2.1 and the graphical organiser are included as text, Table 2.1 row by row with its column labels, and the organiser as an indented list. Numbered sub-sub-headings (2.1.1 etc.) and the unnumbered list headings ('Examples:', 'Properties of a Solution', 'Properties of a Suspension', 'Properties of a Colloid') are not paragraphs; their list items are kept as separate paragraphs. The three concentration formulae are written on one line. Paragraph text is otherwise unchanged."
+ },
+ "sections": [
+  {
+   "id": "s1",
+   "number": "2.1",
+   "title_hi": "मिश्रण क्या है?",
+   "title_en": "What is a Mixture?",
+   "source": [
+    {
+     "id": "s1p1",
+     "text": "Have you ever noticed the word 'pure' written on the packs of these consumables? For a common person pure means having no adulteration. But, for a scientist all these things are actually mixtures of different substances and hence not pure. For example, milk is actually a mixture of water, fat, proteins, etc. When a scientist says that something is pure, it means that all the constituent particles of that substance are the same in their chemical nature. A pure substance consists of a single type of particle. In other words, a substance is a pure single form of matter."
+    },
+    {
+     "id": "s1p2",
+     "text": "As we look around, we can see that most of the matter around us exists as mixtures of two or more pure components, for example, sea water, minerals, soil, etc., are all mixtures."
+    },
+    {
+     "id": "s1p3",
+     "text": "Mixtures are constituted by more than one kind of pure form of matter. We know that dissolved sodium chloride can be separated from water by the physical process of evaporation. However, sodium chloride is itself a pure substance and cannot be separated by physical process into its chemical constituents. Similarly, sugar is a substance which contains only one kind of pure matter and its composition is the same throughout."
+    },
+    {
+     "id": "s1p4",
+     "text": "Soft drink and soil are not single pure substances. Whatever the source of a pure substance may be, it will always have the same characteristic properties."
+    },
+    {
+     "id": "s1p5",
+     "text": "Therefore, we can say that a mixture contains more than one pure substance."
+    },
+    {
+     "id": "s1p6",
+     "text": "Depending upon the nature of the components that form a mixture, we can have different types of mixtures."
+    },
+    {
+     "id": "s1p7",
+     "text": "Groups A and B have obtained a mixture which has a uniform composition throughout. Such mixtures are called homogeneous mixtures or solutions. Some other examples of such mixtures are: (i) salt dissolved in water and (ii) sugar dissolved in water. Compare the colour of the solutions of the two groups. Though both the groups have obtained copper sulphate solution but the intensity of colour of the solutions is different. This shows that a homogeneous mixture can have a variable composition."
+    },
+    {
+     "id": "s1p8",
+     "text": "Groups C and D have obtained mixtures, which contain physically distinct parts and have non-uniform compositions. Such mixtures are called heterogeneous mixtures. Mixtures of sodium chloride and iron filings, salt and sulphur, and oil and water are examples of heterogeneous mixtures."
+    },
+    {
+     "id": "s1p9",
+     "text": "Now, we shall learn about solutions, suspensions and colloidal solutions in the following sections."
+    }
+   ],
+   "levels": {
+    "a": {
+     "text": "दुकान पर पैकेट पर शुद्ध लिखा होता है। आम आदमी के लिए शुद्ध का मतलब है जिसमें कोई मिलावट न हो। वैज्ञानिक के लिए ये सब मिश्रण हैं। जैसे दूध में पानी, वसा और प्रोटीन मिले होते हैं। वैज्ञानिक के लिए शुद्ध पदार्थ (pure substance) वह है जिसके सारे कण रासायनिक रूप से एक जैसे हों। शुद्ध पदार्थ में एक ही तरह का कण होता है। हमारे आस-पास ज्यादातर चीज़ें मिश्रण हैं, जैसे समुद्र का पानी, खनिज और मिट्टी। मिश्रण में एक से ज्यादा शुद्ध पदार्थ होते हैं। जिस मिश्रण की बनावट हर जगह एक जैसी हो, उसे समांगी मिश्रण (homogeneous mixture) या विलयन कहते हैं। जिस मिश्रण के हिस्से अलग-अलग दिखें और बनावट एक जैसी न हो, उसे विषमांगी मिश्रण (heterogeneous mixture) कहते हैं।",
+     "audio": "audio/s1-a.mp3",
+     "seconds": 44.4
+    },
+    "b": {
+     "text": "हर पैकेट पर शुद्ध लिखा रहता है, पर वैज्ञानिक की नज़र में ये चीज़ें शुद्ध नहीं हैं। दूध पानी, वसा और प्रोटीन का मिश्रण है। वैज्ञानिक के लिए शुद्ध का मतलब है कि पदार्थ के सारे कण रासायनिक रूप से एक जैसे हों। शुद्ध पदार्थ में एक ही तरह का कण होता है, यानी वह पदार्थ का एक ही शुद्ध रूप है। हमारे आस-पास की ज्यादातर चीज़ें दो या ज्यादा शुद्ध पदार्थों के मिश्रण हैं, जैसे समुद्र का पानी, खनिज और मिट्टी। घुले हुए नमक को पानी से वाष्पीकरण से अलग किया जा सकता है, पर नमक खुद शुद्ध पदार्थ है और भौतिक प्रक्रिया से अपने रासायनिक हिस्सों में नहीं टूटता। शुद्ध पदार्थ चाहे कहीं से भी आए, उसके गुण वही रहते हैं। जिस मिश्रण की बनावट हर जगह एक जैसी हो, वह समांगी मिश्रण या विलयन है, जैसे पानी में घुला नमक। पर ऐसे मिश्रण की बनावट भी बदल सकती है, इसलिए दो समूहों के कॉपर सल्फेट विलयन का रंग अलग गहराई का था। जिस मिश्रण के अलग-अलग हिस्से दिखें, वह विषमांगी मिश्रण है, जैसे नमक और लोहे का बुरादा या तेल और पानी।",
+     "audio": "audio/s1-b.mp3",
+     "seconds": 61.5
+    }
+   },
+   "glossary": [
+    "g-mixture",
+    "g-pure-substance",
+    "g-homogeneous",
+    "g-heterogeneous",
+    "g-solution",
+    "g-component"
+   ],
+   "qa": [
+    "q-s1-1",
+    "q-s1-2",
+    "q-s1-3",
+    "q-s1-4",
+    "q-s1-5"
+   ],
+   "practice": [
+    "p-s1-1",
+    "p-s1-2",
+    "p-s1-3"
+   ]
+  },
+  {
+   "id": "s2",
+   "number": "2.2",
+   "title_hi": "विलयन क्या है?",
+   "title_en": "What is a Solution?",
+   "source": [
+    {
+     "id": "s2p1",
+     "text": "A solution is a homogeneous mixture of two or more substances. You come across various types of solutions in your daily life. Lemonade, soda water, etc., are all examples of solutions. Usually we think of a solution as a liquid that contains either a solid, liquid or a gas dissolved in it. But, we can also have solid solutions (alloys) and gaseous solutions (air). In a solution there is homogeneity at the particle level. For example, lemonade tastes the same throughout. This shows that particles of sugar or salt are evenly distributed in the solution."
+    },
+    {
+     "id": "s2p2",
+     "text": "A solution has a solvent and a solute as its components. The component of the solution that dissolves the other component in it (usually the component present in larger amount) is called the solvent. The component of the solution that is dissolved in the solvent (usually present in lesser quantity) is called the solute."
+    },
+    {
+     "id": "s2p3",
+     "text": "(i) A solution of sugar in water is a solid in liquid solution. In this solution, sugar is the solute and water is the solvent."
+    },
+    {
+     "id": "s2p4",
+     "text": "(ii) A solution of iodine in alcohol known as 'tincture of iodine', has iodine (solid) as the solute and alcohol (liquid) as the solvent."
+    },
+    {
+     "id": "s2p5",
+     "text": "(iii) Aerated drinks like soda water, etc., are gas in liquid solutions. These contain carbon dioxide (gas) as solute and water (liquid) as solvent."
+    },
+    {
+     "id": "s2p6",
+     "text": "(iv) Air is a mixture of gas in gas. Air is a homogeneous mixture of a number of gases. Its two main constituents are: oxygen (21%) and nitrogen (78%). The other gases are present in very small quantities."
+    },
+    {
+     "id": "s2p7",
+     "text": "A solution is a homogeneous mixture."
+    },
+    {
+     "id": "s2p8",
+     "text": "The particles of a solution are smaller than 1 nm (10-9 metre) in diameter. So, they cannot be seen by naked eyes."
+    },
+    {
+     "id": "s2p9",
+     "text": "Because of very small particle size, they do not scatter a beam of light passing through the solution. So, the path of light is not visible in a solution."
+    },
+    {
+     "id": "s2p10",
+     "text": "The solute particles cannot be separated from the mixture by the process of filtration. The solute particles do not settle down when left undisturbed, that is, a solution is stable."
+    },
+    {
+     "id": "s2p11",
+     "text": "In activity 2.2, we observed that groups A and B obtained different shades of solutions. So, we understand that in a solution the relative proportion of the solute and solvent can be varied. Depending upon the amount of solute present in a solution, it can be called dilute, concentrated or saturated solution. Dilute and concentrated are comparative terms. In activity 2.2, the solution obtained by group A is dilute as compared to that obtained by group B."
+    },
+    {
+     "id": "s2p12",
+     "text": "Is the amount of salt and sugar or barium chloride, that can be dissolved in water at a given temperature, the same?"
+    },
+    {
+     "id": "s2p13",
+     "text": "At any particular temperature, a solution that has dissolved as much solute as it is capable of dissolving, is said to be a saturated solution. In other words, when no more solute can be dissolved in a solution at a given temperature, it is called a saturated solution. The amount of the solute present in the saturated solution at this temperature is called its solubility."
+    },
+    {
+     "id": "s2p14",
+     "text": "If the amount of solute contained in a solution is less than the saturation level, it is called an unsaturated solution."
+    },
+    {
+     "id": "s2p15",
+     "text": "What would happen if you were to take a saturated solution at a certain temperature and cool it slowly."
+    },
+    {
+     "id": "s2p16",
+     "text": "We can infer from the above activity that different substances in a given solvent have different solubilities at the same temperature."
+    },
+    {
+     "id": "s2p17",
+     "text": "The concentration of a solution is the amount (mass or volume) of solute present in a given amount (mass or volume) of solution."
+    },
+    {
+     "id": "s2p18",
+     "text": "There are various ways of expressing the concentration of a solution, but here we will learn only three methods."
+    },
+    {
+     "id": "s2p19",
+     "text": "(i) Mass by mass percentage of a solution = (Mass of solute / Mass of solution) ×100"
+    },
+    {
+     "id": "s2p20",
+     "text": "(ii) Mass by volume percentage of a solution = (Mass of solute / Volume of solution) ×100"
+    },
+    {
+     "id": "s2p21",
+     "text": "(iii) Volume by volume percentage of a solution = (Volume of solute / Volume of solution) ×100"
+    },
+    {
+     "id": "s2p22",
+     "text": "Example 2.1 A solution contains 40 g of common salt in 320 g of water. Calculate the concentration in terms of mass by mass percentage of the solution. Solution: Mass of solute (salt) = 40 g; Mass of solvent (water) = 320 g; We know, Mass of solution = Mass of solute + Mass of solvent = 40 g + 320 g = 360 g; Mass percentage of solution = (Mass of solute / Mass of solution) ×100 = (40 / 360) ×100 = 11.1%"
+    },
+    {
+     "id": "s2p23",
+     "text": "Non-homogeneous systems, like those obtained by group C in activity 2.2, in which solids are dispersed in liquids, are called suspensions. A suspension is a heterogeneous mixture in which the solute particles do not dissolve but remain suspended throughout the bulk of the medium. Particles of a suspension are visible to the naked eye."
+    },
+    {
+     "id": "s2p24",
+     "text": "Suspension is a heterogeneous mixture."
+    },
+    {
+     "id": "s2p25",
+     "text": "The particles of a suspension can be seen by the naked eye."
+    },
+    {
+     "id": "s2p26",
+     "text": "The particles of a suspension scatter a beam of light passing through it and make its path visible."
+    },
+    {
+     "id": "s2p27",
+     "text": "The solute particles settle down when a suspension is left undisturbed, that is, a suspension is unstable. They can be separated from the mixture by the process of filtration. When the particles settle down, the suspension breaks and it does not scatter light any more."
+    },
+    {
+     "id": "s2p28",
+     "text": "The mixture obtained by group D in activity 2.2 is called a colloid or a colloidal solution. The particles of a colloid are uniformly spread throughout the solution. Due to the relatively smaller size of particles, as compared to that of a suspension, the mixture appears to be homogeneous. But actually, a colloidal solution is a heterogeneous mixture, for example, milk."
+    },
+    {
+     "id": "s2p29",
+     "text": "Because of the small size of colloidal particles, we cannot see them with naked eyes. But, these particles can easily scatter a beam of visible light as observed in activity 2.2. This scattering of a beam of light is called the Tyndall effect after the name of the scientist who discovered this effect."
+    },
+    {
+     "id": "s2p30",
+     "text": "Tyndall effect can also be observed when a fine beam of light enters a room through a small hole. This happens due to the scattering of light by the particles of dust and smoke in the air."
+    },
+    {
+     "id": "s2p31",
+     "text": "Tyndall effect can be observed when sunlight passes through the canopy of a dense forest. In the forest, mist contains tiny droplets of water, which act as particles of colloid dispersed in air."
+    },
+    {
+     "id": "s2p32",
+     "text": "A colloid is a heterogeneous mixture."
+    },
+    {
+     "id": "s2p33",
+     "text": "The size of particles of a colloid is too small to be individually seen with naked eyes."
+    },
+    {
+     "id": "s2p34",
+     "text": "Colloids are big enough to scatter a beam of light passing through it and make its path visible."
+    },
+    {
+     "id": "s2p35",
+     "text": "They do not settle down when left undisturbed, that is, a colloid is quite stable."
+    },
+    {
+     "id": "s2p36",
+     "text": "They cannot be separated from the mixture by the process of filtration. But, a special technique of separation known as centrifugation (perform activity 2.5), can be used to separate the colloidal particles."
+    },
+    {
+     "id": "s2p37",
+     "text": "The components of a colloidal solution are the dispersed phase and the dispersion medium. The solute-like component or the dispersed particles in a colloid form the dispersed phase, and the component in which the dispersed phase is suspended is known as the dispersing medium. Colloids are classified according to the state (solid, liquid or gas) of the dispersing medium and the dispersed phase. A few common examples are given in Table 2.1. From this table you can see that they are very common everyday life."
+    },
+    {
+     "id": "s2p38",
+     "text": "Table 2.1: Common examples of colloids"
+    },
+    {
+     "id": "s2p39",
+     "text": "Dispersed phase: Liquid; Dispersing Medium: Gas; Type: Aerosol; Example: Fog, clouds, mist"
+    },
+    {
+     "id": "s2p40",
+     "text": "Dispersed phase: Solid; Dispersing Medium: Gas; Type: Aerosol; Example: Smoke, automobile exhaust"
+    },
+    {
+     "id": "s2p41",
+     "text": "Dispersed phase: Gas; Dispersing Medium: Liquid; Type: Foam; Example: Shaving cream"
+    },
+    {
+     "id": "s2p42",
+     "text": "Dispersed phase: Liquid; Dispersing Medium: Liquid; Type: Emulsion; Example: Milk, face cream"
+    },
+    {
+     "id": "s2p43",
+     "text": "Dispersed phase: Solid; Dispersing Medium: Liquid; Type: Sol; Example: Milk of magnesia, mud"
+    },
+    {
+     "id": "s2p44",
+     "text": "Dispersed phase: Gas; Dispersing Medium: Solid; Type: Foam; Example: Foam, rubber, sponge, pumice"
+    },
+    {
+     "id": "s2p45",
+     "text": "Dispersed phase: Liquid; Dispersing Medium: Solid; Type: Gel; Example: Jelly, cheese, butter"
+    },
+    {
+     "id": "s2p46",
+     "text": "Dispersed phase: Solid; Dispersing Medium: Solid; Type: Solid Sol; Example: Coloured gemstone, milky glass"
+    }
+   ],
+   "levels": {
+    "a": {
+     "text": "विलयन (solution) दो या दो से ज्यादा पदार्थों का समांगी मिश्रण है। नींबू पानी और सोडा वाटर विलयन हैं। विलयन में दो घटक होते हैं। जो दूसरे पदार्थ को घोलता है, उसे विलायक (solvent) कहते हैं। जो घुल जाता है, उसे विलेय (solute) कहते हैं। चीनी के पानी में चीनी विलेय है और पानी विलायक। विलयन के कण बहुत छोटे होते हैं, 1 nm से भी छोटे। इसलिए वे आँखों से नहीं दिखते और रोशनी को नहीं फैलाते। वे नीचे नहीं बैठते और छानकर अलग नहीं होते। जिस मिश्रण में ठोस कण घुलते नहीं और नीचे बैठ जाते हैं, वह निलंबन (suspension) है। जो मिश्रण रोशनी को फैला दे, वह कोलॉइड (colloid) है।",
+     "audio": "audio/s2-a.mp3",
+     "seconds": 39.1
+    },
+    "b": {
+     "text": "विलयन दो या दो से ज्यादा पदार्थों का समांगी मिश्रण है, जिसमें कण के स्तर तक बनावट एक जैसी रहती है। नींबू पानी, सोडा वाटर और मीठा पानी सब विलयन हैं। विलयन में दो घटक होते हैं। जो घोलता है वह विलायक है और जो घुल जाता है वह विलेय। ज्यादा मात्रा में मौजूद घटक आमतौर पर विलायक होता है। विलयन के कण 1 nm से छोटे होते हैं, इसलिए आँखों से नहीं दिखते, रोशनी नहीं फैलाते और छानकर अलग नहीं होते। वे नीचे भी नहीं बैठते, यानी विलयन स्थिर होता है। किसी ताप पर विलेय की जितनी मात्रा घुल सकती है, उतनी घुल जाने पर विलयन संतृप्त कहलाता है। उससे कम मात्रा वाला विलयन असंतृप्त होता है। विलयन में विलेय की मात्रा को सांद्रता कहते हैं। जिस मिश्रण में ठोस कण घुलते नहीं, बल्कि पूरे माध्यम में लटके रहते हैं, वह निलंबन है। निलंबन के कण दिखते हैं, रोशनी फैलाते हैं और छोड़ देने पर नीचे बैठ जाते हैं। कोलॉइड के कण बहुत छोटे होते हैं, दिखते नहीं, पर रोशनी की किरण का रास्ता दिखा देते हैं। इसे टिंडल प्रभाव कहते हैं।",
+     "audio": "audio/s2-b.mp3",
+     "seconds": 63.3
+    }
+   },
+   "glossary": [
+    "g-solution",
+    "g-solute",
+    "g-solvent",
+    "g-saturated",
+    "g-concentration",
+    "g-suspension",
+    "g-colloid",
+    "g-tyndall"
+   ],
+   "qa": [
+    "q-s2-1",
+    "q-s2-2",
+    "q-s2-3",
+    "q-s2-4",
+    "q-s2-5"
+   ],
+   "practice": [
+    "p-s2-1",
+    "p-s2-2",
+    "p-s2-3"
+   ]
+  },
+  {
+   "id": "s3",
+   "number": "2.3",
+   "title_hi": "भौतिक एवं रासायनिक परिवर्तन",
+   "title_en": "Physical and Chemical Changes",
+   "source": [
+    {
+     "id": "s3p1",
+     "text": "In the previous chapter, we have learnt about a few physical properties of matter. The properties that can be observed and specified like colour, hardness, rigidity, fluidity, density, melting point, boiling point etc. are the physical properites."
+    },
+    {
+     "id": "s3p2",
+     "text": "The interconversion of states is a physical change because these changes occur without a change in composition and no change in the chemical nature of the substance. Although ice, water and water vapour all look different and display different physical properties, they are chemically the same."
+    },
+    {
+     "id": "s3p3",
+     "text": "Both water and cooking oil are liquid but their chemical characteristics are different. They differ in odour and inflammability. We know that oil burns in air whereas water extinguishes fire. It is this chemical property of oil that makes it different from water. Burning is a chemical change. During this process one substance reacts with another to undergo a change in chemical composition. Chemical change brings change in the chemical properties of matter and we get new substances. A chemical change is also called a chemical reaction."
+    },
+    {
+     "id": "s3p4",
+     "text": "During burning of a candle, both physical and chemical changes take place. Can you distinguish these?"
+    }
+   ],
+   "levels": {
+    "a": {
+     "text": "जो गुण हम देख सकते हैं या बता सकते हैं, वे भौतिक गुण (physical property) हैं। रंग, कठोरता, घनत्व, गलनांक और क्वथनांक भौतिक गुण हैं। बर्फ, पानी और भाप देखने में अलग हैं, पर रासायनिक रूप से एक ही हैं। एक अवस्था से दूसरी अवस्था में बदलना भौतिक परिवर्तन (physical change) है। इसमें पदार्थ की बनावट और रासायनिक प्रकृति नहीं बदलती। पानी और खाने का तेल दोनों द्रव हैं, पर उनके रासायनिक गुण अलग हैं। तेल जलता है और पानी आग बुझाता है। जलना रासायनिक परिवर्तन (chemical change) है। इसमें नया पदार्थ बनता है। रासायनिक परिवर्तन को रासायनिक अभिक्रिया भी कहते हैं। मोमबत्ती जलने में दोनों तरह के परिवर्तन होते हैं।",
+     "audio": "audio/s3-a.mp3",
+     "seconds": 43.6
+    },
+    "b": {
+     "text": "पिछले अध्याय में हमने पदार्थ के कुछ भौतिक गुण पढ़े थे। जो गुण देखे और बताए जा सकते हैं, जैसे रंग, कठोरता, दृढ़ता, तरलता, घनत्व, गलनांक और क्वथनांक, वे भौतिक गुण हैं। अवस्थाओं का आपस में बदलना भौतिक परिवर्तन है, क्योंकि इसमें पदार्थ की बनावट नहीं बदलती और रासायनिक प्रकृति भी वही रहती है। बर्फ, पानी और भाप दिखने में अलग हैं और उनके भौतिक गुण भी अलग हैं, पर रासायनिक रूप से वे एक ही हैं। पानी और खाने का तेल दोनों द्रव हैं, पर उनके रासायनिक गुण अलग हैं। वे गंध और ज्वलनशीलता में फर्क दिखाते हैं। तेल हवा में जलता है, जबकि पानी आग बुझाता है। तेल का यही रासायनिक गुण उसे पानी से अलग बनाता है। जलना रासायनिक परिवर्तन है। इसमें एक पदार्थ दूसरे पदार्थ से क्रिया करके अपनी रासायनिक बनावट बदल देता है। रासायनिक परिवर्तन से नए पदार्थ मिलते हैं, और इसे रासायनिक अभिक्रिया भी कहते हैं। मोमबत्ती जलने में भौतिक और रासायनिक, दोनों परिवर्तन होते हैं।",
+     "audio": "audio/s3-b.mp3",
+     "seconds": 62.8
+    }
+   },
+   "glossary": [
+    "g-physical-property",
+    "g-physical-change",
+    "g-chemical-change",
+    "g-chemical-reaction",
+    "g-inflammability"
+   ],
+   "qa": [
+    "q-s3-1",
+    "q-s3-2",
+    "q-s3-3",
+    "q-s3-4",
+    "q-s3-5"
+   ],
+   "practice": [
+    "p-s3-1",
+    "p-s3-2",
+    "p-s3-3"
+   ]
+  },
+  {
+   "id": "s4",
+   "number": "2.4",
+   "title_hi": "शुद्ध पदार्थों के क्या प्रकार हैं?",
+   "title_en": "What are the Types of Pure Substances?",
+   "source": [
+    {
+     "id": "s4p1",
+     "text": "On the basis of their chemical composition, substances can be classified either as elements or compounds."
+    },
+    {
+     "id": "s4p2",
+     "text": "Robert Boyle was the first scientist to use the term element in 1661. Antoine Laurent Lavoisier (1743–94), a French chemist, was the first to establish an experimentally useful definition of an element. He defined an element as a basic form of matter that cannot be broken down into simpler substances by chemical reactions."
+    },
+    {
+     "id": "s4p3",
+     "text": "Elements can be normally divided into metals, non-metals and metalloids."
+    },
+    {
+     "id": "s4p4",
+     "text": "Metals usually show some or all of the following properties:"
+    },
+    {
+     "id": "s4p5",
+     "text": "They have a lustre (shine)."
+    },
+    {
+     "id": "s4p6",
+     "text": "They have silvery-grey or golden-yellow colour."
+    },
+    {
+     "id": "s4p7",
+     "text": "They conduct heat and electricity."
+    },
+    {
+     "id": "s4p8",
+     "text": "They are ductile (can be drawn into wires)."
+    },
+    {
+     "id": "s4p9",
+     "text": "They are malleable (can be hammered into thin sheets)."
+    },
+    {
+     "id": "s4p10",
+     "text": "They are sonorous (make a ringing sound when hit)."
+    },
+    {
+     "id": "s4p11",
+     "text": "Examples of metals are gold, silver, copper, iron, sodium, potassium etc. Mercury is the only metal that is liquid at room temperature."
+    },
+    {
+     "id": "s4p12",
+     "text": "Non-metals usually show some or all of the following properties:"
+    },
+    {
+     "id": "s4p13",
+     "text": "They display a variety of colours."
+    },
+    {
+     "id": "s4p14",
+     "text": "They are poor conductors of heat and electricity."
+    },
+    {
+     "id": "s4p15",
+     "text": "They are not lustrous, sonorous or malleable."
+    },
+    {
+     "id": "s4p16",
+     "text": "Examples of non-metals are hydrogen, oxygen, iodine, carbon (coal, coke), bromine, chlorine etc. Some elements have intermediate properties between those of metals and non-metals, they are called metalloids; examples are boron, silicon, germanium, etc."
+    },
+    {
+     "id": "s4p17",
+     "text": "A compound is a substance composed of two or more elements, chemically combined with one another in a fixed proportion."
+    },
+    {
+     "id": "s4p18",
+     "text": "What do we get when two or more elements are combined?"
+    },
+    {
+     "id": "s4p19",
+     "text": "The gas obtained by Group I is hydrogen, it is colourless, odourless and combustible - it is not advised to do the combustion test for hydrogen in the class. The gas obtained by Group II is hydrogen sulphide. It is a colourless gas with the smell of rotten eggs."
+    },
+    {
+     "id": "s4p20",
+     "text": "You must have observed that the products obtained by both the groups show different properties, though the starting materials were the same. Group I has carried out the activity involving a physical change whereas in case of Group II, a chemical change (a chemical reaction) has taken place."
+    },
+    {
+     "id": "s4p21",
+     "text": "The material obtained by group I is a mixture of the two substances. The substances given are the elements - iron and sulphur."
+    },
+    {
+     "id": "s4p22",
+     "text": "The properties of the mixture are the same as that of its constituents."
+    },
+    {
+     "id": "s4p23",
+     "text": "The material obtained by group II is a compound."
+    },
+    {
+     "id": "s4p24",
+     "text": "On heating the two elements strongly we get a compound, which has totally different properties compared to the combining elements."
+    },
+    {
+     "id": "s4p25",
+     "text": "The composition of a compound is the same throughout. We can also observe that the texture and the colour of the compound are the same throughout. Thus, we can summarise the physical and chemical nature of matter in the following outline:"
+    },
+    {
+     "id": "s4p26",
+     "text": "Matter (Solid, Liquid or Gas)"
+    },
+    {
+     "id": "s4p27",
+     "text": "  Pure Substance"
+    },
+    {
+     "id": "s4p28",
+     "text": "    Elements: Cannot be broken down to simpler substances; for example, copper, oxygen, iron, hydrogen, mercury, etc."
+    },
+    {
+     "id": "s4p29",
+     "text": "    Compounds: Have fixed composition; Can be broken down into elements by chemical or electrochemical reactions; for example, water, methane, sugar, salt, etc."
+    },
+    {
+     "id": "s4p30",
+     "text": "  Mixtures (No Fixed Composition)"
+    },
+    {
+     "id": "s4p31",
+     "text": "    Homogeneous: Uniform composition; for example, sugar in water, salt in water, sulphur in carbon disulphide, water in alcohol, etc."
+    },
+    {
+     "id": "s4p32",
+     "text": "    Heterogeneous: Non-uniform composition; for example, sand and salt, sugar and salt, water in oil, etc."
+    }
+   ],
+   "levels": {
+    "a": {
+     "text": "रासायनिक बनावट के आधार पर शुद्ध पदार्थ दो तरह के होते हैं: तत्व (element) और यौगिक (compound)। तत्व पदार्थ का मूल रूप है। उसे रासायनिक अभिक्रिया से और सरल पदार्थों में नहीं तोड़ा जा सकता। लवाज़िए ने तत्व की यह परिभाषा दी थी। तत्व धातु (metal), अधातु (non-metal) और उपधातु (metalloid) होते हैं। धातुओं में चमक होती है, वे ऊष्मा और बिजली बहाती हैं, तार और पत्तर बन सकती हैं, और बजाने पर आवाज़ करती हैं। सोना, चाँदी, तांबा और लोहा धातु हैं। पारा ऐसी अकेली धातु है जो कमरे के ताप पर द्रव है। अधातु ऊष्मा और बिजली के कुचालक हैं, जैसे हाइड्रोजन, ऑक्सीजन और आयोडीन। बोरॉन और सिलिकॉन उपधातु हैं। यौगिक दो या ज्यादा तत्वों से बनता है, जो तय अनुपात में रासायनिक रूप से जुड़े होते हैं।",
+     "audio": "audio/s4-a.mp3",
+     "seconds": 48.9
+    },
+    "b": {
+     "text": "रासायनिक बनावट के आधार पर पदार्थ तत्व या यौगिक हो सकते हैं। लवाज़िए ने तत्व की ऐसी परिभाषा दी जो प्रयोग में काम आती है: तत्व पदार्थ का मूल रूप है, जिसे रासायनिक अभिक्रिया से और सरल पदार्थों में नहीं तोड़ा जा सकता। तत्व धातु, अधातु और उपधातु में बँटे हैं। धातुओं में चमक होती है, उनका रंग चाँदी जैसा या सुनहरा होता है, वे ऊष्मा और बिजली बहाती हैं, तार बन सकती हैं, पत्तर बन सकती हैं और बजाने पर आवाज़ करती हैं। सोना, तांबा और लोहा धातु हैं, और पारा कमरे के ताप पर द्रव धातु है। अधातु रंग-बिरंगे होते हैं, ऊष्मा और बिजली के कुचालक हैं और उनमें चमक नहीं होती। हाइड्रोजन, ऑक्सीजन, आयोडीन और कार्बन अधातु हैं। जिन तत्वों में धातु और अधातु के बीच के गुण होते हैं, उन्हें उपधातु कहते हैं, जैसे बोरॉन और सिलिकॉन। यौगिक दो या ज्यादा तत्वों से बनता है, जो तय अनुपात में रासायनिक रूप से जुड़े होते हैं। लोहे और गंधक को तेज़ गरम करने पर बना पदार्थ यौगिक है, और उसके गुण मिलाने वाले तत्वों से अलग होते हैं। यौगिक की बनावट हर जगह एक जैसी रहती है।",
+     "audio": "audio/s4-b.mp3",
+     "seconds": 68.8
+    }
+   },
+   "glossary": [
+    "g-element",
+    "g-compound",
+    "g-metal",
+    "g-non-metal",
+    "g-metalloid",
+    "g-ductile",
+    "g-malleable"
+   ],
+   "qa": [
+    "q-s4-1",
+    "q-s4-2",
+    "q-s4-3",
+    "q-s4-4",
+    "q-s4-5"
+   ],
+   "practice": [
+    "p-s4-1",
+    "p-s4-2",
+    "p-s4-3"
+   ]
+  }
+ ],
+ "glossary": [
+  {
+   "id": "g-mixture",
+   "term_hi": "मिश्रण",
+   "term_roman": "mishran",
+   "term_en": "mixture",
+   "definition_hi": "वह पदार्थ जिसमें एक से ज्यादा शुद्ध पदार्थ मिले होते हैं।"
+  },
+  {
+   "id": "g-pure-substance",
+   "term_hi": "शुद्ध पदार्थ",
+   "term_roman": "shuddh padarth",
+   "term_en": "pure substance",
+   "definition_hi": "वह पदार्थ जिसके सारे कण रासायनिक रूप से एक जैसे हों और जिसमें एक ही तरह का कण हो।"
+  },
+  {
+   "id": "g-homogeneous",
+   "term_hi": "समांगी मिश्रण",
+   "term_roman": "samaangi mishran",
+   "term_en": "homogeneous mixture",
+   "definition_hi": "जिस मिश्रण की बनावट हर जगह एक जैसी हो। इसे विलयन भी कहते हैं।"
+  },
+  {
+   "id": "g-heterogeneous",
+   "term_hi": "विषमांगी मिश्रण",
+   "term_roman": "vishamaangi mishran",
+   "term_en": "heterogeneous mixture",
+   "definition_hi": "जिस मिश्रण के अलग-अलग हिस्से दिखें और बनावट हर जगह एक जैसी न हो।"
+  },
+  {
+   "id": "g-solution",
+   "term_hi": "विलयन",
+   "term_roman": "vilayan",
+   "term_en": "solution",
+   "definition_hi": "वह समांगी मिश्रण जिसकी बनावट पूरे में एक जैसी हो।"
+  },
+  {
+   "id": "g-component",
+   "term_hi": "घटक",
+   "term_roman": "ghatak",
+   "term_en": "component",
+   "definition_hi": "मिश्रण बनाने वाले शुद्ध पदार्थों में से एक।"
+  },
+  {
+   "id": "g-solution",
+   "term_hi": "विलयन",
+   "term_roman": "vilayan",
+   "term_en": "solution",
+   "definition_hi": "दो या दो से ज्यादा पदार्थों का समांगी मिश्रण।"
+  },
+  {
+   "id": "g-solute",
+   "term_hi": "विलेय",
+   "term_roman": "vileya",
+   "term_en": "solute",
+   "definition_hi": "विलयन का वह घटक जो विलायक में घुल जाता है, आमतौर पर कम मात्रा में।"
+  },
+  {
+   "id": "g-solvent",
+   "term_hi": "विलायक",
+   "term_roman": "vilayak",
+   "term_en": "solvent",
+   "definition_hi": "विलयन का वह घटक जो दूसरे घटक को घोलता है, आमतौर पर ज्यादा मात्रा में।"
+  },
+  {
+   "id": "g-saturated",
+   "term_hi": "संतृप्त विलयन",
+   "term_roman": "santript vilayan",
+   "term_en": "saturated solution",
+   "definition_hi": "वह विलयन जिसमें उस ताप पर उतना विलेय घुल चुका है जितना घुल सकता है।"
+  },
+  {
+   "id": "g-concentration",
+   "term_hi": "सांद्रता",
+   "term_roman": "saandrata",
+   "term_en": "concentration",
+   "definition_hi": "विलयन की दी हुई मात्रा में मौजूद विलेय की मात्रा।"
+  },
+  {
+   "id": "g-suspension",
+   "term_hi": "निलंबन",
+   "term_roman": "nilamban",
+   "term_en": "suspension",
+   "definition_hi": "वह विषमांगी मिश्रण जिसमें विलेय के कण घुलते नहीं, बल्कि पूरे माध्यम में लटके रहते हैं।"
+  },
+  {
+   "id": "g-colloid",
+   "term_hi": "कोलॉइड",
+   "term_roman": "colloid",
+   "term_en": "colloid",
+   "definition_hi": "वह मिश्रण जिसके कण बहुत छोटे हों, दिखें नहीं, पर रोशनी की किरण को फैला दें।"
+  },
+  {
+   "id": "g-tyndall",
+   "term_hi": "टिंडल प्रभाव",
+   "term_roman": "tyndall prabhav",
+   "term_en": "Tyndall effect",
+   "definition_hi": "कोलॉइड या निलंबन के कणों द्वारा रोशनी की किरण का फैल जाना, जिससे किरण का रास्ता दिखने लगता है।"
+  },
+  {
+   "id": "g-physical-property",
+   "term_hi": "भौतिक गुण",
+   "term_roman": "bhautik gun",
+   "term_en": "physical property",
+   "definition_hi": "वे गुण जिन्हें देखा और बताया जा सकता है, जैसे रंग, कठोरता, घनत्व, गलनांक और क्वथनांक।"
+  },
+  {
+   "id": "g-physical-change",
+   "term_hi": "भौतिक परिवर्तन",
+   "term_roman": "bhautik parivartan",
+   "term_en": "physical change",
+   "definition_hi": "वह परिवर्तन जिसमें पदार्थ की बनावट और रासायनिक प्रकृति नहीं बदलती, जैसे अवस्था बदलना।"
+  },
+  {
+   "id": "g-chemical-change",
+   "term_hi": "रासायनिक परिवर्तन",
+   "term_roman": "raasayanik parivartan",
+   "term_en": "chemical change",
+   "definition_hi": "वह परिवर्तन जिसमें रासायनिक बनावट बदल जाती है और नए पदार्थ मिलते हैं।"
+  },
+  {
+   "id": "g-chemical-reaction",
+   "term_hi": "रासायनिक अभिक्रिया",
+   "term_roman": "raasayanik abhikriya",
+   "term_en": "chemical reaction",
+   "definition_hi": "रासायनिक परिवर्तन का दूसरा नाम, जिसमें एक पदार्थ दूसरे से क्रिया करता है।"
+  },
+  {
+   "id": "g-inflammability",
+   "term_hi": "ज्वलनशीलता",
+   "term_roman": "jvalanshilta",
+   "term_en": "inflammability",
+   "definition_hi": "किसी पदार्थ के जलने का गुण, जो तेल में है और पानी में नहीं।"
+  },
+  {
+   "id": "g-element",
+   "term_hi": "तत्व",
+   "term_roman": "tatva",
+   "term_en": "element",
+   "definition_hi": "पदार्थ का मूल रूप, जिसे रासायनिक अभिक्रिया से और सरल पदार्थों में नहीं तोड़ा जा सकता।"
+  },
+  {
+   "id": "g-compound",
+   "term_hi": "यौगिक",
+   "term_roman": "yaugik",
+   "term_en": "compound",
+   "definition_hi": "दो या ज्यादा तत्वों से बना पदार्थ, जो तय अनुपात में रासायनिक रूप से जुड़े होते हैं।"
+  },
+  {
+   "id": "g-metal",
+   "term_hi": "धातु",
+   "term_roman": "dhatu",
+   "term_en": "metal",
+   "definition_hi": "ऐसे तत्व जिनमें चमक होती है, जो ऊष्मा और बिजली बहाते हैं और जिनके तार व पत्तर बनते हैं।"
+  },
+  {
+   "id": "g-non-metal",
+   "term_hi": "अधातु",
+   "term_roman": "adhatu",
+   "term_en": "non-metal",
+   "definition_hi": "ऐसे तत्व जो ऊष्मा और बिजली के कुचालक हैं और जिनमें चमक नहीं होती।"
+  },
+  {
+   "id": "g-metalloid",
+   "term_hi": "उपधातु",
+   "term_roman": "updhatu",
+   "term_en": "metalloid",
+   "definition_hi": "वे तत्व जिनमें धातु और अधातु के बीच के गुण होते हैं, जैसे बोरॉन और सिलिकॉन।"
+  },
+  {
+   "id": "g-ductile",
+   "term_hi": "तन्य",
+   "term_roman": "tanya",
+   "term_en": "ductile",
+   "definition_hi": "जिसे खींचकर तार बनाया जा सके। यह धातुओं का गुण है।"
+  },
+  {
+   "id": "g-malleable",
+   "term_hi": "आघातवर्ध्य",
+   "term_roman": "aaghatvardhya",
+   "term_en": "malleable",
+   "definition_hi": "जिसे पीटकर पतली चादर या पत्तर बनाया जा सके।"
+  }
+ ],
+ "qa": [
+  {
+   "id": "q-s1-1",
+   "q_hi": "शुद्ध पदार्थ किसे कहते हैं?",
+   "q_roman": "shuddh padarth kise kehte hain?",
+   "q_en": "What is a pure substance?",
+   "a_hi": "जिस पदार्थ के सारे कण रासायनिक रूप से एक जैसे हों, उसे शुद्ध पदार्थ कहते हैं। शुद्ध पदार्थ में एक ही तरह का कण होता है, यानी वह पदार्थ का एक ही शुद्ध रूप है।",
+   "source_quote": "When a scientist says that something is pure, it means that all the constituent particles of that substance are the same in their chemical nature.",
+   "source_section": "s1"
+  },
+  {
+   "id": "q-s1-2",
+   "q_hi": "दूध शुद्ध है या मिश्रण?",
+   "q_roman": "doodh shuddh hai ya mishran?",
+   "q_en": "Is milk pure or a mixture?",
+   "a_hi": "दूध मिश्रण है। उसमें पानी, वसा और प्रोटीन जैसे कई पदार्थ मिले होते हैं। इसलिए वैज्ञानिक के लिए दूध शुद्ध नहीं है।",
+   "source_quote": "For example, milk is actually a mixture of water, fat, proteins, etc.",
+   "source_section": "s1"
+  },
+  {
+   "id": "q-s1-3",
+   "q_hi": "समांगी और विषमांगी मिश्रण में क्या फर्क है?",
+   "q_roman": "samaangi aur vishamaangi mishran mein kya fark hai?",
+   "q_en": "What is the difference between a homogeneous and a heterogeneous mixture?",
+   "a_hi": "समांगी मिश्रण की बनावट हर जगह एक जैसी होती है, जैसे पानी में घुला नमक। विषमांगी मिश्रण में अलग-अलग हिस्से दिखते हैं और बनावट एक जैसी नहीं होती, जैसे नमक और लोहे का बुरादा।",
+   "source_quote": "Groups C and D have obtained mixtures, which contain physically distinct parts and have non-uniform compositions.",
+   "source_section": "s1"
+  },
+  {
+   "id": "q-s1-4",
+   "q_hi": "पानी में घुला नमक अलग किया जा सकता है, तो क्या नमक भी मिश्रण है?",
+   "q_roman": "paani mein ghula namak alag kiya ja sakta hai, to kya namak bhi mishran hai?",
+   "q_en": "Dissolved salt can be separated from water, so is salt itself a mixture?",
+   "a_hi": "नहीं। घुले हुए नमक को पानी से वाष्पीकरण जैसी भौतिक प्रक्रिया से अलग किया जा सकता है, पर सोडियम क्लोराइड खुद शुद्ध पदार्थ है। उसे भौतिक प्रक्रिया से उसके रासायनिक हिस्सों में नहीं तोड़ा जा सकता।",
+   "source_quote": "However, sodium chloride is itself a pure substance and cannot be separated by physical process into its chemical constituents.",
+   "source_section": "s1"
+  },
+  {
+   "id": "q-s1-5",
+   "q_hi": "एक ही तरह के समांगी मिश्रण की बनावट बदल सकती है?",
+   "q_roman": "ek hi tarah ke samaangi mishran ki banaavat badal sakti hai?",
+   "q_en": "Can the composition of a homogeneous mixture vary?",
+   "a_hi": "हाँ। दो समूहों ने कॉपर सल्फेट का विलयन बनाया, पर दोनों का रंग अलग गहराई का था। इससे पता चलता है कि समांगी मिश्रण की बनावट बदल सकती है।",
+   "source_quote": "This shows that a homogeneous mixture can have a variable composition.",
+   "source_section": "s1"
+  },
+  {
+   "id": "q-s2-1",
+   "q_hi": "विलयन में विलेय और विलायक कौन है?",
+   "q_roman": "vilayan mein vileya aur vilayak kaun hai?",
+   "q_en": "Which component is the solute and which is the solvent?",
+   "a_hi": "जो घटक दूसरे को घोलता है वह विलायक है, और जो घुल जाता है वह विलेय। आमतौर पर ज्यादा मात्रा वाला घटक विलायक होता है। चीनी के पानी में चीनी विलेय है और पानी विलायक।",
+   "source_quote": "The component of the solution that dissolves the other component in it (usually the component present in larger amount) is called the solvent.",
+   "source_section": "s2"
+  },
+  {
+   "id": "q-s2-2",
+   "q_hi": "विलयन के कण आँखों से क्यों नहीं दिखते?",
+   "q_roman": "vilayan ke kan aankhon se kyon nahi dikhte?",
+   "q_en": "Why are the particles of a solution not visible to the naked eye?",
+   "a_hi": "विलयन के कणों का व्यास 1 nm से भी कम होता है। इतने छोटे कण आँखों से नहीं दिखते और रोशनी की किरण को भी नहीं फैलाते। इसलिए विलयन में रोशनी का रास्ता दिखता नहीं।",
+   "source_quote": "The particles of a solution are smaller than 1 nm (10-9 metre) in diameter.",
+   "source_section": "s2"
+  },
+  {
+   "id": "q-s2-3",
+   "q_hi": "संतृप्त विलयन किसे कहते हैं?",
+   "q_roman": "santript vilayan kise kehte hain?",
+   "q_en": "What is a saturated solution?",
+   "a_hi": "किसी ताप पर जिस विलयन में उतना विलेय घुल चुका हो जितना वह घोल सकता है, उसे संतृप्त विलयन कहते हैं। उस ताप पर उसमें और विलेय नहीं घुलता।",
+   "source_quote": "At any particular temperature, a solution that has dissolved as much solute as it is capable of dissolving, is said to be a saturated solution.",
+   "source_section": "s2"
+  },
+  {
+   "id": "q-s2-4",
+   "q_hi": "निलंबन और विलयन में क्या फर्क है?",
+   "q_roman": "nilamban aur vilayan mein kya fark hai?",
+   "q_en": "What is the difference between a suspension and a solution?",
+   "a_hi": "निलंबन के कण दिखते हैं और छोड़ देने पर नीचे बैठ जाते हैं, इसलिए निलंबन अस्थिर है। विलयन के कण छोटे होते हैं, दिखते नहीं और नीचे नहीं बैठते, इसलिए विलयन स्थिर है।",
+   "source_quote": "The solute particles settle down when a suspension is left undisturbed, that is, a suspension is unstable.",
+   "source_section": "s2"
+  },
+  {
+   "id": "q-s2-5",
+   "q_hi": "जंगल में सूरज की किरणें रोशनी का रास्ता क्यों दिखाती हैं?",
+   "q_roman": "jangal mein sooraj ki kiranen roshni ka raasta kyon dikhati hain?",
+   "q_en": "Why do sunbeams show a visible path of light in a forest?",
+   "a_hi": "जंगल में कोहरे की छोटी पानी की बूँदें हवा में फैले कोलॉइड के कणों की तरह काम करती हैं। ये कण सूरज की रोशनी को फैला देते हैं, इसलिए किरण का रास्ता दिखने लगता है। यह टिंडल प्रभाव है।",
+   "source_quote": "Tyndall effect can be observed when sunlight passes through the canopy of a dense forest.",
+   "source_section": "s2"
+  },
+  {
+   "id": "q-s3-1",
+   "q_hi": "भौतिक गुण क्या हैं?",
+   "q_roman": "bhautik gun kya hain?",
+   "q_en": "What are physical properties?",
+   "a_hi": "जो गुण देखे और बताए जा सकते हैं, वे भौतिक गुण हैं। रंग, कठोरता, दृढ़ता, तरलता, घनत्व, गलनांक और क्वथनांक इसी तरह के गुण हैं।",
+   "source_quote": "The properties that can be observed and specified like colour, hardness, rigidity, fluidity, density, melting point, boiling point etc. are the physical properites.",
+   "source_section": "s3"
+  },
+  {
+   "id": "q-s3-2",
+   "q_hi": "बर्फ का पिघलकर पानी बनना भौतिक परिवर्तन क्यों है?",
+   "q_roman": "barf ka pighalkar paani banna bhautik parivartan kyon hai?",
+   "q_en": "Why is ice melting into water a physical change?",
+   "a_hi": "क्योंकि अवस्था बदलने पर पदार्थ की बनावट नहीं बदलती और उसकी रासायनिक प्रकृति भी वही रहती है। बर्फ, पानी और भाप देखने में अलग हैं, पर रासायनिक रूप से एक ही हैं।",
+   "source_quote": "Although ice, water and water vapour all look different and display different physical properties, they are chemically the same.",
+   "source_section": "s3"
+  },
+  {
+   "id": "q-s3-3",
+   "q_hi": "पानी और तेल दोनों द्रव हैं, फिर अलग कैसे हैं?",
+   "q_roman": "paani aur tel dono drav hain, phir alag kaise hain?",
+   "q_en": "Water and oil are both liquids, so how are they different?",
+   "a_hi": "उनके रासायनिक गुण अलग हैं। वे गंध और ज्वलनशीलता में फर्क दिखाते हैं। तेल हवा में जलता है, जबकि पानी आग बुझाता है।",
+   "source_quote": "Both water and cooking oil are liquid but their chemical characteristics are different.",
+   "source_section": "s3"
+  },
+  {
+   "id": "q-s3-4",
+   "q_hi": "रासायनिक परिवर्तन में क्या होता है?",
+   "q_roman": "raasayanik parivartan mein kya hota hai?",
+   "q_en": "What happens in a chemical change?",
+   "a_hi": "रासायनिक परिवर्तन में एक पदार्थ दूसरे से क्रिया करके अपनी रासायनिक बनावट बदल देता है। इससे नए पदार्थ मिलते हैं और पदार्थ के रासायनिक गुण बदल जाते हैं।",
+   "source_quote": "During this process one substance reacts with another to undergo a change in chemical composition.",
+   "source_section": "s3"
+  },
+  {
+   "id": "q-s3-5",
+   "q_hi": "मोमबत्ती जलाने में कौन-कौन से परिवर्तन होते हैं?",
+   "q_roman": "mombatti jalane mein kaun-kaun se parivartan hote hain?",
+   "q_en": "Which changes take place when a candle burns?",
+   "a_hi": "मोमबत्ती जलने में भौतिक और रासायनिक, दोनों परिवर्तन होते हैं। मोम का पिघलना भौतिक परिवर्तन है और उसका जलना रासायनिक परिवर्तन है।",
+   "source_quote": "During burning of a candle, both physical and chemical changes take place.",
+   "source_section": "s3"
+  },
+  {
+   "id": "q-s4-1",
+   "q_hi": "तत्व किसे कहते हैं?",
+   "q_roman": "tatva kise kehte hain?",
+   "q_en": "What is an element?",
+   "a_hi": "तत्व पदार्थ का मूल रूप है। उसे रासायनिक अभिक्रिया से और सरल पदार्थों में नहीं तोड़ा जा सकता। तत्व शब्द पहले रॉबर्ट बॉयल ने 1661 में इस्तेमाल किया था।",
+   "source_quote": "He defined an element as a basic form of matter that cannot be broken down into simpler substances by chemical reactions.",
+   "source_section": "s4"
+  },
+  {
+   "id": "q-s4-2",
+   "q_hi": "तत्व कितने प्रकार के होते हैं?",
+   "q_roman": "tatva kitne prakar ke hote hain?",
+   "q_en": "What kinds of elements are there?",
+   "a_hi": "तत्व आमतौर पर धातु, अधातु और उपधातु में बाँटे जाते हैं। सोना और तांबा धातु हैं, ऑक्सीजन अधातु है और सिलिकॉन उपधातु है।",
+   "source_quote": "Elements can be normally divided into metals, non-metals and metalloids.",
+   "source_section": "s4"
+  },
+  {
+   "id": "q-s4-3",
+   "q_hi": "यौगिक क्या है?",
+   "q_roman": "yaugik kya hai?",
+   "q_en": "What is a compound?",
+   "a_hi": "यौगिक दो या ज्यादा तत्वों से बना पदार्थ है, जो तय अनुपात में रासायनिक रूप से जुड़े होते हैं। यौगिक की बनावट हर जगह एक जैसी रहती है और उसके गुण मिलाने वाले तत्वों से अलग होते हैं।",
+   "source_quote": "A compound is a substance composed of two or more elements, chemically combined with one another in a fixed proportion.",
+   "source_section": "s4"
+  },
+  {
+   "id": "q-s4-4",
+   "q_hi": "मिश्रण और यौगिक में क्या फर्क है?",
+   "q_roman": "mishran aur yaugik mein kya fark hai?",
+   "q_en": "What is the difference between a mixture and a compound?",
+   "a_hi": "मिश्रण के गुण उसके बनाने वाले पदार्थों जैसे ही रहते हैं, जबकि यौगिक के गुण मिलाने वाले तत्वों से बिल्कुल अलग होते हैं। मिश्रण की बनावट तय नहीं होती, यौगिक की बनावट हर जगह एक जैसी रहती है।",
+   "source_quote": "The properties of the mixture are the same as that of its constituents.",
+   "source_section": "s4"
+  },
+  {
+   "id": "q-s4-5",
+   "q_hi": "कौन सी धातु कमरे के ताप पर द्रव होती है?",
+   "q_roman": "kaun si dhatu kamre ke taap par drav hoti hai?",
+   "q_en": "Which metal is liquid at room temperature?",
+   "a_hi": "पारा अकेली ऐसी धातु है जो कमरे के ताप पर द्रव रहती है। बाकी धातुएँ, जैसे सोना, तांबा और लोहा, ठोस होती हैं।",
+   "source_quote": "Mercury is the only metal that is liquid at room temperature.",
+   "source_section": "s4"
+  }
+ ],
+ "practice": [
+  {
+   "id": "p-s1-1",
+   "q_hi": "वैज्ञानिक के लिए शुद्ध का क्या मतलब है?",
+   "q_en": "What does pure mean to a scientist?",
+   "options": [
+    {
+     "hi": "जिसमें कोई मिलावट न हो",
+     "en": "That it has no adulteration"
+    },
+    {
+     "hi": "जिसके सारे कण रासायनिक रूप से एक जैसे हों",
+     "en": "That all its particles are the same in chemical nature"
+    },
+    {
+     "hi": "जिसका रंग साफ हो",
+     "en": "That its colour is clear"
+    },
+    {
+     "hi": "जो बंद पैकेट में आता हो",
+     "en": "That it comes in a sealed pack"
+    }
+   ],
+   "correct_index": 1,
+   "worked_hi": "आम आदमी के लिए शुद्ध का मतलब मिलावट न होना है। वैज्ञानिक के लिए शुद्ध का मतलब है कि पदार्थ के सारे कण रासायनिक रूप से एक जैसे हों। रंग या पैकेट से यह तय नहीं होता, इसलिए बाकी तीनों विकल्प गलत हैं।",
+   "source_quote": "When a scientist says that something is pure, it means that all the constituent particles of that substance are the same in their chemical nature.",
+   "source_section": "s1"
+  },
+  {
+   "id": "p-s1-2",
+   "q_hi": "दो समूहों ने कॉपर सल्फेट का विलयन बनाया, पर रंग की गहराई अलग थी। इससे क्या पता चलता है?",
+   "q_en": "Two groups made copper sulphate solution but the colour intensity differed. What does this show?",
+   "options": [
+    {
+     "hi": "समांगी मिश्रण की बनावट बदल सकती है",
+     "en": "A homogeneous mixture can have a variable composition"
+    },
+    {
+     "hi": "विलयन विषमांगी मिश्रण होता है",
+     "en": "A solution is a heterogeneous mixture"
+    },
+    {
+     "hi": "रंग से मिश्रण का प्रकार तय होता है",
+     "en": "Colour decides the type of mixture"
+    },
+    {
+     "hi": "कॉपर सल्फेट शुद्ध पदार्थ नहीं है",
+     "en": "Copper sulphate is not a pure substance"
+    }
+   ],
+   "correct_index": 0,
+   "worked_hi": "दोनों समूहों का विलयन समांगी था, यानी बनावट हर जगह एक जैसी थी। फिर भी रंग की गहराई अलग थी, क्योंकि दोनों ने अलग मात्रा में कॉपर सल्फेट घोला। इसलिए समांगी मिश्रण की बनावट बदल सकती है। विलयन समांगी होता है, विषमांगी नहीं।",
+   "source_quote": "This shows that a homogeneous mixture can have a variable composition.",
+   "source_section": "s1"
+  },
+  {
+   "id": "p-s1-3",
+   "q_hi": "पानी में घुला हुआ नमक किस भौतिक प्रक्रिया से अलग किया जा सकता है?",
+   "q_en": "By which physical process can dissolved salt be separated from water?",
+   "options": [
+    {
+     "hi": "वाष्पीकरण",
+     "en": "Evaporation"
+    },
+    {
+     "hi": "निस्पंदन",
+     "en": "Filtration"
+    },
+    {
+     "hi": "अपने आप नीचे बैठ जाने से",
+     "en": "By settling down on its own"
+    },
+    {
+     "hi": "रोशनी फैलाने से",
+     "en": "By scattering light"
+    }
+   ],
+   "correct_index": 0,
+   "worked_hi": "पाठ में लिखा है कि घुले हुए सोडियम क्लोराइड को पानी से वाष्पीकरण की भौतिक प्रक्रिया से अलग किया जा सकता है। इसलिए सही उत्तर वाष्पीकरण है। बाकी तीनों विकल्पों का इस काम के लिए पाठ में जिक्र नहीं है।",
+   "source_quote": "We know that dissolved sodium chloride can be separated from water by the physical process of evaporation.",
+   "source_section": "s1"
+  },
+  {
+   "id": "p-s2-1",
+   "q_hi": "40 g नमक 320 g पानी में घोला गया। विलयन में नमक का द्रव्यमान प्रतिशत क्या है?",
+   "q_en": "40 g of salt is dissolved in 320 g of water. What is the mass by mass percentage of salt?",
+   "options": [
+    {
+     "hi": "11.1 प्रतिशत",
+     "en": "11.1 per cent"
+    },
+    {
+     "hi": "12.5 प्रतिशत",
+     "en": "12.5 per cent"
+    },
+    {
+     "hi": "8.9 प्रतिशत",
+     "en": "8.9 per cent"
+    },
+    {
+     "hi": "40 प्रतिशत",
+     "en": "40 per cent"
+    }
+   ],
+   "correct_index": 0,
+   "worked_hi": "विलयन का द्रव्यमान विलेय और विलायक के द्रव्यमान का जोड़ है, यानी 40 g + 320 g = 360 g। द्रव्यमान प्रतिशत का सूत्र है विलेय का द्रव्यमान बटा विलयन का द्रव्यमान गुणा सौ। इसलिए 40 बटा 360 गुणा सौ, यानी 11.1 प्रतिशत। 40 प्रतिशत तब आता अगर विलयन का द्रव्यमान 100 g होता।",
+   "source_quote": "Example 2.1 A solution contains 40 g of common salt in 320 g of water.",
+   "source_section": "s2"
+  },
+  {
+   "id": "p-s2-2",
+   "q_hi": "किस विलयन में उस ताप पर और विलेय नहीं घुल सकता?",
+   "q_en": "In which solution can no more solute dissolve at that temperature?",
+   "options": [
+    {
+     "hi": "तनु विलयन",
+     "en": "Dilute solution"
+    },
+    {
+     "hi": "सांद्र विलयन",
+     "en": "Concentrated solution"
+    },
+    {
+     "hi": "संतृप्त विलयन",
+     "en": "Saturated solution"
+    },
+    {
+     "hi": "असंतृप्त विलयन",
+     "en": "Unsaturated solution"
+    }
+   ],
+   "correct_index": 2,
+   "worked_hi": "जिस विलयन में किसी ताप पर उतना विलेय घुल चुका है जितना घुल सकता है, उसे संतृप्त विलयन कहते हैं। उसमें उस ताप पर और विलेय नहीं घुलता। तनु और सांद्र तुलनात्मक शब्द हैं, और असंतृप्त विलयन में सांद्रता के स्तर से कम विलेय होता है।",
+   "source_quote": "when no more solute can be dissolved in a solution at a given temperature, it is called a saturated solution.",
+   "source_section": "s2"
+  },
+  {
+   "id": "p-s2-3",
+   "q_hi": "निलंबन के कणों को मिश्रण से किस प्रक्रिया से अलग किया जा सकता है?",
+   "q_en": "By which process can the particles of a suspension be separated from the mixture?",
+   "options": [
+    {
+     "hi": "निस्पंदन",
+     "en": "Filtration"
+    },
+    {
+     "hi": "रोशनी फैलाकर",
+     "en": "By scattering light"
+    },
+    {
+     "hi": "केवल ठंडा करके",
+     "en": "Only by cooling"
+    },
+    {
+     "hi": "अलग नहीं किए जा सकते",
+     "en": "They cannot be separated"
+    }
+   ],
+   "correct_index": 0,
+   "worked_hi": "निलंबन के कण नीचे बैठ जाते हैं और उन्हें मिश्रण से निस्पंदन की प्रक्रिया से अलग किया जा सकता है। विलयन और कोलॉइड के कण निस्पंदन से नहीं हटते, इसलिए बाकी विकल्प गलत हैं।",
+   "source_quote": "They can be separated from the mixture by the process of filtration.",
+   "source_section": "s2"
+  },
+  {
+   "id": "p-s3-1",
+   "q_hi": "इनमें से कौन भौतिक परिवर्तन है?",
+   "q_en": "Which of these is a physical change?",
+   "options": [
+    {
+     "hi": "बर्फ का पानी बनना",
+     "en": "Ice turning into water"
+    },
+    {
+     "hi": "तेल का जलना",
+     "en": "Oil burning"
+    },
+    {
+     "hi": "मोमबत्ती का जलना",
+     "en": "A candle burning"
+    },
+    {
+     "hi": "नए पदार्थ का बनना",
+     "en": "A new substance forming"
+    }
+   ],
+   "correct_index": 0,
+   "worked_hi": "अवस्थाओं का आपस में बदलना भौतिक परिवर्तन है, क्योंकि बनावट और रासायनिक प्रकृति वही रहती है। बर्फ पिघलकर पानी बनने में बस अवस्था बदलती है। तेल और मोमबत्ती का जलना रासायनिक परिवर्तन है, क्योंकि वहाँ नए पदार्थ बनते हैं।",
+   "source_quote": "The interconversion of states is a physical change because these changes occur without a change in composition and no change in the chemical nature of the substance.",
+   "source_section": "s3"
+  },
+  {
+   "id": "p-s3-2",
+   "q_hi": "तेल हवा में जलता है, पर पानी आग बुझाता है। यह किसका फर्क है?",
+   "q_en": "Oil burns in air while water puts out fire. A difference in what?",
+   "options": [
+    {
+     "hi": "भौतिक अवस्था का",
+     "en": "Physical state"
+    },
+    {
+     "hi": "रासायनिक गुण का",
+     "en": "Chemical property"
+    },
+    {
+     "hi": "रंग का",
+     "en": "Colour"
+    },
+    {
+     "hi": "घनत्व का",
+     "en": "Density"
+    }
+   ],
+   "correct_index": 1,
+   "worked_hi": "दोनों द्रव हैं, यानी उनकी भौतिक अवस्था एक जैसी है। फर्क उनके रासायनिक गुणों में है, जो गंध और ज्वलनशीलता में दिखता है। तेल का जलना उसका रासायनिक गुण है, इसीलिए वह पानी से अलग है।",
+   "source_quote": "It is this chemical property of oil that makes it different from water.",
+   "source_section": "s3"
+  },
+  {
+   "id": "p-s3-3",
+   "q_hi": "रासायनिक परिवर्तन को और क्या कहते हैं?",
+   "q_en": "What is a chemical change also called?",
+   "options": [
+    {
+     "hi": "रासायनिक अभिक्रिया",
+     "en": "Chemical reaction"
+    },
+    {
+     "hi": "भौतिक परिवर्तन",
+     "en": "Physical change"
+    },
+    {
+     "hi": "अवस्था परिवर्तन",
+     "en": "Change of state"
+    },
+    {
+     "hi": "मिश्रण",
+     "en": "Mixture"
+    }
+   ],
+   "correct_index": 0,
+   "worked_hi": "पाठ में लिखा है कि रासायनिक परिवर्तन को रासायनिक अभिक्रिया भी कहते हैं। अवस्था परिवर्तन भौतिक परिवर्तन है, इसलिए वे विकल्प गलत हैं। मिश्रण का इससे कोई संबंध नहीं है।",
+   "source_quote": "A chemical change is also called a chemical reaction.",
+   "source_section": "s3"
+  },
+  {
+   "id": "p-s4-1",
+   "q_hi": "लोहे और गंधक को हल्का गरम करने पर जो पदार्थ मिला, वह क्या है?",
+   "q_en": "The material obtained by gently heating iron and sulphur is what?",
+   "options": [
+    {
+     "hi": "मिश्रण",
+     "en": "A mixture"
+    },
+    {
+     "hi": "यौगिक",
+     "en": "A compound"
+    },
+    {
+     "hi": "तत्व",
+     "en": "An element"
+    },
+    {
+     "hi": "उपधातु",
+     "en": "A metalloid"
+    }
+   ],
+   "correct_index": 0,
+   "worked_hi": "हल्का गरम करने पर मिला पदार्थ मिश्रण है, क्योंकि उसके गुण उसके बनाने वाले पदार्थों जैसे ही रहते हैं। उसमें दोनों तत्व अलग-अलग रहते हैं। तेज़ गरम करने पर यौगिक बनता है, जिसके गुण बिल्कुल अलग होते हैं।",
+   "source_quote": "The material obtained by group I is a mixture of the two substances.",
+   "source_section": "s4"
+  },
+  {
+   "id": "p-s4-2",
+   "q_hi": "किस तत्व में धातु और अधातु के बीच के गुण होते हैं?",
+   "q_en": "Which element has properties between those of metals and non-metals?",
+   "options": [
+    {
+     "hi": "बोरॉन",
+     "en": "Boron"
+    },
+    {
+     "hi": "लोहा",
+     "en": "Iron"
+    },
+    {
+     "hi": "ऑक्सीजन",
+     "en": "Oxygen"
+    },
+    {
+     "hi": "पारा",
+     "en": "Mercury"
+    }
+   ],
+   "correct_index": 0,
+   "worked_hi": "जिन तत्वों में धातु और अधातु के बीच के गुण होते हैं, उन्हें उपधातु कहते हैं। बोरॉन, सिलिकॉन और जर्मेनियम उपधातु हैं। लोहा और पारा धातु हैं और ऑक्सीजन अधातु है।",
+   "source_quote": "Some elements have intermediate properties between those of metals and non-metals, they are called metalloids; examples are boron, silicon, germanium, etc.",
+   "source_section": "s4"
+  },
+  {
+   "id": "p-s4-3",
+   "q_hi": "यौगिक के बारे में कौन सी बात सही है?",
+   "q_en": "Which statement about a compound is correct?",
+   "options": [
+    {
+     "hi": "उसकी बनावट हर जगह एक जैसी होती है",
+     "en": "Its composition is the same throughout"
+    },
+    {
+     "hi": "उसकी बनावट बदलती रहती है",
+     "en": "Its composition keeps changing"
+    },
+    {
+     "hi": "उसके गुण अपने तत्वों जैसे ही होते हैं",
+     "en": "Its properties are the same as its elements"
+    },
+    {
+     "hi": "उसे किसी भी तरीके से नहीं तोड़ा जा सकता",
+     "en": "It can never be broken down"
+    }
+   ],
+   "correct_index": 0,
+   "worked_hi": "यौगिक की बनावट हर जगह एक जैसी रहती है, उसका रंग और बनावट भी एक जैसे होते हैं। उसके गुण मिलाने वाले तत्वों से बिल्कुल अलग होते हैं। यौगिक को रासायनिक या विद्युत रासायनिक अभिक्रिया से तत्वों में तोड़ा जा सकता है, इसलिए आखिरी विकल्प गलत है।",
+   "source_quote": "The composition of a compound is the same throughout.",
+   "source_section": "s4"
+  }
+ ],
+ "quiz": {
+  "note_hi": "दोनों सेट एक ही दस विचारों पर बने हैं और कठिनाई मिलती-जुलती रखी गई है। शिक्षक दोनों सेट देखकर पुष्टि कर सकते हैं।",
+  "note_en": "Both sets cover the same ten ideas at matched difficulty. The teacher can compare the two sets and confirm.",
+  "pre": [
+   {
+    "id": "pre-1",
+    "concept": "pure-vs-mixture",
+    "q_hi": "वैज्ञानिक के लिए शुद्ध पदार्थ क्या है?",
+    "options_hi": [
+     "जिसमें कोई मिलावट न हो",
+     "जिसके सारे कण रासायनिक रूप से एक जैसे हों",
+     "जिसका रंग साफ हो",
+     "जो बंद पैकेट में आता हो"
+    ],
+    "options_en": [
+     "That it has no adulteration",
+     "That all its particles are the same in chemical nature",
+     "That its colour is clear",
+     "That it comes in a sealed pack"
+    ],
+    "correct": 1,
+    "section": "s1"
+   },
+   {
+    "id": "pre-2",
+    "concept": "homogeneous-heterogeneous",
+    "q_hi": "जिस मिश्रण की बनावट हर जगह एक जैसी हो, उसे क्या कहते हैं?",
+    "options_hi": [
+     "समांगी मिश्रण",
+     "विषमांगी मिश्रण",
+     "तत्व",
+     "यौगिक"
+    ],
+    "options_en": [
+     "Homogeneous mixture",
+     "Heterogeneous mixture",
+     "Element",
+     "Compound"
+    ],
+    "correct": 0,
+    "section": "s1"
+   },
+   {
+    "id": "pre-3",
+    "concept": "solute-solvent",
+    "q_hi": "चीनी के पानी में विलायक कौन है?",
+    "options_hi": [
+     "चीनी",
+     "पानी",
+     "दोनों",
+     "कोई नहीं"
+    ],
+    "options_en": [
+     "Sugar",
+     "Water",
+     "Both",
+     "Neither"
+    ],
+    "correct": 1,
+    "section": "s2"
+   },
+   {
+    "id": "pre-4",
+    "concept": "saturated-solution",
+    "q_hi": "जिस विलयन में उस ताप पर और विलेय न घुल सके, उसे क्या कहते हैं?",
+    "options_hi": [
+     "तनु विलयन",
+     "सांद्र विलयन",
+     "संतृप्त विलयन",
+     "असंतृप्त विलयन"
+    ],
+    "options_en": [
+     "Dilute solution",
+     "Concentrated solution",
+     "Saturated solution",
+     "Unsaturated solution"
+    ],
+    "correct": 2,
+    "section": "s2"
+   },
+   {
+    "id": "pre-5",
+    "concept": "suspension",
+    "q_hi": "निलंबन के कण छोड़ देने पर क्या करते हैं?",
+    "options_hi": [
+     "नीचे बैठ जाते हैं",
+     "घुल जाते हैं",
+     "आँखों से गायब हो जाते हैं",
+     "रोशनी नहीं फैलाते"
+    ],
+    "options_en": [
+     "Settle down",
+     "Dissolve",
+     "Disappear from sight",
+     "Do not scatter light"
+    ],
+    "correct": 0,
+    "section": "s2"
+   },
+   {
+    "id": "pre-6",
+    "concept": "tyndall-colloid",
+    "q_hi": "कोलॉइड के कणों द्वारा रोशनी की किरण का रास्ता दिखने लगना क्या कहलाता है?",
+    "options_hi": [
+     "विसरण",
+     "टिंडल प्रभाव",
+     "वाष्पीकरण",
+     "निस्पंदन"
+    ],
+    "options_en": [
+     "Diffusion",
+     "Tyndall effect",
+     "Evaporation",
+     "Filtration"
+    ],
+    "correct": 1,
+    "section": "s2"
+   },
+   {
+    "id": "pre-7",
+    "concept": "physical-change",
+    "q_hi": "बर्फ का पिघलकर पानी बनना कैसा परिवर्तन है?",
+    "options_hi": [
+     "भौतिक परिवर्तन",
+     "रासायनिक परिवर्तन",
+     "दोनों",
+     "कोई परिवर्तन नहीं"
+    ],
+    "options_en": [
+     "Physical change",
+     "Chemical change",
+     "Both",
+     "No change"
+    ],
+    "correct": 0,
+    "section": "s3"
+   },
+   {
+    "id": "pre-8",
+    "concept": "chemical-change",
+    "q_hi": "तेल का हवा में जलना कैसा परिवर्तन है?",
+    "options_hi": [
+     "भौतिक परिवर्तन",
+     "रासायनिक परिवर्तन",
+     "कोई परिवर्तन नहीं",
+     "सिर्फ अवस्था परिवर्तन"
+    ],
+    "options_en": [
+     "Physical change",
+     "Chemical change",
+     "No change",
+     "Only a change of state"
+    ],
+    "correct": 1,
+    "section": "s3"
+   },
+   {
+    "id": "pre-9",
+    "concept": "element-definition",
+    "q_hi": "तत्व शब्द का सबसे पहले इस्तेमाल किसने किया?",
+    "options_hi": [
+     "रॉबर्ट बॉयल ने",
+     "लवाज़िए ने",
+     "दोनों ने एक साथ",
+     "किसी ने नहीं"
+    ],
+    "options_en": [
+     "Robert Boyle",
+     "Lavoisier",
+     "Both together",
+     "Neither"
+    ],
+    "correct": 0,
+    "section": "s4"
+   },
+   {
+    "id": "pre-10",
+    "concept": "compound-vs-mixture",
+    "q_hi": "यौगिक में तत्व किस अनुपात में जुड़े होते हैं?",
+    "options_hi": [
+     "किसी भी अनुपात में",
+     "तय अनुपात में",
+     "बराबर अनुपात में",
+     "अनुपात का कोई नियम नहीं"
+    ],
+    "options_en": [
+     "In any proportion",
+     "In a fixed proportion",
+     "In equal proportion",
+     "No rule of proportion"
+    ],
+    "correct": 1,
+    "section": "s4"
+   }
+  ],
+  "post": [
+   {
+    "id": "post-1",
+    "concept": "pure-vs-mixture",
+    "q_hi": "इनमें से कौन शुद्ध पदार्थ है?",
+    "options_hi": [
+     "समुद्र का पानी",
+     "मिट्टी",
+     "सोडियम क्लोराइड",
+     "खनिज"
+    ],
+    "options_en": [
+     "Sea water",
+     "Soil",
+     "Sodium chloride",
+     "Minerals"
+    ],
+    "correct": 2,
+    "section": "s1"
+   },
+   {
+    "id": "post-2",
+    "concept": "homogeneous-heterogeneous",
+    "q_hi": "नमक और लोहे के बुरादे का मिश्रण कैसा मिश्रण है?",
+    "options_hi": [
+     "समांगी",
+     "विषमांगी",
+     "विलयन",
+     "यौगिक"
+    ],
+    "options_en": [
+     "Homogeneous",
+     "Heterogeneous",
+     "Solution",
+     "Compound"
+    ],
+    "correct": 1,
+    "section": "s1"
+   },
+   {
+    "id": "post-3",
+    "concept": "solute-solvent",
+    "q_hi": "नमक के पानी में विलेय कौन है?",
+    "options_hi": [
+     "पानी",
+     "नमक",
+     "हवा",
+     "दोनों"
+    ],
+    "options_en": [
+     "Water",
+     "Salt",
+     "Air",
+     "Both"
+    ],
+    "correct": 1,
+    "section": "s2"
+   },
+   {
+    "id": "post-4",
+    "concept": "saturated-solution",
+    "q_hi": "किसी ताप पर संतृप्त विलयन में घुले विलेय की मात्रा को क्या कहते हैं?",
+    "options_hi": [
+     "सांद्रता",
+     "विलेयता",
+     "घनत्व",
+     "विलायक"
+    ],
+    "options_en": [
+     "Concentration",
+     "Solubility",
+     "Density",
+     "Solvent"
+    ],
+    "correct": 1,
+    "section": "s2"
+   },
+   {
+    "id": "post-5",
+    "concept": "suspension",
+    "q_hi": "निलंबन कैसा मिश्रण है?",
+    "options_hi": [
+     "समांगी",
+     "विषमांगी",
+     "शुद्ध पदार्थ",
+     "यौगिक"
+    ],
+    "options_en": [
+     "Homogeneous",
+     "Heterogeneous",
+     "Pure substance",
+     "Compound"
+    ],
+    "correct": 1,
+    "section": "s2"
+   },
+   {
+    "id": "post-6",
+    "concept": "tyndall-colloid",
+    "q_hi": "जंगल में पेड़ों के बीच से आती सूरज की किरणें क्यों दिखती हैं?",
+    "options_hi": [
+     "कोहरे की बूँदें रोशनी फैला देती हैं",
+     "सूरज ज्यादा तेज़ चमकता है",
+     "पत्ते रोशनी लौटाते हैं",
+     "हवा में रोशनी रुक जाती है"
+    ],
+    "options_en": [
+     "Mist droplets scatter the light",
+     "The sun shines brighter",
+     "Leaves reflect the light",
+     "Air stops the light"
+    ],
+    "correct": 0,
+    "section": "s2"
+   },
+   {
+    "id": "post-7",
+    "concept": "physical-change",
+    "q_hi": "अवस्था बदलने पर पदार्थ की रासायनिक प्रकृति का क्या होता है?",
+    "options_hi": [
+     "वह बदल जाती है",
+     "वह नहीं बदलती",
+     "नया पदार्थ बन जाता है",
+     "उसके गुण बढ़ जाते हैं"
+    ],
+    "options_en": [
+     "It changes",
+     "It does not change",
+     "A new substance forms",
+     "Its properties increase"
+    ],
+    "correct": 1,
+    "section": "s3"
+   },
+   {
+    "id": "post-8",
+    "concept": "chemical-change",
+    "q_hi": "रासायनिक परिवर्तन में क्या मिलता है?",
+    "options_hi": [
+     "वही पदार्थ",
+     "नया पदार्थ",
+     "सिर्फ रंग बदला हुआ पदार्थ",
+     "कुछ भी नहीं"
+    ],
+    "options_en": [
+     "The same substance",
+     "A new substance",
+     "Only a differently coloured substance",
+     "Nothing at all"
+    ],
+    "correct": 1,
+    "section": "s3"
+   },
+   {
+    "id": "post-9",
+    "concept": "element-definition",
+    "q_hi": "तत्व की प्रयोग में काम आने वाली परिभाषा किसने दी?",
+    "options_hi": [
+     "रॉबर्ट बॉयल ने",
+     "लवाज़िए ने",
+     "दोनों ने एक साथ",
+     "किसी ने नहीं"
+    ],
+    "options_en": [
+     "Robert Boyle",
+     "Lavoisier",
+     "Both together",
+     "Neither"
+    ],
+    "correct": 1,
+    "section": "s4"
+   },
+   {
+    "id": "post-10",
+    "concept": "compound-vs-mixture",
+    "q_hi": "लोहे और गंधक को तेज़ गरम करने पर जो पदार्थ बना, वह क्या है?",
+    "options_hi": [
+     "मिश्रण",
+     "यौगिक",
+     "तत्व",
+     "कोलॉइड"
+    ],
+    "options_en": [
+     "A mixture",
+     "A compound",
+     "An element",
+     "A colloid"
+    ],
+    "correct": 1,
+    "section": "s4"
+   }
+  ]
+ },
+ "build": {
+  "generated_at": "2026-12-27T12:53:31+00:00",
+  "content_source": "authored",
+  "audio_engine": "piper",
+  "validator": {
+   "answers_checked": 32,
+   "problems": []
+  }
+ }
+}

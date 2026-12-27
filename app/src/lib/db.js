@@ -36,7 +36,12 @@ async function tx(store, mode, fn) {
     const s = t.objectStore(store)
     let out
     try { out = fn(s) } catch (e) { reject(e); return }
-    t.oncomplete = () => resolve(out && out.result !== undefined ? out.result : out)
+    // A request's result is the stored value. A missing key leaves result
+    // undefined, so check the shape of the request, not the value.
+    t.oncomplete = () => {
+      if (out && typeof out === 'object' && 'result' in out) resolve(out.result)
+      else resolve(out)
+    }
     t.onerror = () => reject(t.error)
     t.onabort = () => reject(t.error)
   })

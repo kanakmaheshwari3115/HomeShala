@@ -7,7 +7,7 @@ const MODES = [
   { key: 'post', label: 'startPost' }
 ]
 
-export default function Quiz({ pack, profile, t, lang }) {
+export default function Quiz({ pack, profile, chapterId, t, lang }) {
   const [mode, setMode] = useState(null)      // null | pre | post
   const [idx, setIdx] = useState(0)
   const [answers, setAnswers] = useState([])
@@ -19,10 +19,11 @@ export default function Quiz({ pack, profile, t, lang }) {
 
   useEffect(() => {
     allByProfile('quizlogs', profile.id).then((rows) => {
-      rows.sort((a, b) => (a.startedAt < b.startedAt ? 1 : -1))
-      setHistory(rows)
+      const here = rows.filter((r) => (r.chapterId || 'ch01') === chapterId)
+      here.sort((a, b) => (a.startedAt < b.startedAt ? 1 : -1))
+      setHistory(here)
     })
-  }, [profile.id, done])
+  }, [profile.id, done, chapterId])
 
   const questions = mode ? pack.quiz[mode] : []
 
@@ -53,7 +54,7 @@ export default function Quiz({ pack, profile, t, lang }) {
     const score = list.filter((a) => a.correct).length
     const log = {
       id: `quiz-${Date.now()}-${Math.floor(Math.random() * 1e6)}`,
-      profileId: profile.id, profileName: profile.name,
+      profileId: profile.id, profileName: profile.name, chapterId,
       mode, startedAt: new Date(startedAt).toISOString(),
       finishedAt: new Date(endTime).toISOString(),
       msTotal: endTime - startedAt,

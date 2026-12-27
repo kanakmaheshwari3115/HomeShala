@@ -1,0 +1,177 @@
+{
+ "section": "s3",
+ "level_a": "जो गुण हम देख सकते हैं या बता सकते हैं, वे भौतिक गुण (physical property) हैं। रंग, कठोरता, घनत्व, गलनांक और क्वथनांक भौतिक गुण हैं। बर्फ, पानी और भाप देखने में अलग हैं, पर रासायनिक रूप से एक ही हैं। एक अवस्था से दूसरी अवस्था में बदलना भौतिक परिवर्तन (physical change) है। इसमें पदार्थ की बनावट और रासायनिक प्रकृति नहीं बदलती। पानी और खाने का तेल दोनों द्रव हैं, पर उनके रासायनिक गुण अलग हैं। तेल जलता है और पानी आग बुझाता है। जलना रासायनिक परिवर्तन (chemical change) है। इसमें नया पदार्थ बनता है। रासायनिक परिवर्तन को रासायनिक अभिक्रिया भी कहते हैं। मोमबत्ती जलने में दोनों तरह के परिवर्तन होते हैं।",
+ "level_b": "पिछले अध्याय में हमने पदार्थ के कुछ भौतिक गुण पढ़े थे। जो गुण देखे और बताए जा सकते हैं, जैसे रंग, कठोरता, दृढ़ता, तरलता, घनत्व, गलनांक और क्वथनांक, वे भौतिक गुण हैं। अवस्थाओं का आपस में बदलना भौतिक परिवर्तन है, क्योंकि इसमें पदार्थ की बनावट नहीं बदलती और रासायनिक प्रकृति भी वही रहती है। बर्फ, पानी और भाप दिखने में अलग हैं और उनके भौतिक गुण भी अलग हैं, पर रासायनिक रूप से वे एक ही हैं। पानी और खाने का तेल दोनों द्रव हैं, पर उनके रासायनिक गुण अलग हैं। वे गंध और ज्वलनशीलता में फर्क दिखाते हैं। तेल हवा में जलता है, जबकि पानी आग बुझाता है। तेल का यही रासायनिक गुण उसे पानी से अलग बनाता है। जलना रासायनिक परिवर्तन है। इसमें एक पदार्थ दूसरे पदार्थ से क्रिया करके अपनी रासायनिक बनावट बदल देता है। रासायनिक परिवर्तन से नए पदार्थ मिलते हैं, और इसे रासायनिक अभिक्रिया भी कहते हैं। मोमबत्ती जलने में भौतिक और रासायनिक, दोनों परिवर्तन होते हैं।",
+ "glossary": [
+  {
+   "id": "g-physical-property",
+   "term_hi": "भौतिक गुण",
+   "term_roman": "bhautik gun",
+   "term_en": "physical property",
+   "definition_hi": "वे गुण जिन्हें देखा और बताया जा सकता है, जैसे रंग, कठोरता, घनत्व, गलनांक और क्वथनांक।",
+   "source_quote": "The properties that can be observed and specified like colour, hardness, rigidity, fluidity, density, melting point, boiling point etc. are the physical properites."
+  },
+  {
+   "id": "g-physical-change",
+   "term_hi": "भौतिक परिवर्तन",
+   "term_roman": "bhautik parivartan",
+   "term_en": "physical change",
+   "definition_hi": "वह परिवर्तन जिसमें पदार्थ की बनावट और रासायनिक प्रकृति नहीं बदलती, जैसे अवस्था बदलना।",
+   "source_quote": "The interconversion of states is a physical change because these changes occur without a change in composition and no change in the chemical nature of the substance."
+  },
+  {
+   "id": "g-chemical-change",
+   "term_hi": "रासायनिक परिवर्तन",
+   "term_roman": "raasayanik parivartan",
+   "term_en": "chemical change",
+   "definition_hi": "वह परिवर्तन जिसमें रासायनिक बनावट बदल जाती है और नए पदार्थ मिलते हैं।",
+   "source_quote": "Chemical change brings change in the chemical properties of matter and we get new substances."
+  },
+  {
+   "id": "g-chemical-reaction",
+   "term_hi": "रासायनिक अभिक्रिया",
+   "term_roman": "raasayanik abhikriya",
+   "term_en": "chemical reaction",
+   "definition_hi": "रासायनिक परिवर्तन का दूसरा नाम, जिसमें एक पदार्थ दूसरे से क्रिया करता है।",
+   "source_quote": "A chemical change is also called a chemical reaction."
+  },
+  {
+   "id": "g-inflammability",
+   "term_hi": "ज्वलनशीलता",
+   "term_roman": "jvalanshilta",
+   "term_en": "inflammability",
+   "definition_hi": "किसी पदार्थ के जलने का गुण, जो तेल में है और पानी में नहीं।",
+   "source_quote": "They differ in odour and inflammability."
+  }
+ ],
+ "qa": [
+  {
+   "id": "q-s3-1",
+   "q_hi": "भौतिक गुण क्या हैं?",
+   "q_roman": "bhautik gun kya hain?",
+   "q_en": "What are physical properties?",
+   "a_hi": "जो गुण देखे और बताए जा सकते हैं, वे भौतिक गुण हैं। रंग, कठोरता, दृढ़ता, तरलता, घनत्व, गलनांक और क्वथनांक इसी तरह के गुण हैं।",
+   "source_quote": "The properties that can be observed and specified like colour, hardness, rigidity, fluidity, density, melting point, boiling point etc. are the physical properites.",
+   "source_section": "s3"
+  },
+  {
+   "id": "q-s3-2",
+   "q_hi": "बर्फ का पिघलकर पानी बनना भौतिक परिवर्तन क्यों है?",
+   "q_roman": "barf ka pighalkar paani banna bhautik parivartan kyon hai?",
+   "q_en": "Why is ice melting into water a physical change?",
+   "a_hi": "क्योंकि अवस्था बदलने पर पदार्थ की बनावट नहीं बदलती और उसकी रासायनिक प्रकृति भी वही रहती है। बर्फ, पानी और भाप देखने में अलग हैं, पर रासायनिक रूप से एक ही हैं।",
+   "source_quote": "Although ice, water and water vapour all look different and display different physical properties, they are chemically the same.",
+   "source_section": "s3"
+  },
+  {
+   "id": "q-s3-3",
+   "q_hi": "पानी और तेल दोनों द्रव हैं, फिर अलग कैसे हैं?",
+   "q_roman": "paani aur tel dono drav hain, phir alag kaise hain?",
+   "q_en": "Water and oil are both liquids, so how are they different?",
+   "a_hi": "उनके रासायनिक गुण अलग हैं। वे गंध और ज्वलनशीलता में फर्क दिखाते हैं। तेल हवा में जलता है, जबकि पानी आग बुझाता है।",
+   "source_quote": "Both water and cooking oil are liquid but their chemical characteristics are different.",
+   "source_section": "s3"
+  },
+  {
+   "id": "q-s3-4",
+   "q_hi": "रासायनिक परिवर्तन में क्या होता है?",
+   "q_roman": "raasayanik parivartan mein kya hota hai?",
+   "q_en": "What happens in a chemical change?",
+   "a_hi": "रासायनिक परिवर्तन में एक पदार्थ दूसरे से क्रिया करके अपनी रासायनिक बनावट बदल देता है। इससे नए पदार्थ मिलते हैं और पदार्थ के रासायनिक गुण बदल जाते हैं।",
+   "source_quote": "During this process one substance reacts with another to undergo a change in chemical composition.",
+   "source_section": "s3"
+  },
+  {
+   "id": "q-s3-5",
+   "q_hi": "मोमबत्ती जलाने में कौन-कौन से परिवर्तन होते हैं?",
+   "q_roman": "mombatti jalane mein kaun-kaun se parivartan hote hain?",
+   "q_en": "Which changes take place when a candle burns?",
+   "a_hi": "मोमबत्ती जलने में भौतिक और रासायनिक, दोनों परिवर्तन होते हैं। मोम का पिघलना भौतिक परिवर्तन है और उसका जलना रासायनिक परिवर्तन है।",
+   "source_quote": "During burning of a candle, both physical and chemical changes take place.",
+   "source_section": "s3"
+  }
+ ],
+ "practice": [
+  {
+   "id": "p-s3-1",
+   "q_hi": "इनमें से कौन भौतिक परिवर्तन है?",
+   "q_en": "Which of these is a physical change?",
+   "options": [
+    {
+     "hi": "बर्फ का पानी बनना",
+     "en": "Ice turning into water"
+    },
+    {
+     "hi": "तेल का जलना",
+     "en": "Oil burning"
+    },
+    {
+     "hi": "मोमबत्ती का जलना",
+     "en": "A candle burning"
+    },
+    {
+     "hi": "नए पदार्थ का बनना",
+     "en": "A new substance forming"
+    }
+   ],
+   "correct_index": 0,
+   "worked_hi": "अवस्थाओं का आपस में बदलना भौतिक परिवर्तन है, क्योंकि बनावट और रासायनिक प्रकृति वही रहती है। बर्फ पिघलकर पानी बनने में बस अवस्था बदलती है। तेल और मोमबत्ती का जलना रासायनिक परिवर्तन है, क्योंकि वहाँ नए पदार्थ बनते हैं।",
+   "source_quote": "The interconversion of states is a physical change because these changes occur without a change in composition and no change in the chemical nature of the substance.",
+   "source_section": "s3"
+  },
+  {
+   "id": "p-s3-2",
+   "q_hi": "तेल हवा में जलता है, पर पानी आग बुझाता है। यह किसका फर्क है?",
+   "q_en": "Oil burns in air while water puts out fire. A difference in what?",
+   "options": [
+    {
+     "hi": "भौतिक अवस्था का",
+     "en": "Physical state"
+    },
+    {
+     "hi": "रासायनिक गुण का",
+     "en": "Chemical property"
+    },
+    {
+     "hi": "रंग का",
+     "en": "Colour"
+    },
+    {
+     "hi": "घनत्व का",
+     "en": "Density"
+    }
+   ],
+   "correct_index": 1,
+   "worked_hi": "दोनों द्रव हैं, यानी उनकी भौतिक अवस्था एक जैसी है। फर्क उनके रासायनिक गुणों में है, जो गंध और ज्वलनशीलता में दिखता है। तेल का जलना उसका रासायनिक गुण है, इसीलिए वह पानी से अलग है।",
+   "source_quote": "It is this chemical property of oil that makes it different from water.",
+   "source_section": "s3"
+  },
+  {
+   "id": "p-s3-3",
+   "q_hi": "रासायनिक परिवर्तन को और क्या कहते हैं?",
+   "q_en": "What is a chemical change also called?",
+   "options": [
+    {
+     "hi": "रासायनिक अभिक्रिया",
+     "en": "Chemical reaction"
+    },
+    {
+     "hi": "भौतिक परिवर्तन",
+     "en": "Physical change"
+    },
+    {
+     "hi": "अवस्था परिवर्तन",
+     "en": "Change of state"
+    },
+    {
+     "hi": "मिश्रण",
+     "en": "Mixture"
+    }
+   ],
+   "correct_index": 0,
+   "worked_hi": "पाठ में लिखा है कि रासायनिक परिवर्तन को रासायनिक अभिक्रिया भी कहते हैं। अवस्था परिवर्तन भौतिक परिवर्तन है, इसलिए वे विकल्प गलत हैं। मिश्रण का इससे कोई संबंध नहीं है।",
+   "source_quote": "A chemical change is also called a chemical reaction.",
+   "source_section": "s3"
+  }
+ ]
+}
