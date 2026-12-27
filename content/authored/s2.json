@@ -1,0 +1,98 @@
+{
+  "section": "s2",
+  "level_a": "पदार्थ के कणों में तीन बातें खास हैं। पहली, कणों के बीच जगह होती है। चीनी या नमक पानी में घुलने पर कण पानी के कणों के बीच की जगह में चले जाते हैं। चाय या नींबू पानी बनाने में भी यही होता है। दूसरी, कण लगातार चलते रहते हैं। उनके पास गतिज ऊर्जा होती है। ताप बढ़ाने पर कण और तेज़ चलते हैं, इसलिए गतिज ऊर्जा भी बढ़ती है। तीसरी, कण अपने आप एक-दूसरे में मिल जाते हैं। इस मिलने को विसरण कहते हैं। गर्म करने पर विसरण और तेज़ हो जाता है। चौथी बात, कणों के बीच आकर्षण बल होता है जो उन्हें जोड़े रखता है। यह बल हर पदार्थ में अलग ताकत का होता है।",
+  "level_b": "पदार्थ के कणों के गुण उन चार बातों से समझे जा सकते हैं। पहला गुण: कणों के बीच खाली जगह होती है। जब हम चीनी, नमक या डेटॉल पानी में मिलाते हैं, तो उसके कण पानी के कणों के बीच की जगहों में बैठ जाते हैं, इसलिए पानी का स्तर बहुत नहीं बढ़ता। चाय, कॉफी और नींबू पानी में भी यही होता है। दूसरा गुण: कण लगातार गति में रहते हैं, उनमें गतिज ऊर्जा होती है। ताप बढ़ने पर कण तेज़ी से चलते हैं और उनकी गतिज ऊर्जा बढ़ती है। तीसरा गुण: कण अपने आप एक-दूसरे के बीच फैल जाते हैं। दो अलग पदार्थों के कणों का इस तरह अपने आप मिल जाना विसरण कहलाता है। गर्म करने पर विसरण तेज़ हो जाता है, क्योंकि कणों की गति बढ़ जाती है। चौथा गुण: कणों के बीच आकर्षण बल काम करता है और उन्हें जोड़े रखता है। यह बल हर पदार्थ में एक जैसा नहीं होता; किसी में बहुत तेज़ है, किसी में बहुत कम। इसी बल की ताकत से तय होता है कि पदार्थ ठोस है, द्रव है या गैस।",
+  "glossary": [
+    {
+      "id": "g-diffusion",
+      "term_hi": "विसरण",
+      "term_roman": "visaran",
+      "term_en": "diffusion",
+      "definition_hi": "दो अलग पदार्थों के कणों का अपने आप एक-दूसरे के बीच मिल जाना।"
+    },
+    {
+      "id": "g-ke",
+      "term_hi": "गतिज ऊर्जा",
+      "term_roman": "gatij urja",
+      "term_en": "kinetic energy",
+      "definition_hi": "गति के कारण कण में जो ऊर्जा होती है। ताप बढ़ने पर यह बढ़ती है।"
+    },
+    {
+      "id": "g-attraction",
+      "term_hi": "आकर्षण बल",
+      "term_roman": "aakarshan bal",
+      "term_en": "force of attraction",
+      "definition_hi": "कणों को एक-दूसरे के पास बाँधे रखने वाला बल।"
+    }
+  ],
+  "qa": [
+    {
+      "id": "q-s2-1",
+      "q_hi": "कणों के बीच जगह है, यह कैसे पता चलता है?",
+      "q_roman": "kanon ke beech jagah hai, yeh kaise pata chalta hai?",
+      "q_en": "How do we know there is space between particles?",
+      "a_hi": "चीनी या नमक को पानी में घोलने पर वे पानी के कणों के बीच की जगह में चले जाते हैं। पानी का स्तर जितना बढ़ना चाहिए उतना नहीं बढ़ता। चाय या नींबू पानी में भी एक पदार्थ के कण दूसरे के बीच की जगह में बैठ जाते हैं।",
+      "source_quote": "there is enough space between particles of matter",
+      "source_section": "s2"
+    },
+    {
+      "id": "q-s2-2",
+      "q_hi": "विसरण किसे कहते हैं?",
+      "q_roman": "visaran kise kehte hain?",
+      "q_en": "What is diffusion?",
+      "a_hi": "दो अलग प्रकार के पदार्थों के कणों का अपने आप एक-दूसरे के बीच मिल जाना विसरण कहलाता है। कण आपस में मिलकर एक-दूसरे की जगहों में बैठ जाते हैं। गर्म करने पर विसरण तेज़ हो जाता है।",
+      "source_quote": "This intermixing of particles of two different types of matter on their own is called diffusion",
+      "source_section": "s2"
+    },
+    {
+      "id": "q-s2-3",
+      "q_hi": "ताप बढ़ाने पर कणों के साथ क्या होता है?",
+      "q_roman": "taap badhane par kanon ke saath kya hota hai?",
+      "q_en": "What happens to particles when temperature rises?",
+      "a_hi": "ताप बढ़ने पर कण तेज़ चलते हैं और उनकी गतिज ऊर्जा बढ़ जाती है। इसीलिए गर्म पानी में चीनी जल्दी घुलती है।",
+      "source_quote": "As the temperature rises, particles move faster",
+      "source_section": "s2"
+    },
+    {
+      "id": "q-s2-4",
+      "q_hi": "कण एक-दूसरे से जुड़े क्यों रहते हैं?",
+      "q_roman": "kan ek doosre se jude kyon rehte hain?",
+      "q_en": "Why do particles stay together?",
+      "a_hi": "कणों के बीच आकर्षण बल काम करता है जो उन्हें जोड़े रखता है। यह बल हर पदार्थ में अलग ताकत का होता है, इसीलिए कोई पदार्थ कठोर है और कोई नरम।",
+      "source_quote": "particles of matter have force acting between them",
+      "source_section": "s2"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p-s2-1",
+      "q_hi": "पानी में स्याही की एक बूँद धीरे-धीरे पूरे पानी में फैल जाती है। इसे क्या कहते हैं?",
+      "q_en": "A drop of ink slowly spreads through all the water. What is this called?",
+      "options": [
+        {"hi": "वाष्पीकरण", "en": "Evaporation"},
+        {"hi": "विसरण", "en": "Diffusion"},
+        {"hi": "ऊर्ध्वपातन", "en": "Sublimation"},
+        {"hi": "संगलन", "en": "Fusion"}
+      ],
+      "correct_index": 1,
+      "worked_hi": "स्याही के कण पानी के कणों के बीच की जगहों में अपने आप मिल जाते हैं और पूरे पानी में फैल जाते हैं। दो पदार्थों के कणों का यह अपने आप मिलना विसरण है। यह तब तेज़ होता है जब पानी गर्म हो, क्योंकि गर्मी में कण तेज़ चलते हैं।",
+      "source_quote": "intermix on their own with each other",
+      "source_section": "s2"
+    },
+    {
+      "id": "p-s2-2",
+      "q_hi": "गर्मियों में खुले में रखा पानी जल्दी सूखता है या सर्दियों में? कारण बताओ।",
+      "q_en": "Does open water dry faster in summer or winter? Why?",
+      "options": [
+        {"hi": "सर्दियों में, क्योंकि कण धीरे चलते हैं", "en": "In winter, because particles move slowly"},
+        {"hi": "गर्मियों में, क्योंकि कणों की गतिज ऊर्जा अधिक होती है", "en": "In summer, because particles have more kinetic energy"},
+        {"hi": "दोनों में बराबर", "en": "The same in both"},
+        {"hi": "ताप से कोई फर्क नहीं पड़ता", "en": "Temperature makes no difference"}
+      ],
+      "correct_index": 1,
+      "worked_hi": "गर्मियों में ताप अधिक होता है। ताप बढ़ने पर पानी के कणों की गतिज ऊर्जा बढ़ती है, वे आकर्षण बल तोड़कर वाष्प बन जाते हैं। इसलिए गर्मियों में पानी जल्दी सूखता है।",
+      "source_quote": "with increase in temperature the kinetic energy of the particles also increases",
+      "source_section": "s2"
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "id": "ch01",
+  "class": 9,
+  "subject": "Science",
+  "board": "NCERT",
+  "book": "Science, Textbook for Class IX (2024-25 reprint)",
+  "chapter_number": 1,
+  "title_en": "Matter in Our Surroundings",
+  "title_hi": "हमारे आस-पास के पदार्थ",
+  "source_note": "Body text of NCERT Class IX Science, Chapter 1. Figures, activity boxes, 'More to know' boxes and footnotes are left out; paragraph text is otherwise unchanged.",
+  "sections": [
+    {
+      "id": "s1",
+      "number": "1.1",
+      "title_en": "Physical Nature of Matter",
+      "title_hi": "पदार्थ की भौतिक प्रकृति",
+      "paragraphs": [
+        {
+          "id": "s1p1",
+          "text": "As we look at our surroundings, we see a large variety of things with different shapes, sizes and textures. Everything in this universe is made up of material which scientists have named \"matter\". The air we breathe, the food we eat, stones, clouds, stars, plants and animals, even a small drop of water or a particle of sand - each thing is matter. We can also see as we look around that all the things mentioned above occupy space, that is, volume and have mass."
+        },
+        {
+          "id": "s1p2",
+          "text": "Since early times, human beings have been trying to understand their surroundings. Early Indian philosophers classified matter in the form of five basic elements - the \"Panch Tatva\" - air, earth, fire, sky and water. According to them everything, living or non-living, was made up of these five basic elements. Ancient Greek philosophers had arrived at a similar classification of matter."
+        },
+        {
+          "id": "s1p3",
+          "text": "Modern day scientists have evolved two types of classification of matter based on their physical properties and chemical nature. In this chapter we shall learn about matter based on its physical properties. Chemical aspects of matter will be taken up in subsequent chapters."
+        },
+        {
+          "id": "s1p4",
+          "text": "For a long time, two schools of thought prevailed regarding the nature of matter. One school believed matter to be continuous like a block of wood, whereas, the other thought that matter was made up of particles like sand. Let us perform an activity to decide about the nature of matter - is it continuous or particulate?"
+        },
+        {
+          "id": "s1p5",
+          "text": "This experiment shows that just a few crystals of potassium permanganate can colour a large volume of water (about 1000 L). So we conclude that there must be millions of tiny particles in just one crystal of potassium permanganate, which keep on dividing themselves into smaller and smaller particles. Ultimately a stage is reached when the particles cannot divide further into smaller particles."
+        },
+        {
+          "id": "s1p6",
+          "text": "The particles of matter are very small - they are small beyond our imagination."
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "number": "1.2",
+      "title_en": "Characteristics of Particles of Matter",
+      "title_hi": "पदार्थ के कणों के गुण",
+      "paragraphs": [
+        {
+          "id": "s2p1",
+          "text": "In activities 1.1 and 1.2 we saw that particles of sugar, salt, Dettol, or potassium permanganate got evenly distributed in water. Similarly, when we make tea, coffee or lemonade (nimbu paani), particles of one type of matter get into the spaces between particles of the other. This shows that there is enough space between particles of matter."
+        },
+        {
+          "id": "s2p2",
+          "text": "Particles of matter are continuously moving, that is, they possess what we call the kinetic energy. As the temperature rises, particles move faster. So, we can say that with increase in temperature the kinetic energy of the particles also increases."
+        },
+        {
+          "id": "s2p3",
+          "text": "In the above three activities we observe that particles of matter intermix on their own with each other. They do so by getting into the spaces between the particles. This intermixing of particles of two different types of matter on their own is called diffusion. We also observe that on heating, diffusion becomes faster."
+        },
+        {
+          "id": "s2p4",
+          "text": "The above three activities (1.6, 1.7 and 1.8) suggest that particles of matter have force acting between them. This force keeps the particles together. The strength of this force of attraction varies from one kind of matter to another."
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "number": "1.3",
+      "title_en": "States of Matter",
+      "title_hi": "पदार्थ की अवस्थाएँ",
+      "paragraphs": [
+        {
+          "id": "s3p1",
+          "text": "Observe different types of matter around you. What are its different states? We can see that matter around us exists in three different states - solid, liquid and gas. These states of matter arise due to the variation in the characteristics of the particles of matter."
+        },
+        {
+          "id": "s3p2",
+          "text": "We can observe that all these have a definite shape, distinct boundaries and fixed volumes, that is, have negligible compressibility. Solids have a tendency to maintain their shape when subjected to outside force. Solids may break under force but it is difficult to change their shape, so they are rigid."
+        },
+        {
+          "id": "s3p3",
+          "text": "We observe that liquids have no fixed shape but have a fixed volume. They take up the shape of the container in which they are kept. Liquids flow and change shape, so they are not rigid but can be called fluid."
+        },
+        {
+          "id": "s3p4",
+          "text": "The gases from the atmosphere diffuse and dissolve in water. These gases, especially oxygen and carbon dioxide, are essential for the survival of aquatic animals and plants. All living creatures need to breathe for survival. The aquatic animals can breathe under water due to the presence of dissolved oxygen in water. Thus, we may conclude that solids, liquids and gases can diffuse into liquids. The rate of diffusion of liquids is higher than that of solids."
+        },
+        {
+          "id": "s3p5",
+          "text": "We have observed that gases are highly compressible as compared to solids and liquids. The liquefied petroleum gas (LPG) cylinder that we get in our home for cooking or the oxygen supplied to hospitals in cylinders is compressed gas. Compressed natural gas (CNG) is used as fuel these days in vehicles. Due to its high compressibility, large volumes of a gas can be compressed into a small cylinder and transported easily."
+        },
+        {
+          "id": "s3p6",
+          "text": "The smell of hot cooked food reaches us in seconds; compare this with the rate of diffusion of solids and liquids. Due to high speed of particles and large space between them, gases show the property of diffusing very fast into other gases. In the gaseous state, the particles move about randomly at high speed. Due to this random movement, the particles hit each other and also the walls of the container. The pressure exerted by the gas is because of this force exerted by gas particles per unit area on the walls of the container."
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "number": "1.4",
+      "title_en": "Can Matter Change its State?",
+      "title_hi": "क्या पदार्थ अपनी अवस्था बदल सकता है?",
+      "paragraphs": [
+        {
+          "id": "s4p1",
+          "text": "We all know from our observation that water can exist in three states of matter - solid, as ice, liquid, as the familiar water, and gas, as water vapour. What happens inside the matter during this change of state? What happens to the particles of matter during the change of states?"
+        },
+        {
+          "id": "s4p2",
+          "text": "On increasing the temperature of solids, the kinetic energy of the particles increases. Due to the increase in kinetic energy, the particles start vibrating with greater speed. The energy supplied by heat overcomes the forces of attraction between the particles. The particles leave their fixed positions and start moving more freely. A stage is reached when the solid melts and is converted to a liquid. The temperature at which a solid melts to become a liquid at the atmospheric pressure is called its melting point."
+        },
+        {
+          "id": "s4p3",
+          "text": "The melting point of a solid is an indication of the strength of the force of attraction between its particles. The melting point of ice is 273.16 K. The process of melting, that is, change of solid state into liquid state is also known as fusion."
+        },
+        {
+          "id": "s4p4",
+          "text": "When a solid melts, its temperature remains the same, so where does the heat energy go? You must have observed, during the experiment of melting, that the temperature of the system does not change after the melting point is reached, till all the ice melts. This happens even though we continue to heat the beaker, that is, we continue to supply heat. This heat gets used up in changing the state by overcoming the forces of attraction between the particles. As this heat energy is absorbed by ice without showing any rise in temperature, it is considered that it gets hidden into the contents of the beaker and is known as the latent heat. The word latent means hidden. The amount of heat energy that is required to change 1 kg of a solid into liquid at atmospheric pressure at its melting point is known as the latent heat of fusion."
+        },
+        {
+          "id": "s4p5",
+          "text": "So, particles in water at 0 C (273 K) have more energy as compared to particles in ice at the same temperature. When we supply heat energy to water, particles start moving even faster. At a certain temperature, a point is reached when the particles have enough energy to break free from the forces of attraction of each other. At this temperature the liquid starts changing into gas. The temperature at which a liquid starts boiling at the atmospheric pressure is known as its boiling point. Boiling is a bulk phenomenon. Particles from the bulk of the liquid gain enough energy to change into the vapour state. For water this temperature is 373 K (100 C). Particles in steam, that is, water vapour at 373 K (100 C) have more energy than water at the same temperature. This is because particles in steam have absorbed extra energy in the form of latent heat of vaporisation."
+        },
+        {
+          "id": "s4p6",
+          "text": "So, we infer that the state of matter can be changed into another state by changing the temperature. We have learnt that substances around us change state from solid to liquid and from liquid to gas on application of heat. But there are some that change directly from solid state to gaseous state and vice versa without changing into the liquid state. A change of state directly from solid to gas without changing into liquid state (or vice versa) is called sublimation."
+        },
+        {
+          "id": "s4p7",
+          "text": "We have already learnt that the difference in various states of matter is due to the difference in the distances between the constituent particles. What will happen when we start putting pressure and compress a gas enclosed in a cylinder? Will the particles come closer? Do you think that increasing or decreasing the pressure can change the state of matter? Applying pressure and reducing temperature can liquefy gases. Have you heard of solid carbon dioxide? It is stored under high pressure. Solid carbon dioxide gets converted directly to gaseous state on decrease of pressure to 1 atmosphere without coming into liquid state. This is the reason that solid carbon dioxide is also known as dry ice. Thus, we can say that pressure and temperature determine the state of a substance, whether it will be solid, liquid or gas."
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "number": "1.5",
+      "title_en": "Evaporation",
+      "title_hi": "वाष्पीकरण",
+      "paragraphs": [
+        {
+          "id": "s5p1",
+          "text": "Do we always need to heat or change pressure for changing the state of matter? Can you quote some examples from everyday life where change of state from liquid to vapour takes place without the liquid reaching the boiling point? Water, when left uncovered, slowly changes into vapour. Wet clothes dry up. We know that particles of matter are always moving and are never at rest. At a given temperature in any gas, liquid or solid, there are particles with different amounts of kinetic energy. In the case of liquids, a small fraction of particles at the surface, having higher kinetic energy, is able to break away from the forces of attraction of other particles and gets converted into vapour. This phenomenon of change of a liquid into vapours at any temperature below its boiling point is called evaporation."
+        },
+        {
+          "id": "s5p2",
+          "text": "The rate of evaporation increases with an increase of surface area. We know that evaporation is a surface phenomenon. If the surface area is increased, the rate of evaporation increases. For example, while putting clothes for drying up we spread them out."
+        },
+        {
+          "id": "s5p3",
+          "text": "The rate of evaporation increases with an increase of temperature. With the increase of temperature, more number of particles get enough kinetic energy to go into the vapour state."
+        },
+        {
+          "id": "s5p4",
+          "text": "The rate of evaporation increases with a decrease in humidity. Humidity is the amount of water vapour present in air. The air around us cannot hold more than a definite amount of water vapour at a given temperature. If the amount of water in air is already high, the rate of evaporation decreases."
+        },
+        {
+          "id": "s5p5",
+          "text": "The rate of evaporation increases with an increase in wind speed. It is a common observation that clothes dry faster on a windy day. With the increase in wind speed, the particles of water vapour move away with the wind, decreasing the amount of water vapour in the surrounding."
+        },
+        {
+          "id": "s5p6",
+          "text": "In an open vessel, the liquid keeps on evaporating. The particles of liquid absorb energy from the surrounding to regain the energy lost during evaporation. This absorption of energy from the surroundings make the surroundings cold. What happens when you pour some acetone (nail polish remover) on your palm? The particles gain energy from your palm or surroundings and evaporate causing the palm to feel cool. After a hot sunny day, people sprinkle water on the roof or open ground because the large latent heat of vaporisation of water helps to cool the hot surface."
+        },
+        {
+          "id": "s5p7",
+          "text": "During summer, we perspire more because of the mechanism of our body which keeps us cool. We know that during evaporation, the particles at the surface of the liquid gain energy from the surroundings or body surface and change into vapour. The heat energy equal to the latent heat of vaporisation is absorbed from the body leaving the body cool. Cotton, being a good absorber of water helps in absorbing the sweat and exposing it to the atmosphere for easy evaporation."
+        },
+        {
+          "id": "s5p8",
+          "text": "Let us take some ice-cold water in a tumbler. Soon we will see water droplets on the outer surface of the tumbler. The water vapour present in air, on coming in contact with the cold glass of water, loses energy and gets converted to liquid state, which we see as water droplets."
+        }
+      ]
+    }
+  ]
+}

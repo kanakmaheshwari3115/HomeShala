@@ -1,0 +1,119 @@
+{
+  "section": "s3",
+  "level_a": "हमारे आस-पास पदार्थ तीन अवस्थाओं में मिलता है: ठोस, द्रव और गैस। ये अवस्थाएँ इसलिए बनती हैं क्योंकि कणों के गुण बदलते हैं। ठोस का आकार और आयतन दोनों तय रहते हैं। ठोस को दबाया नहीं जा सकता, वह अपना आकार बनाए रखता है। पत्थर या लोहे के टुकड़े को बल लगाकर तोड़ा जा सकता है, पर उसका आकार बदलना मुश्किल है। इसलिए ठोस कठोर होते हैं। द्रव का आयतन तय रहता है, पर आकार नहीं। द्रव जिस बर्तन में रखो, उसी का आकार ले लेता है। द्रव बहता है, इसलिए उसे तरल कहते हैं। गैस का न आकार तय होता है, न आयतन। गैस बहुत जल्दी दब जाती है। इसीलिए सिलेंडर में बहुत सारी गैस भर दी जाती है। गैस के कण बहुत तेज़ चलते हैं और बर्तन की दीवारों से टकराते हैं। इस टक्कर से दाब बनता है।",
+  "level_b": "पदार्थ तीन अवस्थाओं में पाया जाता है: ठोस, द्रव और गैस। ये अवस्थाएँ कणों के गुणों में अंतर के कारण बनती हैं। ठोस का आकार तय होता है, उसकी सीमाएँ साफ होती हैं और आयतन भी तय होता है। ठोस की संपीड्यता न के बराबर होती है। बाहरी बल लगाने पर भी ठोस अपना आकार बनाए रखने की कोशिश करता है। वह बल से टूट सकता है, पर आकार बदलना मुश्किल है, इसलिए ठोस कठोर यानी दृढ़ होते हैं। द्रव का आयतन तय होता है, पर आकार नहीं। द्रव उस बर्तन का आकार ले लेता है जिसमें उसे रखा जाता है। वह बहता है, इसलिए कठोर नहीं है, उसे तरल कहते हैं। गैस में न आकार तय होता है, न आयतन। गैसें ठोस और द्रव की तुलना में बहुत अधिक संपीड्य होती हैं। इसी वजह से एलपीजी सिलेंडर में बड़ी मात्रा में गैस दबाकर भरी जाती है और आसानी से एक जगह से दूसरी जगह ले जाई जाती है। गैस की अवस्था में कण बड़ी तेज़ी से बेतरतीब चलते हैं। वे एक-दूसरे से और बर्तन की दीवारों से टकराते हैं। गैस का दाब इसी बात से बनता है कि कण प्रति इकाई क्षेत्रफल पर दीवारों को धक्का देते हैं। गैसों में कणों के बीच जगह बहुत होती है और गति बहुत तेज़ होती है, इसलिए गैसों में विसरण बहुत जल्दी होता है।",
+  "glossary": [
+    {
+      "id": "g-solid",
+      "term_hi": "ठोस",
+      "term_roman": "thos",
+      "term_en": "solid",
+      "definition_hi": "जिसका आकार और आयतन दोनों तय हों और जिसे दबाया न जा सके।"
+    },
+    {
+      "id": "g-liquid",
+      "term_hi": "द्रव",
+      "term_roman": "drav",
+      "term_en": "liquid",
+      "definition_hi": "जिसका आयतन तय हो पर आकार न हो; जो बर्तन का आकार ले लेता है।"
+    },
+    {
+      "id": "g-gas",
+      "term_hi": "गैस",
+      "term_roman": "gais",
+      "term_en": "gas",
+      "definition_hi": "जिसका न आकार तय हो न आयतन; जो बर्तन भर देती है और आसानी से दब जाती है।"
+    },
+    {
+      "id": "g-compressibility",
+      "term_hi": "संपीड्यता",
+      "term_roman": "sampidyata",
+      "term_en": "compressibility",
+      "definition_hi": "दबाने पर आयतन घटने की क्षमता। गैस में यह सबसे अधिक होती है।"
+    },
+    {
+      "id": "g-fluid",
+      "term_hi": "तरल",
+      "term_roman": "taral",
+      "term_en": "fluid",
+      "definition_hi": "जो बह सके और बर्तन का आकार ले ले। द्रव और गैस दोनों तरल हैं।"
+    },
+    {
+      "id": "g-pressure",
+      "term_hi": "दाब",
+      "term_roman": "daab",
+      "term_en": "pressure",
+      "definition_hi": "प्रति इकाई क्षेत्रफल पर लगने वाला बल। इसका मात्रक पास्कल है।"
+    }
+  ],
+  "qa": [
+    {
+      "id": "q-s3-1",
+      "q_hi": "ठोस, द्रव और गैस में क्या अंतर है?",
+      "q_roman": "thos, drav aur gais mein kya antar hai?",
+      "q_en": "What is the difference between solid, liquid and gas?",
+      "a_hi": "ठोस का आकार और आयतन दोनों तय होते हैं और वह कठोर होता है। द्रव का आयतन तय होता है पर आकार नहीं, वह बहता है। गैस का न आकार तय होता है न आयतन, वह बर्तन भर देती है और सबसे ज्यादा दबाई जा सकती है।",
+      "source_quote": "matter around us exists in three different states - solid, liquid and gas",
+      "source_section": "s3"
+    },
+    {
+      "id": "q-s3-2",
+      "q_hi": "गैस को सिलेंडर में इतनी आसानी से क्यों भरा जा सकता है?",
+      "q_roman": "gais ko cylinder mein itni aasani se kyon bhara ja sakta hai?",
+      "q_en": "Why can gas be filled into a cylinder so easily?",
+      "a_hi": "गैस बहुत अधिक संपीड्य होती है, यानी दबाने पर उसका आयतन बहुत घट जाता है, क्योंकि उसके कणों के बीच बहुत जगह होती है। इसीलिए एलपीजी और ऑक्सीजन के बड़े आयतन छोटे सिलेंडर में भर दिए जाते हैं।",
+      "source_quote": "gases are highly compressible as compared to solids and liquids",
+      "source_section": "s3"
+    },
+    {
+      "id": "q-s3-3",
+      "q_hi": "गैस बर्तन की दीवारों पर दाब क्यों डालती है?",
+      "q_roman": "gais bartan ki deewaron par daab kyon daalti hai?",
+      "q_en": "Why does a gas exert pressure on the walls of its container?",
+      "a_hi": "गैस के कण बहुत तेज़ी से बेतरतीब चलते हैं और बर्तन की दीवारों से टकराते हैं। इन टक्करों से प्रति इकाई क्षेत्रफल पर बल लगता है, यही दाब है।",
+      "source_quote": "The pressure exerted by the gas is because of this force exerted by gas particles per unit area on the walls of the container",
+      "source_section": "s3"
+    },
+    {
+      "id": "q-s3-4",
+      "q_hi": "पानी में रहने वाले जीव साँस कैसे लेते हैं?",
+      "q_roman": "paani mein rehne wale jeev saans kaise lete hain?",
+      "q_en": "How do aquatic animals breathe?",
+      "a_hi": "हवा की गैसें पानी में घुल जाती हैं। पानी में घुली ऑक्सीजन से ही जलीय जीव साँस ले पाते हैं। इसीलिए कहा जाता है कि गैसें द्रवों में विसरित होकर घुल जाती हैं।",
+      "source_quote": "The aquatic animals can breathe under water due to the presence of dissolved oxygen in water",
+      "source_section": "s3"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p-s3-1",
+      "q_hi": "एक बर्तन से दूसरे बर्तन में डालने पर द्रव का क्या बदलता है और क्या नहीं?",
+      "q_en": "When a liquid is poured from one vessel to another, what changes and what does not?",
+      "options": [
+        {"hi": "आयतन बदलता है, आकार नहीं", "en": "Volume changes, shape does not"},
+        {"hi": "आकार बदलता है, आयतन नहीं", "en": "Shape changes, volume does not"},
+        {"hi": "दोनों बदलते हैं", "en": "Both change"},
+        {"hi": "दोनों नहीं बदलते", "en": "Neither changes"}
+      ],
+      "correct_index": 1,
+      "worked_hi": "द्रव का आयतन तय रहता है, इसलिए 50 mL द्रव का 50 mL ही रहेगा। पर उसका आकार तय नहीं है, वह जिस बर्तन में डाला जाए उसी का आकार ले लेता है। इसी कारण द्रव को तरल कहते हैं।",
+      "source_quote": "liquids have no fixed shape but have a fixed volume",
+      "source_section": "s3"
+    },
+    {
+      "id": "p-s3-2",
+      "q_hi": "किस अवस्था में कणों के बीच सबसे ज्यादा जगह होती है?",
+      "q_en": "In which state is there the most space between particles?",
+      "options": [
+        {"hi": "ठोस", "en": "Solid"},
+        {"hi": "द्रव", "en": "Liquid"},
+        {"hi": "गैस", "en": "Gas"},
+        {"hi": "तीनों में बराबर", "en": "Same in all three"}
+      ],
+      "correct_index": 2,
+      "worked_hi": "गैस में कणों के बीच सबसे ज्यादा जगह होती है और वे सबसे तेज़ चलते हैं। इसीलिए गैस सबसे ज्यादा दबाई जा सकती है और सबसे तेज़ी से फैलती है। ठोस में जगह सबसे कम होती है।",
+      "source_quote": "Due to high speed of particles and large space between them",
+      "source_section": "s3"
+    }
+  ]
+}

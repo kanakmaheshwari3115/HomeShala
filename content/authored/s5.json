@@ -1,0 +1,105 @@
+{
+  "section": "s5",
+  "level_a": "हर बार अवस्था बदलने के लिए गर्मी या दाब की जरूरत नहीं होती। खुला रखा पानी धीरे-धीरे भाप बन जाता है। गीले कपड़े सूख जाते हैं। यह क्वथनांक से नीचे किसी भी ताप पर होता है। द्रव के सतह वाले कुछ कण ज्यादा ऊर्जा वाले होते हैं, वे आकर्षण बल तोड़कर वाष्प बन जाते हैं। इस क्रिया को वाष्पीकरण कहते हैं। वाष्पीकरण की गति चार बातों से बढ़ती है। सतह बड़ी हो तो तेज़, क्योंकि वाष्पीकरण सतह पर होता है। ताप ज्यादा हो तो तेज़। हवा में नमी कम हो तो तेज़। हवा तेज़ चले तो भी तेज़। वाष्पीकरण से ठंडक मिलती है, क्योंकि कण आस-पास से ऊर्जा सोख लेते हैं। इसीलिए हथेली पर ऐसीटोन डालने पर ठंड लगती है। पसीना सूखने पर शरीर ठंडा होता है।",
+  "level_b": "क्या अवस्था बदलने के लिए हमेशा गर्मी या दाब बदलना पड़ता है? नहीं। खुला रखा पानी धीरे-धीरे वाष्प बन जाता है और गीले कपड़े सूख जाते हैं, बिना पानी के क्वथनांक तक पहुँचे। पदार्थ के कण हमेशा गति में रहते हैं, कभी रुकते नहीं। किसी भी ताप पर गैस, द्रव या ठोस में कुछ कणों की गतिज ऊर्जा दूसरों से ज्यादा होती है। द्रव में सतह पर मौजूद कुछ कण ज्यादा ऊर्जा की वजह से दूसरे कणों के आकर्षण बल से टूटकर वाष्प बन जाते हैं। क्वथनांक से नीचे किसी भी ताप पर द्रव का वाष्प में बदलना वाष्पीकरण कहलाता है। वाष्पीकरण की गति चार बातों पर निर्भर करती है। पहली, सतह का क्षेत्रफल: वाष्पीकरण सतह पर होता है, इसलिए कपड़े फैलाकर सुखाने से जल्दी सूखते हैं। दूसरी, ताप: ज्यादा ताप पर ज्यादा कणों को वाष्प बनने लायक ऊर्जा मिल जाती है। तीसरी, आर्द्रता: हवा में पहले से ज्यादा जलवाष्प हो तो वाष्पीकरण धीमा हो जाता है, क्योंकि हवा एक ताप पर सीमित वाष्प ही रख सकती है। चौथी, हवा की गति: तेज़ हवा वाष्प के कणों को दूर ले जाती है, इसलिए तेज़ हवा में कपड़े जल्दी सूखते हैं। वाष्पीकरण से ठंडक इसलिए मिलती है कि द्रव के कण आस-पास से ऊर्जा सोखकर वाष्प बनते हैं, जिससे आस-पास ठंडा हो जाता है। हथेली पर ऐसीटोन डालने पर वही होता है। गर्मी के दिन लोग छत पर पानी छिड़कते हैं, क्योंकि पानी की वाष्पीकरण की गुप्त ऊष्मा बड़ी होती है और सतह ठंडी हो जाती है। गर्मियों में हमें पसीना आता है, पसीना सूखते समय शरीर से ऊष्मा लेता है और शरीर ठंडा रहता है। सूती कपड़े पसीना सोखकर उसे हवा में जल्दी सुखा देते हैं।",
+  "glossary": [
+    {
+      "id": "g-evaporation",
+      "term_hi": "वाष्पीकरण",
+      "term_roman": "vaashpikaran",
+      "term_en": "evaporation",
+      "definition_hi": "क्वथनांक से नीचे किसी भी ताप पर द्रव का वाष्प में बदलना।"
+    },
+    {
+      "id": "g-humidity",
+      "term_hi": "आर्द्रता",
+      "term_roman": "aardrata",
+      "term_en": "humidity",
+      "definition_hi": "हवा में मौजूद जलवाष्प की मात्रा।"
+    },
+    {
+      "id": "g-vapour",
+      "term_hi": "वाष्प",
+      "term_roman": "vaashp",
+      "term_en": "vapour",
+      "definition_hi": "द्रव के गैस रूप में बदले हुए कण, जैसे भाप।"
+    },
+    {
+      "id": "g-surface",
+      "term_hi": "पृष्ठीय क्षेत्रफल",
+      "term_roman": "prishtheey kshetrafal",
+      "term_en": "surface area",
+      "definition_hi": "किसी चीज़ की खुली सतह का फैलाव। बड़ी सतह पर वाष्पीकरण तेज़ होता है।"
+    }
+  ],
+  "qa": [
+    {
+      "id": "q-s5-1",
+      "q_hi": "वाष्पीकरण किसे कहते हैं?",
+      "q_roman": "vaashpikaran kise kehte hain?",
+      "q_en": "What is evaporation?",
+      "a_hi": "क्वथनांक से नीचे किसी भी ताप पर द्रव का वाष्प में बदलना वाष्पीकरण है। इसमें द्रव के सतह वाले कण, जिनकी ऊर्जा ज्यादा होती है, आकर्षण बल तोड़कर वाष्प बन जाते हैं।",
+      "source_quote": "This phenomenon of change of a liquid into vapours at any temperature below its boiling point is called evaporation",
+      "source_section": "s5"
+    },
+    {
+      "id": "q-s5-2",
+      "q_hi": "गीले कपड़े तेज़ हवा में जल्दी क्यों सूखते हैं?",
+      "q_roman": "geele kapde tez hawa mein jaldi kyon sookhte hain?",
+      "q_en": "Why do wet clothes dry faster in windy weather?",
+      "a_hi": "तेज़ हवा वाष्प के कणों को उसी जगह से दूर ले जाती है। इससे आस-पास की हवा में जलवाष्प कम हो जाता है और वाष्पीकरण की गति बढ़ जाती है।",
+      "source_quote": "With the increase in wind speed, the particles of water vapour move away with the wind",
+      "source_section": "s5"
+    },
+    {
+      "id": "q-s5-3",
+      "q_hi": "हथेली पर ऐसीटोन डालने पर ठंड क्यों लगती है?",
+      "q_roman": "hatheli par acetone daalne par thand kyon lagti hai?",
+      "q_en": "Why does acetone on the palm feel cold?",
+      "a_hi": "ऐसीटोन के कण हथेली और आस-पास से ऊर्जा सोखकर वाष्प बन जाते हैं। ऊर्जा हथेली से निकल जाती है, इसलिए हथेली ठंडी लगती है।",
+      "source_quote": "The particles gain energy from your palm or surroundings and evaporate causing the palm to feel cool",
+      "source_section": "s5"
+    },
+    {
+      "id": "q-s5-4",
+      "q_hi": "गर्मियों में सूती कपड़े क्यों पहनने चाहिए?",
+      "q_roman": "garmiyon mein sooti kapde kyon pehne chahiye?",
+      "q_en": "Why should we wear cotton clothes in summer?",
+      "a_hi": "कपास पसीना सोख लेती है और उसे हवा में फैला देती है, जिससे पसीना जल्दी सूखता है। सूखते समय पसीना शरीर से ऊष्मा लेता है और शरीर ठंडा रहता है।",
+      "source_quote": "Cotton, being a good absorber of water helps in absorbing the sweat and exposing it to the atmosphere for easy evaporation",
+      "source_section": "s5"
+    }
+  ],
+  "practice": [
+    {
+      "id": "p-s5-1",
+      "q_hi": "गर्म और शुष्क दिन पर डेजर्ट कूलर अच्छा ठंडा क्यों करता है?",
+      "q_en": "Why does a desert cooler cool better on a hot dry day?",
+      "options": [
+        {"hi": "क्योंकि हवा में नमी कम होती है, इसलिए वाष्पीकरण तेज़ होता है", "en": "Because the air is less humid, so evaporation is faster"},
+        {"hi": "क्योंकि गर्म दिन पानी ठंडा हो जाता है", "en": "Because water gets colder on hot days"},
+        {"hi": "क्योंकि पंखा तेज़ चलता है", "en": "Because the fan runs faster"},
+        {"hi": "क्योंकि हवा में नमी ज्यादा होती है", "en": "Because the air is more humid"}
+      ],
+      "correct_index": 0,
+      "worked_hi": "कूलर में पानी की पत्तियों पर हवा चलती है और पानी वाष्प बनकर हवा से गर्मी ले लेता है। शुष्क दिन पर हवा में जलवाष्प कम होता है, इसलिए वह ज्यादा पानी सोख सकती है और वाष्पीकरण तेज़ होता है। नतीजा, ज्यादा ठंडक। नम दिन पर हवा पहले से भरी होती है, इसलिए कूलर कम ठंडा करता है।",
+      "source_quote": "If the amount of water in air is already high, the rate of evaporation decreases",
+      "source_section": "s5"
+    },
+    {
+      "id": "p-s5-2",
+      "q_hi": "चाय को कप की जगह तस्वेरे में क्यों जल्दी ठंडा किया जा सकता है?",
+      "q_en": "Why does tea cool faster in a saucer than in a cup?",
+      "options": [
+        {"hi": "क्योंकि तस्वेरे में सतह का क्षेत्रफल ज्यादा होता है", "en": "Because a saucer has more surface area"},
+        {"hi": "क्योंकि तस्वेरा धातु का होता है", "en": "Because a saucer is metal"},
+        {"hi": "क्योंकि तस्वेरे में चीनी कम होती है", "en": "Because there is less sugar in a saucer"},
+        {"hi": "क्योंकि कप में दाब ज्यादा होता है", "en": "Because pressure is higher in a cup"}
+      ],
+      "correct_index": 0,
+      "worked_hi": "वाष्पीकरण सतह पर होता है। तस्वेरे में चाय फैल जाती है, इसलिए सतह का क्षेत्रफल बढ़ जाता है और ज्यादा कण वाष्प बन पाते हैं। ज्यादा वाष्पीकरण का मतलब ज्यादा ठंडक, इसलिए तस्वेरे में चाय जल्दी ठंडी होती है।",
+      "source_quote": "If the surface area is increased, the rate of evaporation increases",
+      "source_section": "s5"
+    }
+  ]
+}

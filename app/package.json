@@ -1,0 +1,22 @@
+{
+  "name": "homeshala",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "HomeShala - the chapter in your language, from anywhere, with no internet.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && node scripts/precache.mjs",
+    "preview": "vite preview",
+    "test": "node scripts/test-ask.mjs",
+    "serve": "python3 -m http.server 8000 --bind 127.0.0.1 --directory ../docs"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^5.4.11"
+  }
+}

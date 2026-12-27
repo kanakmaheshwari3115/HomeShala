@@ -1,0 +1,1363 @@
+{
+ "chapter": {
+  "id": "ch01",
+  "class": 9,
+  "subject": "Science",
+  "board": "NCERT",
+  "chapter_number": 1,
+  "title_en": "Matter in Our Surroundings",
+  "title_hi": "हमारे आस-पास के पदार्थ",
+  "source_note": "Body text of NCERT Class IX Science, Chapter 1. Figures, activity boxes, 'More to know' boxes and footnotes are left out; paragraph text is otherwise unchanged."
+ },
+ "sections": [
+  {
+   "id": "s1",
+   "number": "1.1",
+   "title_hi": "पदार्थ की भौतिक प्रकृति",
+   "title_en": "Physical Nature of Matter",
+   "source": [
+    {
+     "id": "s1p1",
+     "text": "As we look at our surroundings, we see a large variety of things with different shapes, sizes and textures. Everything in this universe is made up of material which scientists have named \"matter\". The air we breathe, the food we eat, stones, clouds, stars, plants and animals, even a small drop of water or a particle of sand - each thing is matter. We can also see as we look around that all the things mentioned above occupy space, that is, volume and have mass."
+    },
+    {
+     "id": "s1p2",
+     "text": "Since early times, human beings have been trying to understand their surroundings. Early Indian philosophers classified matter in the form of five basic elements - the \"Panch Tatva\" - air, earth, fire, sky and water. According to them everything, living or non-living, was made up of these five basic elements. Ancient Greek philosophers had arrived at a similar classification of matter."
+    },
+    {
+     "id": "s1p3",
+     "text": "Modern day scientists have evolved two types of classification of matter based on their physical properties and chemical nature. In this chapter we shall learn about matter based on its physical properties. Chemical aspects of matter will be taken up in subsequent chapters."
+    },
+    {
+     "id": "s1p4",
+     "text": "For a long time, two schools of thought prevailed regarding the nature of matter. One school believed matter to be continuous like a block of wood, whereas, the other thought that matter was made up of particles like sand. Let us perform an activity to decide about the nature of matter - is it continuous or particulate?"
+    },
+    {
+     "id": "s1p5",
+     "text": "This experiment shows that just a few crystals of potassium permanganate can colour a large volume of water (about 1000 L). So we conclude that there must be millions of tiny particles in just one crystal of potassium permanganate, which keep on dividing themselves into smaller and smaller particles. Ultimately a stage is reached when the particles cannot divide further into smaller particles."
+    },
+    {
+     "id": "s1p6",
+     "text": "The particles of matter are very small - they are small beyond our imagination."
+    }
+   ],
+   "levels": {
+    "a": {
+     "text": "चारों ओर जो कुछ भी दिखता है, वह पदार्थ से बना है। हवा, पानी, पत्थर, बादल, तारे, पौधे, जानवर, रेत का एक कण - सब पदार्थ हैं। पदार्थ जगह घेरता है और उसका भार होता है। जगह घेरने को आयतन कहते हैं। बहुत पहले भारतीय दार्शनिकों ने पदार्थ को पाँच तत्वों में बाँटा था: वायु, पृथ्वी, अग्नि, आकाश और जल। आज वैज्ञानिक पदार्थ को उसके गुणों और उसकी रासायनिक बनावट के आधार पर बाँटते हैं। इस अध्याय में हम गुणों वाला तरीका देखेंगे। पहले लोग सोचते थे कि पदार्थ लकड़ी के टुकड़े की तरह एक ही ठोस चीज़ है। दूसरा विचार यह था कि पदार्थ रेत की तरह छोटे कणों से बना है। प्रयोग बताते हैं कि दूसरा विचार सही है। पोटैशियम परमैंगनेट के दो-तीन क्रिस्टल लगभग हजार लीटर पानी को रंग देते हैं। इसका मतलब है कि एक क्रिस्टल में लाखों छोटे कण हैं। ये कण बार-बार और छोटे होते जाते हैं। पदार्थ के कण हमारी कल्पना से भी बहुत छोटे हैं।",
+     "audio": "audio/s1-a.mp3",
+     "seconds": 57.9
+    },
+    "b": {
+     "text": "हमारे चारों ओर अनेक प्रकार की चीज़ें हैं, अलग आकार, अलग बनावट। इन सबको वैज्ञानिकों ने पदार्थ नाम दिया है। पदार्थ वह है जो जगह घेरता है, यानी उसका आयतन होता है, और जिसका द्रव्यमान होता है। हवा, भोजन, पत्थर, बादल, तारे, पौधे, जानवर, पानी की एक बूँद, रेत का एक कण - सब पदार्थ हैं। प्राचीन भारतीय दार्शनिकों ने पदार्थ को पाँच मूल तत्वों में बाँटा था, जिन्हें पंच तत्व कहते हैं: वायु, पृथ्वी, अग्नि, आकाश और जल। उनके अनुसार जीवित और निर्जीव, सब इन्हीं पाँच तत्वों से बने थे। प्राचीन यूनानी दार्शनिक भी लगभग इसी बँटवारे पर पहुँचे थे। आधुनिक विज्ञान पदार्थ को दो तरह से बाँटता है: उसके भौतिक गुणों के आधार पर और उसकी रासायनिक प्रकृति के आधार पर। इस अध्याय में हम भौतिक गुणों वाला वर्गीकरण पढ़ेंगे, रासायनिक पक्ष आगे के अध्यायों में आएगा। बहुत समय तक पदार्थ के बारे में दो विचार चलते रहे। एक विचार मानता था कि पदार्थ लकड़ी के टुकड़े की तरह अखंड है, उसमें कण नहीं हैं। दूसरा विचार मानता था कि पदार्थ रेत की तरह कणों से बना है। प्रयोग से तय होता है कि सच क्या है। पोटैशियम परमैंगनेट के कुछ क्रिस्टल पानी में घोलकर बार-बार पतला करने पर भी रंग दिखता रहता है, और लगभग हजार लीटर पानी रंग जाता है। इससे पता चलता है कि एक क्रिस्टल में लाखों छोटे कण हैं, जो बार-बार टूटकर और छोटे होते जाते हैं। आखिर में एक ऐसी अवस्था आती है जब कण और छोटे नहीं हो सकते। इसलिए पदार्थ के कण हमारी कल्पना से भी बहुत छोटे हैं।",
+     "audio": "audio/s1-b.mp3",
+     "seconds": 94.0
+    }
+   },
+   "glossary": [
+    "g-matter",
+    "g-volume",
+    "g-mass",
+    "g-particle"
+   ],
+   "qa": [
+    "q-s1-1",
+    "q-s1-2",
+    "q-s1-3",
+    "q-s1-4"
+   ],
+   "practice": [
+    "p-s1-1",
+    "p-s1-3"
+   ]
+  },
+  {
+   "id": "s2",
+   "number": "1.2",
+   "title_hi": "पदार्थ के कणों के गुण",
+   "title_en": "Characteristics of Particles of Matter",
+   "source": [
+    {
+     "id": "s2p1",
+     "text": "In activities 1.1 and 1.2 we saw that particles of sugar, salt, Dettol, or potassium permanganate got evenly distributed in water. Similarly, when we make tea, coffee or lemonade (nimbu paani), particles of one type of matter get into the spaces between particles of the other. This shows that there is enough space between particles of matter."
+    },
+    {
+     "id": "s2p2",
+     "text": "Particles of matter are continuously moving, that is, they possess what we call the kinetic energy. As the temperature rises, particles move faster. So, we can say that with increase in temperature the kinetic energy of the particles also increases."
+    },
+    {
+     "id": "s2p3",
+     "text": "In the above three activities we observe that particles of matter intermix on their own with each other. They do so by getting into the spaces between the particles. This intermixing of particles of two different types of matter on their own is called diffusion. We also observe that on heating, diffusion becomes faster."
+    },
+    {
+     "id": "s2p4",
+     "text": "The above three activities (1.6, 1.7 and 1.8) suggest that particles of matter have force acting between them. This force keeps the particles together. The strength of this force of attraction varies from one kind of matter to another."
+    }
+   ],
+   "levels": {
+    "a": {
+     "text": "पदार्थ के कणों में तीन बातें खास हैं। पहली, कणों के बीच जगह होती है। चीनी या नमक पानी में घुलने पर कण पानी के कणों के बीच की जगह में चले जाते हैं। चाय या नींबू पानी बनाने में भी यही होता है। दूसरी, कण लगातार चलते रहते हैं। उनके पास गतिज ऊर्जा होती है। ताप बढ़ाने पर कण और तेज़ चलते हैं, इसलिए गतिज ऊर्जा भी बढ़ती है। तीसरी, कण अपने आप एक-दूसरे में मिल जाते हैं। इस मिलने को विसरण कहते हैं। गर्म करने पर विसरण और तेज़ हो जाता है। चौथी बात, कणों के बीच आकर्षण बल होता है जो उन्हें जोड़े रखता है। यह बल हर पदार्थ में अलग ताकत का होता है।",
+     "audio": "audio/s2-a.mp3",
+     "seconds": 38.5
+    },
+    "b": {
+     "text": "पदार्थ के कणों के गुण उन चार बातों से समझे जा सकते हैं। पहला गुण: कणों के बीच खाली जगह होती है। जब हम चीनी, नमक या डेटॉल पानी में मिलाते हैं, तो उसके कण पानी के कणों के बीच की जगहों में बैठ जाते हैं, इसलिए पानी का स्तर बहुत नहीं बढ़ता। चाय, कॉफी और नींबू पानी में भी यही होता है। दूसरा गुण: कण लगातार गति में रहते हैं, उनमें गतिज ऊर्जा होती है। ताप बढ़ने पर कण तेज़ी से चलते हैं और उनकी गतिज ऊर्जा बढ़ती है। तीसरा गुण: कण अपने आप एक-दूसरे के बीच फैल जाते हैं। दो अलग पदार्थों के कणों का इस तरह अपने आप मिल जाना विसरण कहलाता है। गर्म करने पर विसरण तेज़ हो जाता है, क्योंकि कणों की गति बढ़ जाती है। चौथा गुण: कणों के बीच आकर्षण बल काम करता है और उन्हें जोड़े रखता है। यह बल हर पदार्थ में एक जैसा नहीं होता; किसी में बहुत तेज़ है, किसी में बहुत कम। इसी बल की ताकत से तय होता है कि पदार्थ ठोस है, द्रव है या गैस।",
+     "audio": "audio/s2-b.mp3",
+     "seconds": 57.4
+    }
+   },
+   "glossary": [
+    "g-diffusion",
+    "g-ke",
+    "g-attraction"
+   ],
+   "qa": [
+    "q-s2-1",
+    "q-s2-2",
+    "q-s2-3",
+    "q-s2-4"
+   ],
+   "practice": [
+    "p-s2-3",
+    "p-s2-1",
+    "p-s2-2"
+   ]
+  },
+  {
+   "id": "s3",
+   "number": "1.3",
+   "title_hi": "पदार्थ की अवस्थाएँ",
+   "title_en": "States of Matter",
+   "source": [
+    {
+     "id": "s3p1",
+     "text": "Observe different types of matter around you. What are its different states? We can see that matter around us exists in three different states - solid, liquid and gas. These states of matter arise due to the variation in the characteristics of the particles of matter."
+    },
+    {
+     "id": "s3p2",
+     "text": "We can observe that all these have a definite shape, distinct boundaries and fixed volumes, that is, have negligible compressibility. Solids have a tendency to maintain their shape when subjected to outside force. Solids may break under force but it is difficult to change their shape, so they are rigid."
+    },
+    {
+     "id": "s3p3",
+     "text": "We observe that liquids have no fixed shape but have a fixed volume. They take up the shape of the container in which they are kept. Liquids flow and change shape, so they are not rigid but can be called fluid."
+    },
+    {
+     "id": "s3p4",
+     "text": "The gases from the atmosphere diffuse and dissolve in water. These gases, especially oxygen and carbon dioxide, are essential for the survival of aquatic animals and plants. All living creatures need to breathe for survival. The aquatic animals can breathe under water due to the presence of dissolved oxygen in water. Thus, we may conclude that solids, liquids and gases can diffuse into liquids. The rate of diffusion of liquids is higher than that of solids."
+    },
+    {
+     "id": "s3p5",
+     "text": "We have observed that gases are highly compressible as compared to solids and liquids. The liquefied petroleum gas (LPG) cylinder that we get in our home for cooking or the oxygen supplied to hospitals in cylinders is compressed gas. Compressed natural gas (CNG) is used as fuel these days in vehicles. Due to its high compressibility, large volumes of a gas can be compressed into a small cylinder and transported easily."
+    },
+    {
+     "id": "s3p6",
+     "text": "The smell of hot cooked food reaches us in seconds; compare this with the rate of diffusion of solids and liquids. Due to high speed of particles and large space between them, gases show the property of diffusing very fast into other gases. In the gaseous state, the particles move about randomly at high speed. Due to this random movement, the particles hit each other and also the walls of the container. The pressure exerted by the gas is because of this force exerted by gas particles per unit area on the walls of the container."
+    }
+   ],
+   "levels": {
+    "a": {
+     "text": "हमारे आस-पास पदार्थ तीन अवस्थाओं में मिलता है: ठोस, द्रव और गैस। ये अवस्थाएँ इसलिए बनती हैं क्योंकि कणों के गुण बदलते हैं। ठोस का आकार और आयतन दोनों तय रहते हैं। ठोस को दबाया नहीं जा सकता, वह अपना आकार बनाए रखता है। पत्थर या लोहे के टुकड़े को बल लगाकर तोड़ा जा सकता है, पर उसका आकार बदलना मुश्किल है। इसलिए ठोस कठोर होते हैं। द्रव का आयतन तय रहता है, पर आकार नहीं। द्रव जिस बर्तन में रखो, उसी का आकार ले लेता है। द्रव बहता है, इसलिए उसे तरल कहते हैं। गैस का न आकार तय होता है, न आयतन। गैस बहुत जल्दी दब जाती है। इसीलिए सिलेंडर में बहुत सारी गैस भर दी जाती है। गैस के कण बहुत तेज़ चलते हैं और बर्तन की दीवारों से टकराते हैं। इस टक्कर से दाब बनता है।",
+     "audio": "audio/s3-a.mp3",
+     "seconds": 48.3
+    },
+    "b": {
+     "text": "पदार्थ तीन अवस्थाओं में पाया जाता है: ठोस, द्रव और गैस। ये अवस्थाएँ कणों के गुणों में अंतर के कारण बनती हैं। ठोस का आकार तय होता है, उसकी सीमाएँ साफ होती हैं और आयतन भी तय होता है। ठोस की संपीड्यता न के बराबर होती है। बाहरी बल लगाने पर भी ठोस अपना आकार बनाए रखने की कोशिश करता है। वह बल से टूट सकता है, पर आकार बदलना मुश्किल है, इसलिए ठोस कठोर यानी दृढ़ होते हैं। द्रव का आयतन तय होता है, पर आकार नहीं। द्रव उस बर्तन का आकार ले लेता है जिसमें उसे रखा जाता है। वह बहता है, इसलिए कठोर नहीं है, उसे तरल कहते हैं। गैस में न आकार तय होता है, न आयतन। गैसें ठोस और द्रव की तुलना में बहुत अधिक संपीड्य होती हैं। इसी वजह से एलपीजी सिलेंडर में बड़ी मात्रा में गैस दबाकर भरी जाती है और आसानी से एक जगह से दूसरी जगह ले जाई जाती है। गैस की अवस्था में कण बड़ी तेज़ी से बेतरतीब चलते हैं। वे एक-दूसरे से और बर्तन की दीवारों से टकराते हैं। गैस का दाब इसी बात से बनता है कि कण प्रति इकाई क्षेत्रफल पर दीवारों को धक्का देते हैं। गैसों में कणों के बीच जगह बहुत होती है और गति बहुत तेज़ होती है, इसलिए गैसों में विसरण बहुत जल्दी होता है।",
+     "audio": "audio/s3-b.mp3",
+     "seconds": 74.1
+    }
+   },
+   "glossary": [
+    "g-solid",
+    "g-liquid",
+    "g-gas",
+    "g-compressibility",
+    "g-fluid",
+    "g-pressure"
+   ],
+   "qa": [
+    "q-s3-1",
+    "q-s3-2",
+    "q-s3-3",
+    "q-s3-4"
+   ],
+   "practice": [
+    "p-s3-1",
+    "p-s3-2"
+   ]
+  },
+  {
+   "id": "s4",
+   "number": "1.4",
+   "title_hi": "क्या पदार्थ अपनी अवस्था बदल सकता है?",
+   "title_en": "Can Matter Change its State?",
+   "source": [
+    {
+     "id": "s4p1",
+     "text": "We all know from our observation that water can exist in three states of matter - solid, as ice, liquid, as the familiar water, and gas, as water vapour. What happens inside the matter during this change of state? What happens to the particles of matter during the change of states?"
+    },
+    {
+     "id": "s4p2",
+     "text": "On increasing the temperature of solids, the kinetic energy of the particles increases. Due to the increase in kinetic energy, the particles start vibrating with greater speed. The energy supplied by heat overcomes the forces of attraction between the particles. The particles leave their fixed positions and start moving more freely. A stage is reached when the solid melts and is converted to a liquid. The temperature at which a solid melts to become a liquid at the atmospheric pressure is called its melting point."
+    },
+    {
+     "id": "s4p3",
+     "text": "The melting point of a solid is an indication of the strength of the force of attraction between its particles. The melting point of ice is 273.16 K. The process of melting, that is, change of solid state into liquid state is also known as fusion."
+    },
+    {
+     "id": "s4p4",
+     "text": "When a solid melts, its temperature remains the same, so where does the heat energy go? You must have observed, during the experiment of melting, that the temperature of the system does not change after the melting point is reached, till all the ice melts. This happens even though we continue to heat the beaker, that is, we continue to supply heat. This heat gets used up in changing the state by overcoming the forces of attraction between the particles. As this heat energy is absorbed by ice without showing any rise in temperature, it is considered that it gets hidden into the contents of the beaker and is known as the latent heat. The word latent means hidden. The amount of heat energy that is required to change 1 kg of a solid into liquid at atmospheric pressure at its melting point is known as the latent heat of fusion."
+    },
+    {
+     "id": "s4p5",
+     "text": "So, particles in water at 0 C (273 K) have more energy as compared to particles in ice at the same temperature. When we supply heat energy to water, particles start moving even faster. At a certain temperature, a point is reached when the particles have enough energy to break free from the forces of attraction of each other. At this temperature the liquid starts changing into gas. The temperature at which a liquid starts boiling at the atmospheric pressure is known as its boiling point. Boiling is a bulk phenomenon. Particles from the bulk of the liquid gain enough energy to change into the vapour state. For water this temperature is 373 K (100 C). Particles in steam, that is, water vapour at 373 K (100 C) have more energy than water at the same temperature. This is because particles in steam have absorbed extra energy in the form of latent heat of vaporisation."
+    },
+    {
+     "id": "s4p6",
+     "text": "So, we infer that the state of matter can be changed into another state by changing the temperature. We have learnt that substances around us change state from solid to liquid and from liquid to gas on application of heat. But there are some that change directly from solid state to gaseous state and vice versa without changing into the liquid state. A change of state directly from solid to gas without changing into liquid state (or vice versa) is called sublimation."
+    },
+    {
+     "id": "s4p7",
+     "text": "We have already learnt that the difference in various states of matter is due to the difference in the distances between the constituent particles. What will happen when we start putting pressure and compress a gas enclosed in a cylinder? Will the particles come closer? Do you think that increasing or decreasing the pressure can change the state of matter? Applying pressure and reducing temperature can liquefy gases. Have you heard of solid carbon dioxide? It is stored under high pressure. Solid carbon dioxide gets converted directly to gaseous state on decrease of pressure to 1 atmosphere without coming into liquid state. This is the reason that solid carbon dioxide is also known as dry ice. Thus, we can say that pressure and temperature determine the state of a substance, whether it will be solid, liquid or gas."
+    }
+   ],
+   "levels": {
+    "a": {
+     "text": "पानी तीन अवस्थाओं में रह सकता है: बर्फ ठोस, पानी द्रव, और भाप गैस। अवस्था बदलने के लिए ताप या दाब बदलना पड़ता है। जब हम बर्फ को गर्म करते हैं, तो कणों की गतिज ऊर्जा बढ़ती है और वे तेज़ कंपन करने लगते हैं। गर्मी से आकर्षण बल टूटता है और कण अपनी जगह छोड़कर चलने लगते हैं। जिस ताप पर ठोस पिघलकर द्रव बनता है, उसे गलनांक कहते हैं। बर्फ का गलनांक 273.16 केल्विन है। पिघलते समय ताप नहीं बढ़ता, क्योंकि गर्मी कणों को अलग करने में लग जाती है। छिपी हुई इस गर्मी को गुप्त ऊष्मा कहते हैं। जिस ताप पर द्रव उबलकर गैस बनता है, उसे क्वथनांक कहते हैं। पानी का क्वथनांक 373 केल्विन यानी 100 डिग्री सेल्सियस है। कुछ पदार्थ बिना द्रव बने सीधे गैस बन जाते हैं। इसे ऊर्ध्वपातन कहते हैं, जैसे कपूर। दाब बढ़ाकर और ठंडा करके गैस को द्रव बनाया जा सकता है।",
+     "audio": "audio/s4-a.mp3",
+     "seconds": 55.4
+    },
+    "b": {
+     "text": "पानी तीन अवस्थाओं में मिल सकता है: ठोस बर्फ के रूप में, द्रव पानी के रूप में, और गैस भाप के रूप में। अवस्था बदलते समय कणों के साथ क्या होता है, यह समझना जरूरी है। जब ठोस का ताप बढ़ाते हैं तो कणों की गतिज ऊर्जा बढ़ती है और वे ज्यादा तेज़ कंपन करते हैं। दी गई ऊष्मा कणों के बीच के आकर्षण बल को तोड़ देती है, कण अपनी तय जगह छोड़कर स्वतंत्र रूप से चलने लगते हैं और ठोस पिघलकर द्रव बन जाता है। जिस ताप पर ठोस वायुमंडलीय दाब पर पिघलकर द्रव बनता है, उसे गलनांक कहते हैं। गलनांक से पता चलता है कि कणों के बीच आकर्षण बल कितना तेज़ है। बर्फ का गलनांक 273.16 केल्विन है। ठोस से द्रव बनने की क्रिया को संगलन भी कहते हैं। पिघलते समय ताप स्थिर रहता है, क्योंकि दी गई गर्मी अवस्था बदलने में, यानी आकर्षण बल तोड़ने में खर्च हो जाती है। बिना ताप बढ़ाए अंदर छिपी यह गर्मी गुप्त ऊष्मा कहलाती है। एक किलो ठोस को गलनांक पर द्रव बनाने के लिए जो गर्मी चाहिए, उसे संगलन की गुप्त ऊष्मा कहते हैं। पानी को और गर्म करने पर कण तेज़ चलने लगते हैं और एक ताप पर आकर्षण बल से मुक्त होकर गैस बन जाते हैं। जिस ताप पर द्रव वायुमंडलीय दाब पर उबलने लगता है, उसे क्वथनांक कहते हैं। उबलना पूरे द्रव का गुण है, क्योंकि द्रव के अंदर के कण भी ऊर्जा पाकर वाष्प बन जाते हैं। पानी का क्वथनांक 373 केल्विन यानी 100 डिग्री सेल्सियस है। 373 केल्विन पर भाप के कण उसी ताप के पानी के कणों से ज्यादा ऊर्जा रखते हैं, क्योंकि उन्होंने वाष्पीकरण की गुप्त ऊष्मा सोख ली है। कुछ पदार्थ द्रव बने बिना सीधे ठोस से गैस में बदल जाते हैं, जैसे कपूर और अमोनियम क्लोराइड। इस बदलाव को ऊर्ध्वपातन कहते हैं। दाब बढ़ाने और ताप घटाने से गैसें द्रव बन जाती हैं। ठोस कार्बन डाइऑक्साइड को दबाव में रखा जाता है और दाब कम होते ही वह सीधे गैस बन जाती है, इसलिए उसे सूखी बर्फ कहते हैं। इससे पता चलता है कि ताप और दाब मिलकर तय करते हैं कि कोई पदार्थ ठोस, द्रव या गैस रहेगा।",
+     "audio": "audio/s4-b.mp3",
+     "seconds": 121.7
+    }
+   },
+   "glossary": [
+    "g-melting",
+    "g-boiling",
+    "g-latent",
+    "g-fusion",
+    "g-sublimation",
+    "g-vaporisation"
+   ],
+   "qa": [
+    "q-s4-1",
+    "q-s4-2",
+    "q-s4-3",
+    "q-s4-4"
+   ],
+   "practice": [
+    "p-s4-1",
+    "p-s4-2"
+   ]
+  },
+  {
+   "id": "s5",
+   "number": "1.5",
+   "title_hi": "वाष्पीकरण",
+   "title_en": "Evaporation",
+   "source": [
+    {
+     "id": "s5p1",
+     "text": "Do we always need to heat or change pressure for changing the state of matter? Can you quote some examples from everyday life where change of state from liquid to vapour takes place without the liquid reaching the boiling point? Water, when left uncovered, slowly changes into vapour. Wet clothes dry up. We know that particles of matter are always moving and are never at rest. At a given temperature in any gas, liquid or solid, there are particles with different amounts of kinetic energy. In the case of liquids, a small fraction of particles at the surface, having higher kinetic energy, is able to break away from the forces of attraction of other particles and gets converted into vapour. This phenomenon of change of a liquid into vapours at any temperature below its boiling point is called evaporation."
+    },
+    {
+     "id": "s5p2",
+     "text": "The rate of evaporation increases with an increase of surface area. We know that evaporation is a surface phenomenon. If the surface area is increased, the rate of evaporation increases. For example, while putting clothes for drying up we spread them out."
+    },
+    {
+     "id": "s5p3",
+     "text": "The rate of evaporation increases with an increase of temperature. With the increase of temperature, more number of particles get enough kinetic energy to go into the vapour state."
+    },
+    {
+     "id": "s5p4",
+     "text": "The rate of evaporation increases with a decrease in humidity. Humidity is the amount of water vapour present in air. The air around us cannot hold more than a definite amount of water vapour at a given temperature. If the amount of water in air is already high, the rate of evaporation decreases."
+    },
+    {
+     "id": "s5p5",
+     "text": "The rate of evaporation increases with an increase in wind speed. It is a common observation that clothes dry faster on a windy day. With the increase in wind speed, the particles of water vapour move away with the wind, decreasing the amount of water vapour in the surrounding."
+    },
+    {
+     "id": "s5p6",
+     "text": "In an open vessel, the liquid keeps on evaporating. The particles of liquid absorb energy from the surrounding to regain the energy lost during evaporation. This absorption of energy from the surroundings make the surroundings cold. What happens when you pour some acetone (nail polish remover) on your palm? The particles gain energy from your palm or surroundings and evaporate causing the palm to feel cool. After a hot sunny day, people sprinkle water on the roof or open ground because the large latent heat of vaporisation of water helps to cool the hot surface."
+    },
+    {
+     "id": "s5p7",
+     "text": "During summer, we perspire more because of the mechanism of our body which keeps us cool. We know that during evaporation, the particles at the surface of the liquid gain energy from the surroundings or body surface and change into vapour. The heat energy equal to the latent heat of vaporisation is absorbed from the body leaving the body cool. Cotton, being a good absorber of water helps in absorbing the sweat and exposing it to the atmosphere for easy evaporation."
+    },
+    {
+     "id": "s5p8",
+     "text": "Let us take some ice-cold water in a tumbler. Soon we will see water droplets on the outer surface of the tumbler. The water vapour present in air, on coming in contact with the cold glass of water, loses energy and gets converted to liquid state, which we see as water droplets."
+    }
+   ],
+   "levels": {
+    "a": {
+     "text": "हर बार अवस्था बदलने के लिए गर्मी या दाब की जरूरत नहीं होती। खुला रखा पानी धीरे-धीरे भाप बन जाता है। गीले कपड़े सूख जाते हैं। यह क्वथनांक से नीचे किसी भी ताप पर होता है। द्रव के सतह वाले कुछ कण ज्यादा ऊर्जा वाले होते हैं, वे आकर्षण बल तोड़कर वाष्प बन जाते हैं। इस क्रिया को वाष्पीकरण कहते हैं। वाष्पीकरण की गति चार बातों से बढ़ती है। सतह बड़ी हो तो तेज़, क्योंकि वाष्पीकरण सतह पर होता है। ताप ज्यादा हो तो तेज़। हवा में नमी कम हो तो तेज़। हवा तेज़ चले तो भी तेज़। वाष्पीकरण से ठंडक मिलती है, क्योंकि कण आस-पास से ऊर्जा सोख लेते हैं। इसीलिए हथेली पर ऐसीटोन डालने पर ठंड लगती है। पसीना सूखने पर शरीर ठंडा होता है।",
+     "audio": "audio/s5-a.mp3",
+     "seconds": 44.0
+    },
+    "b": {
+     "text": "क्या अवस्था बदलने के लिए हमेशा गर्मी या दाब बदलना पड़ता है? नहीं। खुला रखा पानी धीरे-धीरे वाष्प बन जाता है और गीले कपड़े सूख जाते हैं, बिना पानी के क्वथनांक तक पहुँचे। पदार्थ के कण हमेशा गति में रहते हैं, कभी रुकते नहीं। किसी भी ताप पर गैस, द्रव या ठोस में कुछ कणों की गतिज ऊर्जा दूसरों से ज्यादा होती है। द्रव में सतह पर मौजूद कुछ कण ज्यादा ऊर्जा की वजह से दूसरे कणों के आकर्षण बल से टूटकर वाष्प बन जाते हैं। क्वथनांक से नीचे किसी भी ताप पर द्रव का वाष्प में बदलना वाष्पीकरण कहलाता है। वाष्पीकरण की गति चार बातों पर निर्भर करती है। पहली, सतह का क्षेत्रफल: वाष्पीकरण सतह पर होता है, इसलिए कपड़े फैलाकर सुखाने से जल्दी सूखते हैं। दूसरी, ताप: ज्यादा ताप पर ज्यादा कणों को वाष्प बनने लायक ऊर्जा मिल जाती है। तीसरी, आर्द्रता: हवा में पहले से ज्यादा जलवाष्प हो तो वाष्पीकरण धीमा हो जाता है, क्योंकि हवा एक ताप पर सीमित वाष्प ही रख सकती है। चौथी, हवा की गति: तेज़ हवा वाष्प के कणों को दूर ले जाती है, इसलिए तेज़ हवा में कपड़े जल्दी सूखते हैं। वाष्पीकरण से ठंडक इसलिए मिलती है कि द्रव के कण आस-पास से ऊर्जा सोखकर वाष्प बनते हैं, जिससे आस-पास ठंडा हो जाता है। हथेली पर ऐसीटोन डालने पर वही होता है। गर्मी के दिन लोग छत पर पानी छिड़कते हैं, क्योंकि पानी की वाष्पीकरण की गुप्त ऊष्मा बड़ी होती है और सतह ठंडी हो जाती है। गर्मियों में हमें पसीना आता है, पसीना सूखते समय शरीर से ऊष्मा लेता है और शरीर ठंडा रहता है। सूती कपड़े पसीना सोखकर उसे हवा में जल्दी सुखा देते हैं।",
+     "audio": "audio/s5-b.mp3",
+     "seconds": 95.1
+    }
+   },
+   "glossary": [
+    "g-evaporation",
+    "g-humidity",
+    "g-vapour",
+    "g-surface"
+   ],
+   "qa": [
+    "q-s5-1",
+    "q-s5-2",
+    "q-s5-3",
+    "q-s5-4"
+   ],
+   "practice": [
+    "p-s5-1",
+    "p-s5-2"
+   ]
+  }
+ ],
+ "glossary": [
+  {
+   "id": "g-matter",
+   "term_hi": "पदार्थ",
+   "term_roman": "padarth",
+   "term_en": "matter",
+   "definition_hi": "जो जगह घेरता है और जिसका द्रव्यमान होता है।"
+  },
+  {
+   "id": "g-volume",
+   "term_hi": "आयतन",
+   "term_roman": "aayatan",
+   "term_en": "volume",
+   "definition_hi": "कोई चीज़ जितनी जगह घेरती है। इसका SI मात्रक घन मीटर है।"
+  },
+  {
+   "id": "g-mass",
+   "term_hi": "द्रव्यमान",
+   "term_roman": "dravyaman",
+   "term_en": "mass",
+   "definition_hi": "पदार्थ की मात्रा, जो किलोग्राम में नापी जाती है।"
+  },
+  {
+   "id": "g-particle",
+   "term_hi": "कण",
+   "term_roman": "kan",
+   "term_en": "particle",
+   "definition_hi": "पदार्थ का वह छोटा से छोटा हिस्सा जो आगे नहीं टूटता।"
+  },
+  {
+   "id": "g-diffusion",
+   "term_hi": "विसरण",
+   "term_roman": "visaran",
+   "term_en": "diffusion",
+   "definition_hi": "दो अलग पदार्थों के कणों का अपने आप एक-दूसरे के बीच मिल जाना।"
+  },
+  {
+   "id": "g-ke",
+   "term_hi": "गतिज ऊर्जा",
+   "term_roman": "gatij urja",
+   "term_en": "kinetic energy",
+   "definition_hi": "गति के कारण कण में जो ऊर्जा होती है। ताप बढ़ने पर यह बढ़ती है।"
+  },
+  {
+   "id": "g-attraction",
+   "term_hi": "आकर्षण बल",
+   "term_roman": "aakarshan bal",
+   "term_en": "force of attraction",
+   "definition_hi": "कणों को एक-दूसरे के पास बाँधे रखने वाला बल।"
+  },
+  {
+   "id": "g-solid",
+   "term_hi": "ठोस",
+   "term_roman": "thos",
+   "term_en": "solid",
+   "definition_hi": "जिसका आकार और आयतन दोनों तय हों और जिसे दबाया न जा सके।"
+  },
+  {
+   "id": "g-liquid",
+   "term_hi": "द्रव",
+   "term_roman": "drav",
+   "term_en": "liquid",
+   "definition_hi": "जिसका आयतन तय हो पर आकार न हो; जो बर्तन का आकार ले लेता है।"
+  },
+  {
+   "id": "g-gas",
+   "term_hi": "गैस",
+   "term_roman": "gais",
+   "term_en": "gas",
+   "definition_hi": "जिसका न आकार तय हो न आयतन; जो बर्तन भर देती है और आसानी से दब जाती है।"
+  },
+  {
+   "id": "g-compressibility",
+   "term_hi": "संपीड्यता",
+   "term_roman": "sampidyata",
+   "term_en": "compressibility",
+   "definition_hi": "दबाने पर आयतन घटने की क्षमता। गैस में यह सबसे अधिक होती है।"
+  },
+  {
+   "id": "g-fluid",
+   "term_hi": "तरल",
+   "term_roman": "taral",
+   "term_en": "fluid",
+   "definition_hi": "जो बह सके और बर्तन का आकार ले ले। द्रव और गैस दोनों तरल हैं।"
+  },
+  {
+   "id": "g-pressure",
+   "term_hi": "दाब",
+   "term_roman": "daab",
+   "term_en": "pressure",
+   "definition_hi": "प्रति इकाई क्षेत्रफल पर लगने वाला बल। इसका मात्रक पास्कल है।"
+  },
+  {
+   "id": "g-melting",
+   "term_hi": "गलनांक",
+   "term_roman": "galanank",
+   "term_en": "melting point",
+   "definition_hi": "वह ताप जिस पर ठोस वायुमंडलीय दाब पर पिघलकर द्रव बनता है।"
+  },
+  {
+   "id": "g-boiling",
+   "term_hi": "क्वथनांक",
+   "term_roman": "kvathanank",
+   "term_en": "boiling point",
+   "definition_hi": "वह ताप जिस पर द्रव वायुमंडलीय दाब पर उबलकर गैस बनने लगता है।"
+  },
+  {
+   "id": "g-latent",
+   "term_hi": "गुप्त ऊष्मा",
+   "term_roman": "gupt ooshma",
+   "term_en": "latent heat",
+   "definition_hi": "अवस्था बदलने में लगने वाली छिपी हुई ऊष्मा, जिससे ताप नहीं बढ़ता।"
+  },
+  {
+   "id": "g-fusion",
+   "term_hi": "संगलन",
+   "term_roman": "sangalan",
+   "term_en": "fusion",
+   "definition_hi": "ठोस से द्रव बनने की क्रिया, यानी पिघलना।"
+  },
+  {
+   "id": "g-sublimation",
+   "term_hi": "ऊर्ध्वपातन",
+   "term_roman": "urdhvapatan",
+   "term_en": "sublimation",
+   "definition_hi": "ठोस का द्रव बने बिना सीधे गैस बन जाना, या इसका उल्टा।"
+  },
+  {
+   "id": "g-vaporisation",
+   "term_hi": "वाष्पीकरण की गुप्त ऊष्मा",
+   "term_roman": "vaashpikaran ki gupt ooshma",
+   "term_en": "latent heat of vaporisation",
+   "definition_hi": "एक किलो द्रव को क्वथनांक पर गैस बनाने के लिए चाहिए ऊष्मा।"
+  },
+  {
+   "id": "g-evaporation",
+   "term_hi": "वाष्पीकरण",
+   "term_roman": "vaashpikaran",
+   "term_en": "evaporation",
+   "definition_hi": "क्वथनांक से नीचे किसी भी ताप पर द्रव का वाष्प में बदलना।"
+  },
+  {
+   "id": "g-humidity",
+   "term_hi": "आर्द्रता",
+   "term_roman": "aardrata",
+   "term_en": "humidity",
+   "definition_hi": "हवा में मौजूद जलवाष्प की मात्रा।"
+  },
+  {
+   "id": "g-vapour",
+   "term_hi": "वाष्प",
+   "term_roman": "vaashp",
+   "term_en": "vapour",
+   "definition_hi": "द्रव के गैस रूप में बदले हुए कण, जैसे भाप।"
+  },
+  {
+   "id": "g-surface",
+   "term_hi": "पृष्ठीय क्षेत्रफल",
+   "term_roman": "prishtheey kshetrafal",
+   "term_en": "surface area",
+   "definition_hi": "किसी चीज़ की खुली सतह का फैलाव। बड़ी सतह पर वाष्पीकरण तेज़ होता है।"
+  }
+ ],
+ "qa": [
+  {
+   "id": "q-s1-1",
+   "q_hi": "पदार्थ किसे कहते हैं?",
+   "q_roman": "padarth kise kehte hain?",
+   "q_en": "What is matter?",
+   "a_hi": "जो चीज़ जगह घेरती है, यानी जिसका आयतन होता है, और जिसका द्रव्यमान होता है, उसे पदार्थ कहते हैं। हवा, पानी, पत्थर, बादल, पौधे, जानवर - सब पदार्थ हैं।",
+   "source_quote": "all the things mentioned above occupy space, that is, volume and have mass",
+   "source_section": "s1"
+  },
+  {
+   "id": "q-s1-2",
+   "q_hi": "पदार्थ कणों से बना है, यह हमें कैसे पता चलता है?",
+   "q_roman": "padarth kanon se bana hai, yeh humein kaise pata chalta hai?",
+   "q_en": "How do we know that matter is made up of particles?",
+   "a_hi": "पोटैशियम परमैंगनेट के दो-तीन क्रिस्टल पानी में घोलने पर लगभग हजार लीटर पानी रंग जाता है, बार-बार पतला करने पर भी रंग दिखता रहता है। इतने कम पदार्थ से इतना बड़ा रंग केवल तभी संभव है जब क्रिस्टल में लाखों छोटे कण हों जो पानी में फैल जाते हैं।",
+   "source_quote": "just a few crystals of potassium permanganate can colour a large volume of water",
+   "source_section": "s1"
+  },
+  {
+   "id": "q-s1-3",
+   "q_hi": "पंच तत्व क्या हैं?",
+   "q_roman": "panch tatva kya hain?",
+   "q_en": "What are the Panch Tatva?",
+   "a_hi": "प्राचीन भारतीय दार्शनिकों ने पदार्थ को पाँच मूल तत्वों में बाँटा था: वायु, पृथ्वी, अग्नि, आकाश और जल। उनके अनुसार सब कुछ इन्हीं पाँच तत्वों से बना था।",
+   "source_quote": "five basic elements - the \"Panch Tatva\" - air, earth, fire, sky and water",
+   "source_section": "s1"
+  },
+  {
+   "id": "q-s1-4",
+   "q_hi": "क्या पदार्थ एक ही ठोस चीज़ है या कणों से बना है?",
+   "q_roman": "kya padarth ek hi thos cheez hai ya kanon se bana hai?",
+   "q_en": "Is matter continuous, or is it made of particles?",
+   "a_hi": "पदार्थ कणों से बना है। पहले कुछ लोग मानते थे कि पदार्थ लकड़ी के टुकड़े की तरह अखंड है, पर प्रयोग बताते हैं कि उसमें छोटे कण हैं जो पानी जैसी चीज़ों में फैल जाते हैं।",
+   "source_quote": "One school believed matter to be continuous like a block of wood, whereas, the other thought that matter was made up of particles like sand",
+   "source_section": "s1"
+  },
+  {
+   "id": "q-s2-1",
+   "q_hi": "कणों के बीच जगह है, यह कैसे पता चलता है?",
+   "q_roman": "kanon ke beech jagah hai, yeh kaise pata chalta hai?",
+   "q_en": "How do we know there is space between particles?",
+   "a_hi": "चीनी या नमक को पानी में घोलने पर वे पानी के कणों के बीच की जगह में चले जाते हैं। पानी का स्तर जितना बढ़ना चाहिए उतना नहीं बढ़ता। चाय या नींबू पानी में भी एक पदार्थ के कण दूसरे के बीच की जगह में बैठ जाते हैं।",
+   "source_quote": "there is enough space between particles of matter",
+   "source_section": "s2"
+  },
+  {
+   "id": "q-s2-2",
+   "q_hi": "विसरण किसे कहते हैं?",
+   "q_roman": "visaran kise kehte hain?",
+   "q_en": "What is diffusion?",
+   "a_hi": "दो अलग प्रकार के पदार्थों के कणों का अपने आप एक-दूसरे के बीच मिल जाना विसरण कहलाता है। कण आपस में मिलकर एक-दूसरे की जगहों में बैठ जाते हैं। गर्म करने पर विसरण तेज़ हो जाता है।",
+   "source_quote": "This intermixing of particles of two different types of matter on their own is called diffusion",
+   "source_section": "s2"
+  },
+  {
+   "id": "q-s2-3",
+   "q_hi": "ताप बढ़ाने पर कणों के साथ क्या होता है?",
+   "q_roman": "taap badhane par kanon ke saath kya hota hai?",
+   "q_en": "What happens to particles when temperature rises?",
+   "a_hi": "ताप बढ़ने पर कण तेज़ चलते हैं और उनकी गतिज ऊर्जा बढ़ जाती है। इसीलिए गर्म पानी में चीनी जल्दी घुलती है।",
+   "source_quote": "As the temperature rises, particles move faster",
+   "source_section": "s2"
+  },
+  {
+   "id": "q-s2-4",
+   "q_hi": "कण एक-दूसरे से जुड़े क्यों रहते हैं?",
+   "q_roman": "kan ek doosre se jude kyon rehte hain?",
+   "q_en": "Why do particles stay together?",
+   "a_hi": "कणों के बीच आकर्षण बल काम करता है जो उन्हें जोड़े रखता है। यह बल हर पदार्थ में अलग ताकत का होता है, इसीलिए कोई पदार्थ कठोर है और कोई नरम।",
+   "source_quote": "particles of matter have force acting between them",
+   "source_section": "s2"
+  },
+  {
+   "id": "q-s3-1",
+   "q_hi": "ठोस, द्रव और गैस में क्या अंतर है?",
+   "q_roman": "thos, drav aur gais mein kya antar hai?",
+   "q_en": "What is the difference between solid, liquid and gas?",
+   "a_hi": "ठोस का आकार और आयतन दोनों तय होते हैं और वह कठोर होता है। द्रव का आयतन तय होता है पर आकार नहीं, वह बहता है। गैस का न आकार तय होता है न आयतन, वह बर्तन भर देती है और सबसे ज्यादा दबाई जा सकती है।",
+   "source_quote": "matter around us exists in three different states - solid, liquid and gas",
+   "source_section": "s3"
+  },
+  {
+   "id": "q-s3-2",
+   "q_hi": "गैस को सिलेंडर में इतनी आसानी से क्यों भरा जा सकता है?",
+   "q_roman": "gais ko cylinder mein itni aasani se kyon bhara ja sakta hai?",
+   "q_en": "Why can gas be filled into a cylinder so easily?",
+   "a_hi": "गैस बहुत अधिक संपीड्य होती है, यानी दबाने पर उसका आयतन बहुत घट जाता है, क्योंकि उसके कणों के बीच बहुत जगह होती है। इसीलिए एलपीजी और ऑक्सीजन के बड़े आयतन छोटे सिलेंडर में भर दिए जाते हैं।",
+   "source_quote": "gases are highly compressible as compared to solids and liquids",
+   "source_section": "s3"
+  },
+  {
+   "id": "q-s3-3",
+   "q_hi": "गैस बर्तन की दीवारों पर दाब क्यों डालती है?",
+   "q_roman": "gais bartan ki deewaron par daab kyon daalti hai?",
+   "q_en": "Why does a gas exert pressure on the walls of its container?",
+   "a_hi": "गैस के कण बहुत तेज़ी से बेतरतीब चलते हैं और बर्तन की दीवारों से टकराते हैं। इन टक्करों से प्रति इकाई क्षेत्रफल पर बल लगता है, यही दाब है।",
+   "source_quote": "The pressure exerted by the gas is because of this force exerted by gas particles per unit area on the walls of the container",
+   "source_section": "s3"
+  },
+  {
+   "id": "q-s3-4",
+   "q_hi": "पानी में रहने वाले जीव साँस कैसे लेते हैं?",
+   "q_roman": "paani mein rehne wale jeev saans kaise lete hain?",
+   "q_en": "How do aquatic animals breathe?",
+   "a_hi": "हवा की गैसें पानी में घुल जाती हैं। पानी में घुली ऑक्सीजन से ही जलीय जीव साँस ले पाते हैं। इसीलिए कहा जाता है कि गैसें द्रवों में विसरित होकर घुल जाती हैं।",
+   "source_quote": "The aquatic animals can breathe under water due to the presence of dissolved oxygen in water",
+   "source_section": "s3"
+  },
+  {
+   "id": "q-s4-1",
+   "q_hi": "पिघलते समय बर्फ का ताप नहीं बढ़ता, तो गर्मी कहाँ जाती है?",
+   "q_roman": "pighalte samay barf ka taap nahi badhta, to garmi kahan jaati hai?",
+   "q_en": "When ice melts its temperature does not rise, so where does the heat go?",
+   "a_hi": "वह गर्मी कणों के बीच के आकर्षण बल को तोड़ने में खर्च हो जाती है। ताप नहीं बढ़ता इसलिए वह गर्मी छिपी रह जाती है, इसे गुप्त ऊष्मा कहते हैं। गुप्त का मतलब है छिपा हुआ।",
+   "source_quote": "This heat gets used up in changing the state by overcoming the forces of attraction between the particles",
+   "source_section": "s4"
+  },
+  {
+   "id": "q-s4-2",
+   "q_hi": "ऊर्ध्वपातन किसे कहते हैं? उदाहरण दो।",
+   "q_roman": "urdhvapatan kise kehte hain? udaharan do.",
+   "q_en": "What is sublimation? Give an example.",
+   "a_hi": "ठोस का द्रव बने बिना सीधे गैस में बदल जाना, या गैस का सीधे ठोस बन जाना, ऊर्ध्वपातन कहलाता है। कपूर और अमोनियम क्लोराइड इसके उदाहरण हैं। सूखी बर्फ भी दाब कम होने पर सीधे गैस बन जाती है।",
+   "source_quote": "A change of state directly from solid to gas without changing into liquid state",
+   "source_section": "s4"
+  },
+  {
+   "id": "q-s4-3",
+   "q_hi": "उबलना और वाष्पीकरण में क्या फर्क है?",
+   "q_roman": "ubalna aur vaashpikaran mein kya fark hai?",
+   "q_en": "What is the difference between boiling and evaporation?",
+   "a_hi": "उबलना पूरे द्रव का गुण है और यह क्वथनांक पर होता है, द्रव के अंदर के कण भी वाष्प बनते हैं। वाष्पीकरण सिर्फ सतह पर होता है और क्वथनांक से नीचे किसी भी ताप पर हो सकता है।",
+   "source_quote": "Boiling is a bulk phenomenon",
+   "source_section": "s4"
+  },
+  {
+   "id": "q-s4-4",
+   "q_hi": "गैस को द्रव में कैसे बदला जा सकता है?",
+   "q_roman": "gais ko drav mein kaise badla ja sakta hai?",
+   "q_en": "How can a gas be turned into a liquid?",
+   "a_hi": "दाब बढ़ाकर और ताप घटाकर गैस को द्रव बनाया जा सकता है। दाब से कण पास-पास आ जाते हैं और ठंडा करने पर उनकी गति कम हो जाती है।",
+   "source_quote": "Applying pressure and reducing temperature can liquefy gases",
+   "source_section": "s4"
+  },
+  {
+   "id": "q-s5-1",
+   "q_hi": "वाष्पीकरण किसे कहते हैं?",
+   "q_roman": "vaashpikaran kise kehte hain?",
+   "q_en": "What is evaporation?",
+   "a_hi": "क्वथनांक से नीचे किसी भी ताप पर द्रव का वाष्प में बदलना वाष्पीकरण है। इसमें द्रव के सतह वाले कण, जिनकी ऊर्जा ज्यादा होती है, आकर्षण बल तोड़कर वाष्प बन जाते हैं।",
+   "source_quote": "This phenomenon of change of a liquid into vapours at any temperature below its boiling point is called evaporation",
+   "source_section": "s5"
+  },
+  {
+   "id": "q-s5-2",
+   "q_hi": "गीले कपड़े तेज़ हवा में जल्दी क्यों सूखते हैं?",
+   "q_roman": "geele kapde tez hawa mein jaldi kyon sookhte hain?",
+   "q_en": "Why do wet clothes dry faster in windy weather?",
+   "a_hi": "तेज़ हवा वाष्प के कणों को उसी जगह से दूर ले जाती है। इससे आस-पास की हवा में जलवाष्प कम हो जाता है और वाष्पीकरण की गति बढ़ जाती है।",
+   "source_quote": "With the increase in wind speed, the particles of water vapour move away with the wind",
+   "source_section": "s5"
+  },
+  {
+   "id": "q-s5-3",
+   "q_hi": "हथेली पर ऐसीटोन डालने पर ठंड क्यों लगती है?",
+   "q_roman": "hatheli par acetone daalne par thand kyon lagti hai?",
+   "q_en": "Why does acetone on the palm feel cold?",
+   "a_hi": "ऐसीटोन के कण हथेली और आस-पास से ऊर्जा सोखकर वाष्प बन जाते हैं। ऊर्जा हथेली से निकल जाती है, इसलिए हथेली ठंडी लगती है।",
+   "source_quote": "The particles gain energy from your palm or surroundings and evaporate causing the palm to feel cool",
+   "source_section": "s5"
+  },
+  {
+   "id": "q-s5-4",
+   "q_hi": "गर्मियों में सूती कपड़े क्यों पहनने चाहिए?",
+   "q_roman": "garmiyon mein sooti kapde kyon pehne chahiye?",
+   "q_en": "Why should we wear cotton clothes in summer?",
+   "a_hi": "कपास पसीना सोख लेती है और उसे हवा में फैला देती है, जिससे पसीना जल्दी सूखता है। सूखते समय पसीना शरीर से ऊष्मा लेता है और शरीर ठंडा रहता है।",
+   "source_quote": "Cotton, being a good absorber of water helps in absorbing the sweat and exposing it to the atmosphere for easy evaporation",
+   "source_section": "s5"
+  }
+ ],
+ "practice": [
+  {
+   "id": "p-s1-1",
+   "q_hi": "नीचे दी चीज़ों में से कौन पदार्थ नहीं है? कुर्सी, हवा, प्यार, बादाम, सोच, ठंडा पेय।",
+   "q_en": "Which of these is not matter? Chair, air, love, almonds, thought, cold drink.",
+   "options": [
+    {
+     "hi": "कुर्सी",
+     "en": "Chair"
+    },
+    {
+     "hi": "हवा",
+     "en": "Air"
+    },
+    {
+     "hi": "प्यार",
+     "en": "Love"
+    },
+    {
+     "hi": "बादाम",
+     "en": "Almonds"
+    }
+   ],
+   "correct_index": 2,
+   "worked_hi": "पदार्थ वह है जिसका द्रव्यमान और आयतन होता है। कुर्सी, हवा, बादाम और ठंडा पेय सब जगह घेरते हैं और तौले जा सकते हैं। प्यार और सोच को न तौला जा सकता है, न उनका आयतन नापा जा सकता है। इसलिए प्यार पदार्थ नहीं है। ठंड या गर्मी भी पदार्थ नहीं हैं, वे केवल अनुभव हैं।",
+   "source_quote": "occupy space, that is, volume and have mass",
+   "source_section": "s1"
+  },
+  {
+   "id": "p-s2-3",
+   "q_hi": "गर्म तवे पर रखा खाना दूर से ही सूंघा जा सकता है, पर ठंडे खाने को सूंघने के लिए पास जाना पड़ता है। क्यों?",
+   "q_en": "The smell of hot food reaches you from far, but cold food has to be smelled up close. Why?",
+   "options": [
+    {
+     "hi": "गर्म खाने के कण तेज़ी से चलते हैं, इसलिए जल्दी फैलते हैं",
+     "en": "Particles of hot food move faster, so they spread sooner"
+    },
+    {
+     "hi": "गर्म खाने का भार कम हो जाता है",
+     "en": "Hot food loses mass"
+    },
+    {
+     "hi": "ठंडे खाने में कण नहीं होते",
+     "en": "Cold food has no particles"
+    },
+    {
+     "hi": "गर्म खाने में नया पदार्थ बन जाता है",
+     "en": "Hot food turns into a new substance"
+    }
+   ],
+   "correct_index": 0,
+   "worked_hi": "ताप बढ़ने पर कणों की गतिज ऊर्जा बढ़ती है और वे तेज़ चलते हैं। तेज़ कण हवा के कणों के बीच जल्दी पहुँचते हैं, इसलिए गर्म खाने की गंध दूर तक पहुँच जाती है। ठंडे खाने के कण धीरे चलते हैं, इसलिए पास जाना पड़ता है।",
+   "source_quote": "with increase in temperature the kinetic energy of the particles also increases",
+   "source_section": "s2"
+  },
+  {
+   "id": "p-s1-3",
+   "q_hi": "किसी चीज़ को पदार्थ कहने के लिए किन दो बातों का होना जरूरी है?",
+   "q_en": "Which two things must a thing have to be called matter?",
+   "options": [
+    {
+     "hi": "रंग और आकार",
+     "en": "Colour and shape"
+    },
+    {
+     "hi": "आयतन और द्रव्यमान",
+     "en": "Volume and mass"
+    },
+    {
+     "hi": "भार और चमक",
+     "en": "Weight and shine"
+    },
+    {
+     "hi": "ताप और दाब",
+     "en": "Temperature and pressure"
+    }
+   ],
+   "correct_index": 1,
+   "worked_hi": "पदार्थ वह है जो जगह घेरता है और जिसका द्रव्यमान होता है। जगह घेरने को आयतन कहते हैं। जिस चीज़ में ये दोनों न हों, जैसे प्यार या सोच, वह पदार्थ नहीं है। रंग, चमक या आकार से यह तय नहीं होता।",
+   "source_quote": "occupy space, that is, volume and have mass",
+   "source_section": "s1"
+  },
+  {
+   "id": "p-s2-1",
+   "q_hi": "पानी में स्याही की एक बूँद धीरे-धीरे पूरे पानी में फैल जाती है। इसे क्या कहते हैं?",
+   "q_en": "A drop of ink slowly spreads through all the water. What is this called?",
+   "options": [
+    {
+     "hi": "वाष्पीकरण",
+     "en": "Evaporation"
+    },
+    {
+     "hi": "विसरण",
+     "en": "Diffusion"
+    },
+    {
+     "hi": "ऊर्ध्वपातन",
+     "en": "Sublimation"
+    },
+    {
+     "hi": "संगलन",
+     "en": "Fusion"
+    }
+   ],
+   "correct_index": 1,
+   "worked_hi": "स्याही के कण पानी के कणों के बीच की जगहों में अपने आप मिल जाते हैं और पूरे पानी में फैल जाते हैं। दो पदार्थों के कणों का यह अपने आप मिलना विसरण है। यह तब तेज़ होता है जब पानी गर्म हो, क्योंकि गर्मी में कण तेज़ चलते हैं।",
+   "source_quote": "intermix on their own with each other",
+   "source_section": "s2"
+  },
+  {
+   "id": "p-s2-2",
+   "q_hi": "गर्मियों में खुले में रखा पानी जल्दी सूखता है या सर्दियों में? कारण बताओ।",
+   "q_en": "Does open water dry faster in summer or winter? Why?",
+   "options": [
+    {
+     "hi": "सर्दियों में, क्योंकि कण धीरे चलते हैं",
+     "en": "In winter, because particles move slowly"
+    },
+    {
+     "hi": "गर्मियों में, क्योंकि कणों की गतिज ऊर्जा अधिक होती है",
+     "en": "In summer, because particles have more kinetic energy"
+    },
+    {
+     "hi": "दोनों में बराबर",
+     "en": "The same in both"
+    },
+    {
+     "hi": "ताप से कोई फर्क नहीं पड़ता",
+     "en": "Temperature makes no difference"
+    }
+   ],
+   "correct_index": 1,
+   "worked_hi": "गर्मियों में ताप अधिक होता है। ताप बढ़ने पर पानी के कणों की गतिज ऊर्जा बढ़ती है, वे आकर्षण बल तोड़कर वाष्प बन जाते हैं। इसलिए गर्मियों में पानी जल्दी सूखता है।",
+   "source_quote": "with increase in temperature the kinetic energy of the particles also increases",
+   "source_section": "s2"
+  },
+  {
+   "id": "p-s3-1",
+   "q_hi": "एक बर्तन से दूसरे बर्तन में डालने पर द्रव का क्या बदलता है और क्या नहीं?",
+   "q_en": "When a liquid is poured from one vessel to another, what changes and what does not?",
+   "options": [
+    {
+     "hi": "आयतन बदलता है, आकार नहीं",
+     "en": "Volume changes, shape does not"
+    },
+    {
+     "hi": "आकार बदलता है, आयतन नहीं",
+     "en": "Shape changes, volume does not"
+    },
+    {
+     "hi": "दोनों बदलते हैं",
+     "en": "Both change"
+    },
+    {
+     "hi": "दोनों नहीं बदलते",
+     "en": "Neither changes"
+    }
+   ],
+   "correct_index": 1,
+   "worked_hi": "द्रव का आयतन तय रहता है, इसलिए 50 mL द्रव का 50 mL ही रहेगा। पर उसका आकार तय नहीं है, वह जिस बर्तन में डाला जाए उसी का आकार ले लेता है। इसी कारण द्रव को तरल कहते हैं।",
+   "source_quote": "liquids have no fixed shape but have a fixed volume",
+   "source_section": "s3"
+  },
+  {
+   "id": "p-s3-2",
+   "q_hi": "किस अवस्था में कणों के बीच सबसे ज्यादा जगह होती है?",
+   "q_en": "In which state is there the most space between particles?",
+   "options": [
+    {
+     "hi": "ठोस",
+     "en": "Solid"
+    },
+    {
+     "hi": "द्रव",
+     "en": "Liquid"
+    },
+    {
+     "hi": "गैस",
+     "en": "Gas"
+    },
+    {
+     "hi": "तीनों में बराबर",
+     "en": "Same in all three"
+    }
+   ],
+   "correct_index": 2,
+   "worked_hi": "गैस में कणों के बीच सबसे ज्यादा जगह होती है और वे सबसे तेज़ चलते हैं। इसीलिए गैस सबसे ज्यादा दबाई जा सकती है और सबसे तेज़ी से फैलती है। ठोस में जगह सबसे कम होती है।",
+   "source_quote": "Due to high speed of particles and large space between them",
+   "source_section": "s3"
+  },
+  {
+   "id": "p-s4-1",
+   "q_hi": "बर्फ का गलनांक केल्विन में कितना है?",
+   "q_en": "What is the melting point of ice in kelvin?",
+   "options": [
+    {
+     "hi": "100 K",
+     "en": "100 K"
+    },
+    {
+     "hi": "273.16 K",
+     "en": "273.16 K"
+    },
+    {
+     "hi": "373 K",
+     "en": "373 K"
+    },
+    {
+     "hi": "0 K",
+     "en": "0 K"
+    }
+   ],
+   "correct_index": 1,
+   "worked_hi": "बर्फ 0 डिग्री सेल्सियस पर पिघलती है। सेल्सियस से केल्विन में बदलने के लिए 273 जोड़ते हैं, इसलिए 0 डिग्री सेल्सियस लगभग 273 केल्विन है। NCERT में बर्फ का गलनांक 273.16 केल्विन दिया गया है। 373 केल्विन पानी का क्वथनांक है।",
+   "source_quote": "The melting point of ice is 273.16 K",
+   "source_section": "s4"
+  },
+  {
+   "id": "p-s4-2",
+   "q_hi": "पानी 100 डिग्री सेल्सियस पर उबलता है। यह कितने केल्विन है?",
+   "q_en": "Water boils at 100 degrees Celsius. What is that in kelvin?",
+   "options": [
+    {
+     "hi": "173 K",
+     "en": "173 K"
+    },
+    {
+     "hi": "273 K",
+     "en": "273 K"
+    },
+    {
+     "hi": "373 K",
+     "en": "373 K"
+    },
+    {
+     "hi": "473 K",
+     "en": "473 K"
+    }
+   ],
+   "correct_index": 2,
+   "worked_hi": "केल्विन = सेल्सियस + 273। इसलिए 100 + 273 = 373 केल्विन। यही पानी का क्वथनांक है। ध्यान रखो, उलटा करने के लिए 273 घटाना होता है।",
+   "source_quote": "For water this temperature is 373 K",
+   "source_section": "s4"
+  },
+  {
+   "id": "p-s5-1",
+   "q_hi": "गर्म और शुष्क दिन पर डेजर्ट कूलर अच्छा ठंडा क्यों करता है?",
+   "q_en": "Why does a desert cooler cool better on a hot dry day?",
+   "options": [
+    {
+     "hi": "क्योंकि हवा में नमी कम होती है, इसलिए वाष्पीकरण तेज़ होता है",
+     "en": "Because the air is less humid, so evaporation is faster"
+    },
+    {
+     "hi": "क्योंकि गर्म दिन पानी ठंडा हो जाता है",
+     "en": "Because water gets colder on hot days"
+    },
+    {
+     "hi": "क्योंकि पंखा तेज़ चलता है",
+     "en": "Because the fan runs faster"
+    },
+    {
+     "hi": "क्योंकि हवा में नमी ज्यादा होती है",
+     "en": "Because the air is more humid"
+    }
+   ],
+   "correct_index": 0,
+   "worked_hi": "कूलर में पानी की पत्तियों पर हवा चलती है और पानी वाष्प बनकर हवा से गर्मी ले लेता है। शुष्क दिन पर हवा में जलवाष्प कम होता है, इसलिए वह ज्यादा पानी सोख सकती है और वाष्पीकरण तेज़ होता है। नतीजा, ज्यादा ठंडक। नम दिन पर हवा पहले से भरी होती है, इसलिए कूलर कम ठंडा करता है।",
+   "source_quote": "If the amount of water in air is already high, the rate of evaporation decreases",
+   "source_section": "s5"
+  },
+  {
+   "id": "p-s5-2",
+   "q_hi": "चाय को कप की जगह तस्वेरे में क्यों जल्दी ठंडा किया जा सकता है?",
+   "q_en": "Why does tea cool faster in a saucer than in a cup?",
+   "options": [
+    {
+     "hi": "क्योंकि तस्वेरे में सतह का क्षेत्रफल ज्यादा होता है",
+     "en": "Because a saucer has more surface area"
+    },
+    {
+     "hi": "क्योंकि तस्वेरा धातु का होता है",
+     "en": "Because a saucer is metal"
+    },
+    {
+     "hi": "क्योंकि तस्वेरे में चीनी कम होती है",
+     "en": "Because there is less sugar in a saucer"
+    },
+    {
+     "hi": "क्योंकि कप में दाब ज्यादा होता है",
+     "en": "Because pressure is higher in a cup"
+    }
+   ],
+   "correct_index": 0,
+   "worked_hi": "वाष्पीकरण सतह पर होता है। तस्वेरे में चाय फैल जाती है, इसलिए सतह का क्षेत्रफल बढ़ जाता है और ज्यादा कण वाष्प बन पाते हैं। ज्यादा वाष्पीकरण का मतलब ज्यादा ठंडक, इसलिए तस्वेरे में चाय जल्दी ठंडी होती है।",
+   "source_quote": "If the surface area is increased, the rate of evaporation increases",
+   "source_section": "s5"
+  }
+ ],
+ "quiz": {
+  "note_hi": "दोनों सेट एक ही दस विचारों पर बने हैं और कठिनाई मिलती-जुलती रखी गई है। शिक्षक दोनों सेट देखकर पुष्टि कर सकते हैं।",
+  "note_en": "Both sets cover the same ten ideas at matched difficulty. The teacher can compare the two sets and confirm.",
+  "pre": [
+   {
+    "id": "pre-1",
+    "concept": "what-is-matter",
+    "q_hi": "इनमें से कौन पदार्थ है?",
+    "options_hi": [
+     "सूरज की रोशनी",
+     "पानी की बूँद",
+     "खुशी",
+     "आवाज़"
+    ],
+    "options_en": [
+     "Sunlight",
+     "A drop of water",
+     "Happiness",
+     "Sound"
+    ],
+    "correct": 1,
+    "section": "s1"
+   },
+   {
+    "id": "pre-2",
+    "concept": "particles-exist",
+    "q_hi": "पोटैशियम परमैंगनेट के कुछ क्रिस्टल बहुत सारा पानी रंग देते हैं। इससे क्या पता चलता है?",
+    "options_hi": [
+     "पानी में रंग बनता है",
+     "पदार्थ छोटे कणों से बना है",
+     "पानी का ताप बढ़ता है",
+     "क्रिस्टल भारी होता है"
+    ],
+    "options_en": [
+     "Colour forms in water",
+     "Matter is made of tiny particles",
+     "Water temperature rises",
+     "The crystal is heavy"
+    ],
+    "correct": 1,
+    "section": "s1"
+   },
+   {
+    "id": "pre-3",
+    "concept": "space-between",
+    "q_hi": "पानी में नमक घोलने पर पानी का स्तर बहुत नहीं बढ़ता। क्यों?",
+    "options_hi": [
+     "नमक गायब हो जाता है",
+     "नमक के कण पानी के कणों के बीच की जगह में बैठ जाते हैं",
+     "पानी सिकुड़ जाता है",
+     "नमक हल्का हो जाता है"
+    ],
+    "options_en": [
+     "Salt disappears",
+     "Salt particles fill spaces between water particles",
+     "Water shrinks",
+     "Salt becomes lighter"
+    ],
+    "correct": 1,
+    "section": "s2"
+   },
+   {
+    "id": "pre-4",
+    "concept": "kinetic-energy",
+    "q_hi": "ताप बढ़ाने पर कणों की गतिज ऊर्जा का क्या होता है?",
+    "options_hi": [
+     "बढ़ती है",
+     "घटती है",
+     "वही रहती है",
+     "शून्य हो जाती है"
+    ],
+    "options_en": [
+     "Increases",
+     "Decreases",
+     "Stays the same",
+     "Becomes zero"
+    ],
+    "correct": 0,
+    "section": "s2"
+   },
+   {
+    "id": "pre-5",
+    "concept": "diffusion",
+    "q_hi": "दो पदार्थों के कणों का अपने आप एक-दूसरे में मिल जाना कहलाता है:",
+    "options_hi": [
+     "वाष्पीकरण",
+     "विसरण",
+     "ऊर्ध्वपातन",
+     "संपीडन"
+    ],
+    "options_en": [
+     "Evaporation",
+     "Diffusion",
+     "Sublimation",
+     "Compression"
+    ],
+    "correct": 1,
+    "section": "s2"
+   },
+   {
+    "id": "pre-6",
+    "concept": "states-properties",
+    "q_hi": "किस अवस्था का आयतन तय है पर आकार नहीं?",
+    "options_hi": [
+     "ठोस",
+     "द्रव",
+     "गैस",
+     "प्लाज़्मा"
+    ],
+    "options_en": [
+     "Solid",
+     "Liquid",
+     "Gas",
+     "Plasma"
+    ],
+    "correct": 1,
+    "section": "s3"
+   },
+   {
+    "id": "pre-7",
+    "concept": "compressibility",
+    "q_hi": "सबसे ज्यादा आसानी से किसे दबाया जा सकता है?",
+    "options_hi": [
+     "लोहे की कील",
+     "पानी",
+     "हवा",
+     "लकड़ी का टुकड़ा"
+    ],
+    "options_en": [
+     "Iron nail",
+     "Water",
+     "Air",
+     "A block of wood"
+    ],
+    "correct": 2,
+    "section": "s3"
+   },
+   {
+    "id": "pre-8",
+    "concept": "latent-heat",
+    "q_hi": "पिघलते समय बर्फ का ताप नहीं बढ़ता, क्योंकि ऊष्मा:",
+    "options_hi": [
+     "व्यर्थ चली जाती है",
+     "आकर्षण बल तोड़ने में लग जाती है",
+     "पानी में बदल जाती है",
+     "बाहर निकल जाती है"
+    ],
+    "options_en": [
+     "Is wasted",
+     "Goes into breaking forces of attraction",
+     "Turns into water",
+     "Escapes outside"
+    ],
+    "correct": 1,
+    "section": "s4"
+   },
+   {
+    "id": "pre-9",
+    "concept": "kelvin",
+    "q_hi": "100 डिग्री सेल्सियस कितने केल्विन है?",
+    "options_hi": [
+     "173 K",
+     "273 K",
+     "373 K",
+     "473 K"
+    ],
+    "options_en": [
+     "173 K",
+     "273 K",
+     "373 K",
+     "473 K"
+    ],
+    "correct": 2,
+    "section": "s4"
+   },
+   {
+    "id": "pre-10",
+    "concept": "evaporation",
+    "q_hi": "गीले कपड़े फैलाकर सुखाने से जल्दी सूखते हैं, क्योंकि:",
+    "options_hi": [
+     "सतह का क्षेत्रफल बढ़ता है",
+     "ताप घटता है",
+     "नमी बढ़ती है",
+     "हवा रुक जाती है"
+    ],
+    "options_en": [
+     "Surface area increases",
+     "Temperature falls",
+     "Humidity rises",
+     "Air stops moving"
+    ],
+    "correct": 0,
+    "section": "s5"
+   }
+  ],
+  "post": [
+   {
+    "id": "post-1",
+    "concept": "what-is-matter",
+    "q_hi": "इनमें से कौन पदार्थ नहीं है?",
+    "options_hi": [
+     "कुर्सी",
+     "हवा",
+     "सोच",
+     "बादल"
+    ],
+    "options_en": [
+     "Chair",
+     "Air",
+     "Thought",
+     "Cloud"
+    ],
+    "correct": 2,
+    "section": "s1"
+   },
+   {
+    "id": "post-2",
+    "concept": "particles-exist",
+    "q_hi": "पदार्थ के कणों के बारे में कौन सी बात सही है?",
+    "options_hi": [
+     "वे आँख से दिखते हैं",
+     "वे बहुत छोटे हैं और आगे नहीं टूटते",
+     "वे केवल गैस में होते हैं",
+     "वे रुके रहते हैं"
+    ],
+    "options_en": [
+     "They are visible",
+     "They are very small and cannot be divided further",
+     "They exist only in gases",
+     "They stay still"
+    ],
+    "correct": 1,
+    "section": "s1"
+   },
+   {
+    "id": "post-3",
+    "concept": "space-between",
+    "q_hi": "चीनी पानी में घुल जाती है। इसका कारण है:",
+    "options_hi": [
+     "कणों के बीच जगह होना",
+     "चीनी का पिघलना",
+     "पानी का उबलना",
+     "चीनी का भार"
+    ],
+    "options_en": [
+     "Space between particles",
+     "Sugar melting",
+     "Water boiling",
+     "Weight of sugar"
+    ],
+    "correct": 0,
+    "section": "s2"
+   },
+   {
+    "id": "post-4",
+    "concept": "kinetic-energy",
+    "q_hi": "गर्म पानी में चीनी जल्दी घुलती है, क्योंकि:",
+    "options_hi": [
+     "कण तेज़ चलते हैं",
+     "कण रुक जाते हैं",
+     "पानी भारी हो जाता है",
+     "चीनी पिघल जाती है"
+    ],
+    "options_en": [
+     "Particles move faster",
+     "Particles stop",
+     "Water becomes heavier",
+     "Sugar melts"
+    ],
+    "correct": 0,
+    "section": "s2"
+   },
+   {
+    "id": "post-5",
+    "concept": "diffusion",
+    "q_hi": "गैसों में विसरण सबसे तेज़ होता है, क्योंकि:",
+    "options_hi": [
+     "कण बड़े होते हैं",
+     "कण तेज़ चलते हैं और उनके बीच जगह ज्यादा है",
+     "गैस का भार ज्यादा होता है",
+     "गैस ठंडी होती है"
+    ],
+    "options_en": [
+     "Particles are big",
+     "Particles move fast and have more space between them",
+     "Gas is heavier",
+     "Gas is cold"
+    ],
+    "correct": 1,
+    "section": "s3"
+   },
+   {
+    "id": "post-6",
+    "concept": "states-properties",
+    "q_hi": "किस अवस्था में कण सबसे कम जगह में और तय जगह पर रहते हैं?",
+    "options_hi": [
+     "ठोस",
+     "द्रव",
+     "गैस",
+     "भाप"
+    ],
+    "options_en": [
+     "Solid",
+     "Liquid",
+     "Gas",
+     "Steam"
+    ],
+    "correct": 0,
+    "section": "s3"
+   },
+   {
+    "id": "post-7",
+    "concept": "compressibility",
+    "q_hi": "एलपीजी सिलेंडर में बहुत सारी गैस भर पाती है, क्योंकि गैस:",
+    "options_hi": [
+     "हल्की होती है",
+     "बहुत ज्यादा दबाई जा सकती है",
+     "ठंडी होती है",
+     "जल्दी फैलती है"
+    ],
+    "options_en": [
+     "Is light",
+     "Is highly compressible",
+     "Is cold",
+     "Spreads fast"
+    ],
+    "correct": 1,
+    "section": "s3"
+   },
+   {
+    "id": "post-8",
+    "concept": "latent-heat",
+    "q_hi": "क्वथनांक पर पानी को और गर्म करने पर भी ताप नहीं बढ़ता, क्योंकि ऊष्मा:",
+    "options_hi": [
+     "आकर्षण बल तोड़ने में लगती है",
+     "व्यर्थ जाती है",
+     "कम हो जाती है",
+     "बर्तन को गर्म करती है"
+    ],
+    "options_en": [
+     "Goes into breaking forces of attraction",
+     "Is wasted",
+     "Decreases",
+     "Heats the vessel"
+    ],
+    "correct": 0,
+    "section": "s4"
+   },
+   {
+    "id": "post-9",
+    "concept": "kelvin",
+    "q_hi": "बर्फ का गलनांक 273 K है। यह सेल्सियस में कितना है?",
+    "options_hi": [
+     "0 डिग्री",
+     "100 डिग्री",
+     "273 डिग्री",
+     "-273 डिग्री"
+    ],
+    "options_en": [
+     "0 degrees",
+     "100 degrees",
+     "273 degrees",
+     "-273 degrees"
+    ],
+    "correct": 0,
+    "section": "s4"
+   },
+   {
+    "id": "post-10",
+    "concept": "evaporation",
+    "q_hi": "पसीना सूखने पर शरीर ठंडा क्यों होता है?",
+    "options_hi": [
+     "कण आस-पास से ऊर्जा सोखते हैं",
+     "पसीना ठंडा होता है",
+     "हवा ठंडी होती है",
+     "शरीर पानी छोड़ता है"
+    ],
+    "options_en": [
+     "Particles absorb energy from the surroundings",
+     "Sweat is cold",
+     "Air is cold",
+     "The body loses water"
+    ],
+    "correct": 0,
+    "section": "s5"
+   }
+  ]
+ },
+ "build": {
+  "generated_at": "2026-12-22T17:47:30+00:00",
+  "content_source": "authored",
+  "audio_engine": "piper",
+  "validator": {
+   "answers_checked": 31,
+   "problems": []
+  }
+ }
+}
