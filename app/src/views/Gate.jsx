@@ -31,7 +31,7 @@ function Pad({ value, onChange, onSubmit, onCancel, t }) {
   )
 }
 
-export default function Gate({ lang, onReady, t: tt }) {
+export default function Gate({ lang, dark, onToggleDark, onToggleLang, onReady, t: tt }) {
   const [profiles, setProfiles] = useState(null)
   const [active, setActive] = useState(null)
   const [mode, setMode] = useState('pick') // pick | pin | new
@@ -71,6 +71,17 @@ export default function Gate({ lang, onReady, t: tt }) {
 
   return (
     <main>
+      <div className="gatebar">
+        <button
+          className="iconbtn" aria-pressed={dark}
+          onClick={onToggleDark}
+          aria-label={tt('dark')} title={tt('dark')}
+        >◐</button>
+        <button className="iconbtn" onClick={onToggleLang} aria-label="language">
+          {tt('language')}
+        </button>
+      </div>
+
       <section className="heroblock rise">
         <div className="hero-top">
           <div className="hero-copy">

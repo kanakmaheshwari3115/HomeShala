@@ -673,6 +673,17 @@ input::placeholder { color: var(--muted); }
 .option.correct { background: var(--green-soft); }
 
 /* ---------- gate, forms, profile pick ---------- */
+/* the gate has no topbar, so it carries the display toggles itself */
+.gatebar {
+  display: flex; justify-content: flex-end; align-items: center;
+  gap: .4em; margin: 0 0 .8em;
+}
+.gatebar .iconbtn {
+  min-width: 44px; min-height: 44px;
+  background: var(--surface); box-shadow: var(--shadow-soft);
+  font-size: .9em;
+}
+.gatebar .iconbtn[aria-pressed="true"] { background: var(--coral); color: var(--on-accent); }
 .textfield {
   width: 100%; min-height: 56px; font: inherit; padding: .5em .9em;
   margin-top: .35em; border: 0; border-radius: 18px;

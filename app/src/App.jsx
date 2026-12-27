@@ -198,6 +198,9 @@ export default function App() {
     return (
       <Gate
         lang={lang} t={t}
+        dark={dark}
+        onToggleDark={() => setDark((v) => !v)}
+        onToggleLang={() => setLang(lang === 'hi' ? 'en' : 'hi')}
         onReady={(p) => {
           localStorage.setItem('hs-profile', p.id)
           setProfile(p); setView('home')
